@@ -802,7 +802,6 @@ private fun weightedRubberPeek(rawPx: Float, k: Float): Float {
     return s * k * (1f - exp(-abs(rawPx) / k))
 }
 
-
 internal val PeekSpring = spring<Float>(stiffness = Spring.StiffnessMediumLow)
 
 /** Finger travel that commits a Now Playing dismiss (heavier than the tab-switch 56.dp). */
