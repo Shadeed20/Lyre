@@ -339,7 +339,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">YouTube மூலம் உள்நுழையவும்</string>
-    <string name="signin_preface_subtitle">YMusic-க்குள்ளேயே YouTube-இன் அனைத்து அம்சங்களையும் பெறுங்கள்</string>
+    <string name="signin_preface_subtitle">Lyre-க்குள்ளேயே YouTube-இன் அனைத்து அம்சங்களையும் பெறுங்கள்</string>
     <string name="signin_enables">உள்நுழைந்தால் கிடைப்பவை:</string>
     <string name="signin_feature_home">உங்களுக்கேற்ற YouTube முகப்பு ஃபீட்</string>
     <string name="signin_feature_subscriptions">சந்தா ஃபீட்</string>
@@ -617,6 +617,11 @@
     <string name="cookie_unlock_sign_out_title">வெளியேறவா?</string>
     <string name="cookie_unlock_sign_out_body">இது சேமித்த உள்நுழைவை இந்தக் கணினியிலிருந்து அகற்றும். மீண்டும் உள்நுழைய, YMusic ஆப்ஸ் மூலம் QR குறியீட்டை ஸ்கேன் செய்யவும்.</string>
     <string name="menu_details_comments">விவரங்களும் கருத்துகளும்</string>
+    <string name="lyrics">பாடல் வரிகள்</string>
+    <string name="lyrics_not_found">வரிகள் கிடைக்கவில்லை</string>
+    <string name="lyrics_not_synced">ஒத்திசைக்கப்படவில்லை</string>
+    <string name="lyrics_timing">வரிகளின் நேரம்</string>
+    <string name="lyrics_source">ஆதாரம்: %1$s</string>
     <string name="menu_search_lyrics">பாடல் வரிகளைத் தேடு</string>
     <string name="menu_speed_pitch">வேகமும் சுருதியும்</string>
     <string name="link_open_failed">திறக்க முடியவில்லை: %1$s</string>
@@ -627,7 +632,7 @@
     <string name="cd_move_to_top">மேலே நகர்த்து</string>
     <string name="dialog_undo">செயல்தவிர்</string>
     <string name="dialog_save">சேமி</string>
-    <string name="upgraded_message">YMusic %1$s-க்குப் புதுப்பிக்கப்பட்டது</string>
+    <string name="upgraded_message">Lyre %1$s-க்குப் புதுப்பிக்கப்பட்டது</string>
     <string name="upgraded_view_changelog">மாற்றங்களைக் காண்க</string>
     <string name="menu_go_to_artist">கலைஞருக்குச் செல்</string>
     <string name="menu_go_to_album">ஆல்பத்துக்குச் செல்</string>

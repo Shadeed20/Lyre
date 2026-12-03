@@ -334,7 +334,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">使用 YouTube 登录</string>
-    <string name="signin_preface_subtitle">在 YMusic 中使用 YouTube 的全部功能</string>
+    <string name="signin_preface_subtitle">在 Lyre 中使用 YouTube 的全部功能</string>
     <string name="signin_enables">登录后可以：</string>
     <string name="signin_feature_home">个性化 YouTube 首页推荐</string>
     <string name="signin_feature_subscriptions">订阅内容</string>
@@ -608,6 +608,11 @@
     <string name="cookie_unlock_sign_out_title">要退出登录吗？</string>
     <string name="cookie_unlock_sign_out_body">这会从这台电脑上移除已保存的登录信息。如需重新登录，请使用 YMusic 应用扫描二维码。</string>
     <string name="menu_details_comments">详情和评论</string>
+    <string name="lyrics">歌词</string>
+    <string name="lyrics_not_found">未找到歌词</string>
+    <string name="lyrics_not_synced">未同步</string>
+    <string name="lyrics_timing">歌词时间</string>
+    <string name="lyrics_source">来源：%1$s</string>
     <string name="menu_search_lyrics">搜索歌词</string>
     <string name="menu_speed_pitch">速度和音调</string>
     <string name="link_open_failed">无法打开：%1$s</string>
@@ -618,7 +623,7 @@
     <string name="cd_move_to_top">移至顶部</string>
     <string name="dialog_undo">撤销</string>
     <string name="dialog_save">保存</string>
-    <string name="upgraded_message">YMusic 已更新至 %1$s</string>
+    <string name="upgraded_message">Lyre 已更新至 %1$s</string>
     <string name="upgraded_view_changelog">查看更新日志</string>
     <string name="menu_go_to_artist">前往歌手</string>
     <string name="menu_go_to_album">前往专辑</string>

@@ -344,7 +344,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Inicia la sessió amb YouTube</string>
-    <string name="signin_preface_subtitle">i obtén totes les funcions de YouTube a YMusic</string>
+    <string name="signin_preface_subtitle">i obtén totes les funcions de YouTube a Lyre</string>
     <string name="signin_enables">En iniciar la sessió podràs:</string>
     <string name="signin_feature_home">Feed d'inici de YouTube personalitzat</string>
     <string name="signin_feature_subscriptions">Feed de subscripcions</string>
@@ -626,6 +626,11 @@
     <string name="cookie_unlock_sign_out_title">Vols tancar la sessió?</string>
     <string name="cookie_unlock_sign_out_body">Això elimina l'inici de sessió desat d'aquest ordinador. Per tornar a iniciar la sessió, escaneja el codi QR amb l'aplicació YMusic.</string>
     <string name="menu_details_comments">Detalls i comentaris</string>
+    <string name="lyrics">Lletra</string>
+    <string name="lyrics_not_found">No s’ha trobat la lletra</string>
+    <string name="lyrics_not_synced">No sincronitzada</string>
+    <string name="lyrics_timing">Temps de la lletra</string>
+    <string name="lyrics_source">Font: %1$s</string>
     <string name="menu_search_lyrics">Cerca la lletra</string>
     <string name="menu_speed_pitch">Velocitat i to</string>
     <string name="link_open_failed">No es pot obrir: %1$s</string>
@@ -636,7 +641,7 @@
     <string name="cd_move_to_top">Mou a dalt de tot</string>
     <string name="dialog_undo">Desfés</string>
     <string name="dialog_save">Desa</string>
-    <string name="upgraded_message">YMusic s'ha actualitzat a la %1$s</string>
+    <string name="upgraded_message">Lyre s'ha actualitzat a la %1$s</string>
     <string name="upgraded_view_changelog">Mostra els canvis</string>
     <string name="menu_go_to_artist">Ves a l'artista</string>
     <string name="menu_go_to_album">Ves a l'àlbum</string>

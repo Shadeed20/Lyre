@@ -395,7 +395,7 @@
     <string name="cd_drag_to_reorder">اسحب لإعادة الترتيب</string>
     <string name="cd_send">إرسال</string>
     <string name="cd_vote">تصويت</string>
-    <string name="cd_open_app">فتح YMusic</string>
+    <string name="cd_open_app">فتح Lyre</string>
     <string name="cd_stop_dismiss">إيقاف وإغلاق</string>
     <string name="mini_player_nothing_playing">لا شيء قيد التشغيل</string>
     <string name="folder_picker_title">اختر مجلد موسيقى</string>
@@ -430,7 +430,7 @@
     <string name="settings_system_audio_fx">استخدام مؤثرات الصوت في النظام</string>
     <string name="settings_system_audio_fx_hint">اسمح لتطبيقات المعادل على جهازك بتشكيل الصوت. يوقف المعادل المدمج في التطبيق.</string>
     <string name="signin_preface_title">سجّل الدخول باستخدام YouTube</string>
-    <string name="signin_preface_subtitle">واحصل على جميع ميزات YouTube داخل YMusic</string>
+    <string name="signin_preface_subtitle">واحصل على جميع ميزات YouTube داخل Lyre</string>
     <string name="signin_enables">يتيح لك تسجيل الدخول:</string>
     <string name="signin_feature_home">صفحة رئيسية مخصّصة لك على YouTube</string>
     <string name="signin_feature_subscriptions">موجز الاشتراكات</string>
@@ -717,11 +717,16 @@
     <string name="cookie_unlock_sign_out_hint">يزيل تسجيل الدخول المحفوظ هذا.</string>
     <string name="cookie_unlock_sign_out_title">تسجيل الخروج؟</string>
     <string name="cookie_unlock_sign_out_body">سيؤدي هذا إلى إزالة تسجيل الدخول المحفوظ من هذا الحاسوب. لتسجيل الدخول مجددًا، امسح رمز QR باستخدام تطبيق YMusic.</string>
-    <string name="link_unsupported">لا يمكن لـ YMusic فتح هذا الرابط</string>
+    <string name="link_unsupported">لا يمكن لـ Lyre فتح هذا الرابط</string>
     <string name="link_open_failed">تعذّر فتح: %1$s</string>
     <string name="link_queued_next">سيتم تشغيله تاليًا</string>
     <string name="link_queued_last">تمت الإضافة إلى نهاية قائمة الانتظار</string>
     <string name="menu_details_comments">التفاصيل والتعليقات</string>
+    <string name="lyrics">كلمات الأغنية</string>
+    <string name="lyrics_not_found">لم يتم العثور على كلمات</string>
+    <string name="lyrics_not_synced">غير متزامنة</string>
+    <string name="lyrics_timing">توقيت الكلمات</string>
+    <string name="lyrics_source">المصدر: %1$s</string>
     <string name="menu_search_lyrics">البحث عن الكلمات</string>
     <string name="menu_speed_pitch">السرعة وطبقة الصوت</string>
     <string name="playlist_menu_import_device">استيراد من الجهاز</string>
@@ -795,7 +800,7 @@
     <string name="cd_move_to_top">نقل إلى الأعلى</string>
     <string name="dialog_undo">تراجع</string>
     <string name="dialog_save">حفظ</string>
-    <string name="upgraded_message">تم تحديث YMusic إلى %1$s</string>
+    <string name="upgraded_message">تم تحديث Lyre إلى %1$s</string>
     <string name="upgraded_view_changelog">عرض سجل التغييرات</string>
     <string name="menu_go_to_artist">الذهاب إلى الفنان</string>
     <string name="menu_go_to_album">الذهاب إلى الألبوم</string>

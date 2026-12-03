@@ -349,7 +349,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Prihlásiť sa cez YouTube</string>
-    <string name="signin_preface_subtitle">a získať všetky funkcie YouTube v YMusic</string>
+    <string name="signin_preface_subtitle">a získať všetky funkcie YouTube v Lyre</string>
     <string name="signin_enables">Prihlásenie vám umožní:</string>
     <string name="signin_feature_home">Prispôsobený domovský feed YouTube</string>
     <string name="signin_feature_subscriptions">Feed odberov</string>
@@ -635,6 +635,11 @@
     <string name="cookie_unlock_sign_out_title">Odhlásiť sa?</string>
     <string name="cookie_unlock_sign_out_body">Týmto odstránite uložené prihlásenie z tohto počítača. Ak sa chcete znova prihlásiť, naskenujte QR kód aplikáciou YMusic.</string>
     <string name="menu_details_comments">Podrobnosti a komentáre</string>
+    <string name="lyrics">Text piesne</string>
+    <string name="lyrics_not_found">Text sa nenašiel</string>
+    <string name="lyrics_not_synced">Nesynchronizované</string>
+    <string name="lyrics_timing">Časovanie textu</string>
+    <string name="lyrics_source">Zdroj: %1$s</string>
     <string name="menu_search_lyrics">Vyhľadať text piesne</string>
     <string name="menu_speed_pitch">Rýchlosť a výška tónu</string>
     <string name="link_open_failed">Nedá sa otvoriť: %1$s</string>
@@ -645,7 +650,7 @@
     <string name="cd_move_to_top">Presunúť nahor</string>
     <string name="dialog_undo">Späť</string>
     <string name="dialog_save">Uložiť</string>
-    <string name="upgraded_message">YMusic bol aktualizovaný na %1$s</string>
+    <string name="upgraded_message">Lyre bol aktualizovaný na %1$s</string>
     <string name="upgraded_view_changelog">Zobraziť zoznam zmien</string>
     <string name="menu_go_to_artist">Prejsť na interpreta</string>
     <string name="menu_go_to_album">Prejsť na album</string>

@@ -339,7 +339,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Најавете се со YouTube</string>
-    <string name="signin_preface_subtitle">и добијте ги сите функции на YouTube во YMusic</string>
+    <string name="signin_preface_subtitle">и добијте ги сите функции на YouTube во Lyre</string>
     <string name="signin_enables">Најавувањето овозможува:</string>
     <string name="signin_feature_home">Персонализиран почетен довод на YouTube</string>
     <string name="signin_feature_subscriptions">Довод со претплати</string>
@@ -617,6 +617,11 @@
     <string name="cookie_unlock_sign_out_title">Да се одјавите?</string>
     <string name="cookie_unlock_sign_out_body">Ова ја отстранува зачуваната најава од овој компјутер. За повторно да се најавите, скенирајте го QR-кодот со апликацијата YMusic.</string>
     <string name="menu_details_comments">Детали и коментари</string>
+    <string name="lyrics">Текст</string>
+    <string name="lyrics_not_found">Не е најден текст</string>
+    <string name="lyrics_not_synced">Несинхронизирано</string>
+    <string name="lyrics_timing">Време на текстот</string>
+    <string name="lyrics_source">Извор: %1$s</string>
     <string name="menu_search_lyrics">Пребарај текст на песната</string>
     <string name="menu_speed_pitch">Брзина и висина</string>
     <string name="link_open_failed">Не може да се отвори: %1$s</string>
@@ -627,7 +632,7 @@
     <string name="cd_move_to_top">Премести најгоре</string>
     <string name="dialog_undo">Врати</string>
     <string name="dialog_save">Зачувај</string>
-    <string name="upgraded_message">YMusic е ажуриран на %1$s</string>
+    <string name="upgraded_message">Lyre е ажуриран на %1$s</string>
     <string name="upgraded_view_changelog">Види ги промените</string>
     <string name="menu_go_to_artist">Оди до изведувачот</string>
     <string name="menu_go_to_album">Оди до албумот</string>

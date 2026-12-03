@@ -148,7 +148,7 @@ fun SettingsScreen(graph: AppGraph, signedIn: Boolean = false, onLogin: () -> Un
                 onSelect = { value -> scope.launch { graph.settings.put(AppSettings.theme, value) } },
             )
             AccentRow(
-                current = accentColorOf(accent),
+                current = if (accent.isBlank()) DesignColors.Accent else accentColorOf(accent),
                 onPick = { color ->
                     val hex = accentHexOf(color).takeIf { it != accentHexOf(DefaultAccent) }.orEmpty()
                     scope.launch { graph.settings.put(AppSettings.themeAccent, hex) }
@@ -243,11 +243,11 @@ private fun SoundRow(graph: AppGraph, speed: Boolean) {
         Column(Modifier.weight(1f)) {
             Text(
                 stringResource(if (speed) Res.string.sound_speed else Res.string.sound_eq),
-                style = TextStyle(fontSize = 14.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
+                style = TextStyle(fontSize = 16.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
             )
             Text(
                 stringResource(if (speed) Res.string.settings_speed_hint else Res.string.settings_eq_hint),
-                style = TextStyle(fontSize = 12.sp, color = DesignColors.InkSecondary),
+                style = TextStyle(fontSize = 14.sp, color = DesignColors.InkSecondary),
                 modifier = Modifier.padding(top = DesignSpacing.Space2),
             )
         }
@@ -274,11 +274,11 @@ internal fun ToggleRow(graph: AppGraph, setting: BoolSetting, title: StringResou
         Column(Modifier.weight(1f)) {
             Text(
                 stringResource(title),
-                style = TextStyle(fontSize = 14.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
+                style = TextStyle(fontSize = 16.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
             )
             Text(
                 stringResource(hint),
-                style = TextStyle(fontSize = 12.sp, color = DesignColors.InkSecondary),
+                style = TextStyle(fontSize = 14.sp, color = DesignColors.InkSecondary),
                 modifier = Modifier.padding(top = DesignSpacing.Space2),
             )
         }
@@ -305,11 +305,11 @@ private fun AudioFocusRow(graph: AppGraph) {
         ) {
             Text(
                 stringResource(Res.string.settings_audio_focus),
-                style = TextStyle(fontSize = 14.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
+                style = TextStyle(fontSize = 16.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
             )
             Text(
                 stringResource((AudioFocusOptions.firstOrNull { it.first == current } ?: AudioFocusOptions.first()).second),
-                style = TextStyle(fontSize = 12.sp, color = DesignColors.InkSecondary),
+                style = TextStyle(fontSize = 14.sp, color = DesignColors.InkSecondary),
                 modifier = Modifier.padding(top = DesignSpacing.Space2),
             )
         }
@@ -332,7 +332,7 @@ private fun LinkRow(label: StringResource, url: String) {
     val uriHandler = LocalUriHandler.current
     Text(
         stringResource(label),
-        style = TextStyle(fontSize = 14.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
+        style = TextStyle(fontSize = 16.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
         modifier = Modifier
             .fillMaxWidth()
             .clickable { uriHandler.openUri(url) }
@@ -359,11 +359,11 @@ private fun VersionsRow(graph: AppGraph) {
     ) {
         Text(
             stringResource(Res.string.settings_versions),
-            style = TextStyle(fontSize = 14.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
+            style = TextStyle(fontSize = 16.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
         )
         Text(
             parts.joinToString(" · "),
-            style = TextStyle(fontSize = 12.sp, color = DesignColors.InkSecondary),
+            style = TextStyle(fontSize = 14.sp, color = DesignColors.InkSecondary),
             maxLines = 1,
             overflow = TextOverflow.Ellipsis,
             modifier = Modifier.padding(top = DesignSpacing.Space2),
@@ -378,7 +378,7 @@ private fun LicensesRow() {
     var open by remember { mutableStateOf(false) }
     Text(
         stringResource(Res.string.settings_licenses),
-        style = TextStyle(fontSize = 14.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
+        style = TextStyle(fontSize = 16.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
         modifier = Modifier
             .fillMaxWidth()
             .clickable { open = true }
@@ -398,7 +398,7 @@ private fun LicensesRow() {
                 item("intro") {
                     Text(
                         stringResource(Res.string.settings_licenses_intro),
-                        style = TextStyle(fontSize = 12.sp, color = DesignColors.InkSecondary),
+                        style = TextStyle(fontSize = 14.sp, color = DesignColors.InkSecondary),
                         modifier = Modifier.padding(horizontal = 24.dp, vertical = 12.dp),
                     )
                 }
@@ -426,7 +426,7 @@ private fun LicensesRow() {
                         }
                         Text(
                             c.license,
-                            style = TextStyle(fontSize = 12.sp, color = DesignColors.InkSecondary),
+                            style = TextStyle(fontSize = 14.sp, color = DesignColors.InkSecondary),
                         )
                     }
                 }
@@ -465,11 +465,11 @@ private fun ContentLocaleRow(
         Column(Modifier.weight(1f)) {
             Text(
                 title,
-                style = TextStyle(fontSize = 14.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
+                style = TextStyle(fontSize = 16.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
             )
             Text(
                 subtitle,
-                style = TextStyle(fontSize = 12.sp, color = DesignColors.InkSecondary),
+                style = TextStyle(fontSize = 14.sp, color = DesignColors.InkSecondary),
                 modifier = Modifier.padding(top = DesignSpacing.Space2),
             )
         }
@@ -525,7 +525,7 @@ private fun LocalePickerDialog(
                 Text(
                     option.label,
                     style = TextStyle(
-                        fontSize = 14.sp,
+                        fontSize = 16.sp,
                         fontWeight = if (selected) FontWeight.SemiBold else FontWeight.Normal,
                         color = if (selected) DesignColors.Accent else DesignColors.Ink,
                     ),
@@ -577,7 +577,7 @@ private fun ThemeRow(current: String, onSelect: (String) -> Unit) {
     ) {
         Text(
             stringResource(Res.string.settings_theme),
-            style = TextStyle(fontSize = 14.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
+            style = TextStyle(fontSize = 16.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
             modifier = Modifier.weight(1f),
         )
         // The menu anchors to the value text, so it drops on the right under the current choice —
@@ -610,7 +610,7 @@ private fun LanguageRow(current: String, onSelect: (String) -> Unit) {
     ) {
         Text(
             stringResource(Res.string.settings_language),
-            style = TextStyle(fontSize = 14.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
+            style = TextStyle(fontSize = 16.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
             modifier = Modifier.weight(1f),
         )
         Text(

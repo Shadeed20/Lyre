@@ -477,7 +477,7 @@ private fun FilterPill(option: YtFilterOption, onClick: () -> Unit) {
             style = TextStyle(
                 fontSize = ChipTextSize,
                 color = when {
-                    option.selected -> Color.White
+                    option.selected -> DesignColors.OnAccent
                     option.disabled -> DesignColors.InkFaint
                     else -> DesignColors.InkSoft
                 },

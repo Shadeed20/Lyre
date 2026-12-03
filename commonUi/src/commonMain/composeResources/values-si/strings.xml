@@ -339,7 +339,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">YouTube සමඟ පුරන්න</string>
-    <string name="signin_preface_subtitle">සහ YMusic තුළ සියලු YouTube විශේෂාංග ලබා ගන්න</string>
+    <string name="signin_preface_subtitle">සහ Lyre තුළ සියලු YouTube විශේෂාංග ලබා ගන්න</string>
     <string name="signin_enables">පුරනය වීමෙන් සක්‍රිය වේ:</string>
     <string name="signin_feature_home">පුද්ගලීකරණය කළ YouTube මුල් පිටු සංග්‍රහය</string>
     <string name="signin_feature_subscriptions">දායකත්ව සංග්‍රහය</string>
@@ -617,6 +617,11 @@
     <string name="cookie_unlock_sign_out_title">වරන්නද?</string>
     <string name="cookie_unlock_sign_out_body">මෙය සුරැකි පුරනය මෙම පරිගණකයෙන් ඉවත් කරයි. නැවත පුරනය වීමට, YMusic යෙදුමෙන් QR කේතය ස්කෑන් කරන්න.</string>
     <string name="menu_details_comments">විස්තර සහ අදහස්</string>
+    <string name="lyrics">ගී පද</string>
+    <string name="lyrics_not_found">ගී පද හමු නොවීය</string>
+    <string name="lyrics_not_synced">සමමුහුර්ත නැත</string>
+    <string name="lyrics_timing">ගී පද කාලය</string>
+    <string name="lyrics_source">මූලාශ්‍රය: %1$s</string>
     <string name="menu_search_lyrics">ගී පද සොයන්න</string>
     <string name="menu_speed_pitch">වේගය සහ තාරතාව</string>
     <string name="link_open_failed">විවෘත කළ නොහැක: %1$s</string>
@@ -627,7 +632,7 @@
     <string name="cd_move_to_top">ඉහළට ගෙන යන්න</string>
     <string name="dialog_undo">පසුගමනය</string>
     <string name="dialog_save">සුරකින්න</string>
-    <string name="upgraded_message">YMusic %1$s වෙත යාවත්කාලීන විය</string>
+    <string name="upgraded_message">Lyre %1$s වෙත යාවත්කාලීන විය</string>
     <string name="upgraded_view_changelog">වෙනස්කම් බලන්න</string>
     <string name="menu_go_to_artist">කලාකරු වෙත යන්න</string>
     <string name="menu_go_to_album">ඇල්බමය වෙත යන්න</string>

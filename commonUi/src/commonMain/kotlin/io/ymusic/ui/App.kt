@@ -24,6 +24,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.systemBars
 import androidx.compose.foundation.layout.union
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.windowInsetsBottomHeight
 import androidx.compose.foundation.layout.windowInsetsTopHeight
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -42,8 +43,6 @@ import androidx.compose.material.icons.outlined.OndemandVideo
 import androidx.compose.material.icons.outlined.Palette
 import androidx.compose.material.icons.outlined.Person
 import androidx.compose.material.icons.outlined.Settings
-import androidx.compose.material3.CircularProgressIndicator
-import androidx.compose.material3.DrawerValue
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -55,7 +54,6 @@ import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.SwipeToDismissBox
 import androidx.compose.material3.SwipeToDismissBoxValue
 import androidx.compose.material3.Text
-import androidx.compose.material3.rememberDrawerState
 import androidx.compose.material3.rememberSwipeToDismissBoxState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
@@ -214,6 +212,9 @@ private val DownloadActions = setOf(LinkAction.DOWNLOAD, LinkAction.DOWNLOAD_M4A
 /** The sections a restart resumes; anything else (Settings, Downloads, …) resumes the last of these. */
 private val ResumableSections = setOf(AppSection.Discover, AppSection.Library, AppSection.YtMusic)
 
+/** The sections whose app bar leads to Play again on a phone. */
+private val HistorySections = setOf(AppSection.Discover, AppSection.YtMusic, AppSection.Library)
+
 /** The section state a shell hands to [App]: starts on the last resumable section the user had open. */
 @Composable
 fun rememberStartSection(graph: AppGraph): androidx.compose.runtime.MutableState<AppSection> = rememberSaveable {
@@ -235,7 +236,7 @@ fun App(
     val tag by graph.uiLanguage.collectAsStateWithLifecycle()
     val themePref by remember(graph) { graph.settings.flow(AppSettings.theme) }.collectAsStateWithLifecycle()
     val accentPref by remember(graph) { graph.settings.flow(AppSettings.themeAccent) }.collectAsStateWithLifecycle()
-    val palette = designPaletteFor(themePref, androidx.compose.foundation.isSystemInDarkTheme(), accentPref)
+    val palette = rememberDesignPalette(themePref, androidx.compose.foundation.isSystemInDarkTheme(), accentPref)
     var section by sectionState
     LaunchedEffect(graph.settings) {
         snapshotFlow { sectionState.value }
@@ -372,11 +373,11 @@ private fun AppRoot(
         val loginEpoch by accountController.loginEpoch.collectAsStateWithLifecycle()
         // App-level so a scan started in Library keeps running (and still notifies) across sections.
         val scanController = graph.scans
-        val drawer = rememberDrawerState(DrawerValue.Closed)
         var railToggled by rememberSaveable {
             mutableStateOf(graph.settings.flow(AppSettings.railExpanded).value.toBooleanStrictOrNull())
         }
-        var usesRail by remember { mutableStateOf(false) }
+        var bottomBarShown by remember { mutableStateOf(false) }
+        var bottomBarHeightPx by remember { mutableIntStateOf(0) }
         // Held above the shell: a TV drops the shell under Now Playing, and Back must find the rail as it was left.
         val tvRailFocused = remember { mutableStateOf(false) }
         if (catalogue == null) {
@@ -574,18 +575,6 @@ private fun AppRoot(
                 existing >= 0 && existing == layers.lastIndex -> Unit // already on top
                 existing >= 0 -> layers.add(layers.removeAt(existing))
                 else -> layers.add(AppLayer.Search(SearchSession.youtube(graph, scope)))
-            }
-        }
-        DisposableEffect(drawer, scope) {
-            GlobalShortcutActions.toggleNavDrawer = {
-                scope.launch { if (drawer.isOpen) drawer.close() else drawer.open() }
-            }
-            GlobalShortcutActions.closeNavDrawerIfOpen = {
-                if (drawer.isOpen) { scope.launch { drawer.close() }; true } else false
-            }
-            onDispose {
-                GlobalShortcutActions.toggleNavDrawer = {}
-                GlobalShortcutActions.closeNavDrawerIfOpen = { false }
             }
         }
         // Only while the tab row shows: a pushed page or Now Playing covers it.
@@ -881,18 +870,17 @@ private fun AppRoot(
         val premium by graph.premium.collectAsStateWithLifecycle()
         var updateRecheck by remember { mutableStateOf(0) }
         // The system back gesture/button walks the same path as the in-app back arrows: overlays
-        // close first (drawer, Now Playing); the search input steps back to its results; then one
+        // close first (Now Playing); the search input steps back to its results; then one
         // layer of the CURRENT section's stack pops; then the section's own drill-down (a Library
         // folder, playlist or album) steps up one level. A lateral section with nothing left to unwind
         // steps back to Discover — which restores its own retained stack — and only from Discover's
         // root is back left to the OS to exit the app.
         val nestedBack = remember { NestedBackStack() }
-        val backEnabled = drawer.isOpen || nowPlayingOpen || layers.isNotEmpty() || nestedBack.active ||
+        val backEnabled = nowPlayingOpen || layers.isNotEmpty() || nestedBack.active ||
             section != AppSection.Discover
         val onBack: () -> Unit = {
             val top = layers.lastOrNull()
             when {
-                drawer.isOpen -> scope.launch { drawer.close() }
                 nowPlayingOpen -> graph.pip.nowPlayingOpen.value = false
                 top is AppLayer.Search && top.session.editing && top.session.submitted != null ->
                     top.session.editing = false
@@ -932,14 +920,18 @@ private fun AppRoot(
         Box(
             Modifier.fillMaxSize()
                 .then(if (desktopLayoutHole) Modifier else Modifier.background(DesignColors.Surface))
-                // Every screen that shows the drawer's Menu button (nothing pushed) takes the edge swipe.
-                .drawerEdgeGestureExclusion(!usesRail && !drawer.isOpen && !nowPlayingOpen && layers.isEmpty()),
         ) {
             // The strip under the status bar is chrome too: it lifts with the app bar and rail beneath it.
             if (!desktopLayoutHole) {
                 Box(
                     Modifier.fillMaxWidth().windowInsetsTopHeight(WindowInsets.safeDrawing)
                         .background(chromeTone(scrollHost.scrolled)),
+                )
+            }
+            if (bottomBarShown && !desktopLayoutHole) {
+                Box(
+                    Modifier.align(Alignment.BottomCenter).fillMaxWidth().windowInsetsBottomHeight(WindowInsets.safeDrawing)
+                        .background(bottomBarColor()),
                 )
             }
             BoxWithConstraints(
@@ -952,7 +944,10 @@ private fun AppRoot(
                 val playerBar = desktopLayoutHole && railWindow
                 val railStartsOpen = windowStartsRailOpen(maxWidth)
                 val railExpanded = railToggled ?: railStartsOpen
-                SideEffect { usesRail = railWindow }
+                // The sign-in browser keeps the whole height, and nothing navigates while the keyboard is up.
+                val showBottomBar = !railWindow && keyboardOverlap() == 0.dp &&
+                    layers.lastOrNull().let { it !is AppLayer.Login && it !is AppLayer.Verify }
+                SideEffect { bottomBarShown = showBottomBar }
                 var railStartsOpenSeen by remember { mutableStateOf(railStartsOpen) }
                 LaunchedEffect(railStartsOpen) {
                     if (railStartsOpen != railStartsOpenSeen) {
@@ -981,12 +976,10 @@ private fun AppRoot(
                             AppSection.Telegram -> uriHandler.openUri(AppLinks(config).telegram)
                             else -> openSection(selected)
                         }
-                        scope.launch { drawer.close() }
                     }
                     val onCheckUpdate: (() -> Unit)? = graph.updates?.let {
                         {
                             checkingUpdate = true
-                            scope.launch { drawer.close() }
                         }
                     }
                     val navFrame: @Composable (@Composable () -> Unit) -> Unit = if (railWindow) {
@@ -994,7 +987,7 @@ private fun AppRoot(
                             AppRail(
                                 rail = RailContent(
                                     section = section,
-                                    sections = listedSections(catalogue != null, graph.guest, graph.openDonation != null),
+                                    sections = listedSections(catalogue != null, graph.guest),
                                     appVersion = graph.appVersion,
                                     premium = premium,
                                     updateWaiting = graph.updates?.status?.collectAsStateWithLifecycle()?.value is AppUpdateStatus.Offered,
@@ -1020,27 +1013,22 @@ private fun AppRoot(
                         }
                     } else {
                         { shell ->
-                            AppNavigationDrawer(
-                                drawerState = drawer,
-                                drawerContent = {
-                                    AppDrawer(
-                                        section = section,
-                                        appVersion = graph.appVersion,
-                                        guest = graph.guest,
-                                        showCatalogue = catalogue != null,
-                                        onSelect = selectSection,
-                                        premium = premium,
-                                        showDonate = graph.openDonation != null,
-                                        websiteUrl = AppLinks(config).website,
-                                        updates = graph.updates,
-                                        onCheckUpdate = onCheckUpdate,
-                                        open = drawer.isOpen,
-                                        startInset = WindowInsets.safeDrawing.asPaddingValues()
-                                            .calculateStartPadding(LocalLayoutDirection.current),
+                            Column(Modifier.fillMaxSize()) {
+                                Box(Modifier.weight(1f).fillMaxWidth()) { shell() }
+                                if (showBottomBar) {
+                                    AppBottomBar(
+                                        section,
+                                        onSelect = { selected ->
+                                            if (selected == section) {
+                                                while (layers.isNotEmpty()) popLayer()
+                                            } else {
+                                                selectSection(selected)
+                                            }
+                                        },
+                                        modifier = Modifier.onSizeChanged { bottomBarHeightPx = it.height },
                                     )
-                                },
-                                content = shell,
-                            )
+                                }
+                            }
                         }
                     }
                     // Desktop docks the player as a bar under the rail and the content, on the rail's plane.
@@ -1090,7 +1078,6 @@ private fun AppRoot(
                             LocalAppBarSlot provides appBarSlot,
                             LocalSnackbar provides showSnackbar,
                             LocalScanController provides scanController,
-                            LocalOpenNavDrawer provides if (railWindow) null else { { scope.launch { drawer.open() } } },
                             LocalDownloadLauncher provides downloadLauncher,
                             LocalYtPlaylistActions provides ytPlaylistActions,
                             LocalAvailableOffline provides availableOffline,
@@ -1131,7 +1118,12 @@ private fun AppRoot(
                                                     title = stringResource(
                                                         if (section == AppSection.Discover) discoverTab.label else section.label,
                                                     ),
-                                                    onMenu = if (railWindow) null else { { scope.launch { drawer.open() } } },
+                                                    onBack = if (!railWindow && BottomDestination.entries.none { it.section == section }) onBack else null,
+                                                    onHistory = if (!railWindow && !graph.guest && section in HistorySections) {
+                                                        { openSection(AppSection.PlayAgain) }
+                                                    } else {
+                                                        null
+                                                    },
                                                     onSearch = sectionSearch,
                                                     // Inline tabs sit right after the title, so the slot
                                                     // reserves the widest tab label — the tabs must not
@@ -1249,8 +1241,6 @@ private fun AppRoot(
                                                     discoverTabs,
                                                     onSelect = { discoverTab = it },
                                                     onDragProgress = { discoverDrag = it },
-                                                    leadingEdgeReserve = NavDrawerEdgeReserve,
-                                                    onLeadingEdgeSwipe = if (railWindow) null else { { scope.launch { drawer.open() } } },
                                                 ) { current ->
                                                     DiscoverFeed(
                                                         graph,
@@ -1341,7 +1331,7 @@ private fun AppRoot(
                             }
                         }
                     }
-                    // The rail and the drawer host the content at different tree positions: movable content
+                    // The rail and the bottom bar host the content at different tree positions: movable content
                     // carries its remembered state across a switch instead of re-creating it.
                     val latestShellContent by rememberUpdatedState(shellContent)
                     val movableShell = remember { movableContentOf { latestShellContent() } }
@@ -1367,33 +1357,36 @@ private fun AppRoot(
                 *songActions.provided(),
             ) {
                 if (nowPlayingOpen) {
-                    NowPlayingScreen(
-                        graph,
-                        coordinator,
-                        onClose = {
-                            graph.pip.nowPlayingOpen.value = false
-                            nowPlayingPeeking = false
-                        },
-                        onPeek = { nowPlayingPeeking = it > 0.5f },
-                        onLogin = {
-                            graph.pip.nowPlayingOpen.value = false
-                            nowPlayingPeeking = false
-                            openLogin()
-                        },
-                        onOpenChannel = { url, title ->
-                            graph.pip.nowPlayingOpen.value = false
-                            nowPlayingPeeking = false
-                            openItem(
-                                io.ymusic.dynamicengine.yt.YtFeedItem(
-                                    kind = io.ymusic.dynamicengine.yt.YtFeedItem.KIND_CHANNEL,
-                                    id = url,
-                                    title = title,
-                                    channelId = url,
-                                    url = url,
-                                ),
-                            )
-                        },
-                    )
+                    val nowPlaying = @Composable {
+                        NowPlayingScreen(
+                            graph,
+                            coordinator,
+                            onClose = {
+                                graph.pip.nowPlayingOpen.value = false
+                                nowPlayingPeeking = false
+                            },
+                            onPeek = { nowPlayingPeeking = it > 0.5f },
+                            onLogin = {
+                                graph.pip.nowPlayingOpen.value = false
+                                nowPlayingPeeking = false
+                                openLogin()
+                            },
+                            onOpenChannel = { url, title ->
+                                graph.pip.nowPlayingOpen.value = false
+                                nowPlayingPeeking = false
+                                openItem(
+                                    io.ymusic.dynamicengine.yt.YtFeedItem(
+                                        kind = io.ymusic.dynamicengine.yt.YtFeedItem.KIND_CHANNEL,
+                                        id = url,
+                                        title = title,
+                                        channelId = url,
+                                        url = url,
+                                    ),
+                                )
+                            },
+                        )
+                    }
+                    if (desktopLayoutHole) nowPlaying() else ArtworkTheme(queue.currentItem?.displayThumbnailUrl, nowPlaying)
                 }
                 songActions.Dialogs()
                 DownloadDialogHost(graph, pendingDownload) { pendingDownload = null }
@@ -1403,7 +1396,8 @@ private fun AppRoot(
             }
             // Last, so messages land over everything — the shell, Now Playing — whichever screen is up.
             Box(Modifier.fillMaxSize()) {
-                val snackbarLift = if (nowPlayingOpen) 0.dp else with(LocalDensity.current) { miniHeightPx.toDp() }
+                val bottomBarPx = if (bottomBarShown) bottomBarHeightPx else 0
+                val snackbarLift = if (nowPlayingOpen) 0.dp else with(LocalDensity.current) { (miniHeightPx + bottomBarPx).toDp() }
                 SnackbarHost(
                     snackbarHostState,
                     Modifier.align(Alignment.BottomCenter).navigationBarsPadding().padding(bottom = snackbarLift),
@@ -1547,7 +1541,7 @@ private fun DiscoverFeed(
         // The user/library tab: spinner until the profile probe finishes, then the sign-in
         // preface when logged out or the account library when in.
         if (!profileReady) {
-            CenteredBox { CircularProgressIndicator() }
+            CenteredBox { PageLoadingIndicator() }
         } else if (signedIn) {
             // Cached like the other tabs (cleared with them on a locale/login epoch change).
             val session = remember(tab, localeEpoch, loginEpoch) {

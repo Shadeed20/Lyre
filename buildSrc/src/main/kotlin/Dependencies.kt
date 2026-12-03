@@ -27,6 +27,8 @@ object Versions {
     const val kotlinxSerialization = "1.9.0"
     const val kotlinxDateTime = "0.8.0"
     const val composeMultiplatform = "1.11.1"
+    const val composeMaterial3 = "1.11.0-alpha07" // the first line with the Expressive components; tracks composeMultiplatform
+    const val materialKolor = "4.1.1"
     const val navigationEvent = "1.0.1" // the androidx.navigationevent composeMultiplatform ships with
     const val okhttp = "5.4.0"
     const val okio = "3.17.0"
@@ -63,6 +65,9 @@ object Versions {
 }
 
 object Libs {
+    const val composeMaterial3 = "org.jetbrains.compose.material3:material3:${Versions.composeMaterial3}"
+    const val materialKolor = "com.materialkolor:material-kolor:${Versions.materialKolor}"
+
     object Kotlinx {
         const val coroutinesCore = "org.jetbrains.kotlinx:kotlinx-coroutines-core:${Versions.coroutines}"
         const val atomicfu = "org.jetbrains.kotlinx:atomicfu:${Versions.atomicfu}"

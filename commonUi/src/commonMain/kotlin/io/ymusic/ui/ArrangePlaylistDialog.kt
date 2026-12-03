@@ -279,8 +279,8 @@ private fun ArrangeRow(
             Icon(Icons.Default.DragHandle, stringResource(Res.string.cd_drag_to_reorder), Modifier.size(20.dp), tint = DesignColors.Outline)
         }
         Box {
-            Box(Modifier.size(44.dp).clip(RoundedCornerShape(6.dp)), contentAlignment = Alignment.Center) {
-                ArtImage(localArtUrl(song), RoundedCornerShape(6.dp)) { ThumbPlaceholder(Icons.Default.MusicNote, 18.dp) }
+            Box(Modifier.size(44.dp).clip(RoundedCornerShape(12.dp)), contentAlignment = Alignment.Center) {
+                ArtImage(localArtUrl(song), RoundedCornerShape(12.dp)) { ThumbPlaceholder(Icons.Default.MusicNote, 18.dp) }
             }
             if (stacked) {
                 Box(

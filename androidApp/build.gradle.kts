@@ -37,8 +37,8 @@ sentry {
 
 val appVersionName = appVersionName()
 
-// Outputs read YMusic-<versionName>-<abi>-release.apk.
-base { archivesName.set("YMusic-$appVersionName") }
+// Outputs read Lyre-<versionName>-<abi>-release.apk.
+base { archivesName.set("Lyre-$appVersionName") }
 
 // The ABIs every native the app needs — quickjs, mse, ffmpeg — is built for. A device on any other
 // ABI could install an APK carrying only some of them and crash at the first engine call.
@@ -53,7 +53,7 @@ android {
     ndkVersion = "28.2.13676358"
 
     defaultConfig {
-        applicationId = "io.ymusic.android"
+        applicationId = "app.lyre.music"
         minSdk = Versions.minSdk
         targetSdk = Versions.targetSdk
         versionCode = appVersionCode()
@@ -166,7 +166,7 @@ dependencies {
     implementation(project(":log-store")) // the app log (logs.db)
     // androidx.media.app.NotificationCompat.MediaStyle for the playback notification.
     implementation("androidx.media:media:1.7.0")
-    implementation(compose.material3)
+    implementation(Libs.composeMaterial3)
     implementation(compose.foundation)
     implementation(compose.materialIconsExtended)
     implementation(compose.components.resources)

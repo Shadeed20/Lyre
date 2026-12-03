@@ -339,7 +339,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">ورود با YouTube</string>
-    <string name="signin_preface_subtitle">و همه امکانات YouTube را در YMusic داشته باشید</string>
+    <string name="signin_preface_subtitle">و همه امکانات YouTube را در Lyre داشته باشید</string>
     <string name="signin_enables">ورود این امکانات را فعال می‌کند:</string>
     <string name="signin_feature_home">صفحه اصلی شخصی‌سازی‌شده YouTube</string>
     <string name="signin_feature_subscriptions">فید اشتراک‌ها</string>
@@ -617,6 +617,11 @@
     <string name="cookie_unlock_sign_out_title">از حساب خارج می‌شوید؟</string>
     <string name="cookie_unlock_sign_out_body">با این کار ورود ذخیره‌شده از این رایانه حذف می‌شود. برای ورود دوباره، کد QR را با برنامه YMusic اسکن کنید.</string>
     <string name="menu_details_comments">جزئیات و نظرات</string>
+    <string name="lyrics">متن ترانه</string>
+    <string name="lyrics_not_found">متن ترانه پیدا نشد</string>
+    <string name="lyrics_not_synced">همگام‌نشده</string>
+    <string name="lyrics_timing">زمان‌بندی متن</string>
+    <string name="lyrics_source">منبع: %1$s</string>
     <string name="menu_search_lyrics">جستجوی متن آهنگ</string>
     <string name="menu_speed_pitch">سرعت و زیر و بمی</string>
     <string name="link_open_failed">باز نمی‌شود: %1$s</string>
@@ -627,7 +632,7 @@
     <string name="cd_move_to_top">انتقال به بالا</string>
     <string name="dialog_undo">واگرد</string>
     <string name="dialog_save">ذخیره</string>
-    <string name="upgraded_message">YMusic به نسخهٔ %1$s به‌روز شد</string>
+    <string name="upgraded_message">Lyre به نسخهٔ %1$s به‌روز شد</string>
     <string name="upgraded_view_changelog">مشاهدهٔ تغییرات</string>
     <string name="menu_go_to_artist">رفتن به هنرمند</string>
     <string name="menu_go_to_album">رفتن به آلبوم</string>

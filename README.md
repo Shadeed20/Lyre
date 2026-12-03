@@ -1,3 +1,8 @@
+> [!NOTE]
+> This is **Lyre**, a personal fork of YMusic for Android: a Material 3 Expressive interface and synced lyrics.
+> It is not affiliated with the YMusic project. Building it: [`tools/lyre/README.md`](tools/lyre/README.md).
+> What follows is YMusic's own README.
+
 <p align="center">
   <img src="desktopApp/ymusic.png" alt="YMusic logo" width="112" height="112">
 </p>

@@ -339,7 +339,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Hasi saioa YouTuberekin</string>
-    <string name="signin_preface_subtitle">eta izan YouTuberen eginbide guztiak YMusicen</string>
+    <string name="signin_preface_subtitle">eta izan YouTuberen eginbide guztiak Lyreen</string>
     <string name="signin_enables">Saioa hasita, hauek izango dituzu:</string>
     <string name="signin_feature_home">YouTube hasierako jario pertsonalizatua</string>
     <string name="signin_feature_subscriptions">Harpidetzen jarioa</string>
@@ -617,6 +617,11 @@
     <string name="cookie_unlock_sign_out_title">Saioa amaitu nahi duzu?</string>
     <string name="cookie_unlock_sign_out_body">Gordetako saio-hasiera ordenagailu honetatik kenduko da. Berriro saioa hasteko, eskaneatu QR kodea YMusic aplikazioarekin.</string>
     <string name="menu_details_comments">Xehetasunak eta iruzkinak</string>
+    <string name="lyrics">Hitzak</string>
+    <string name="lyrics_not_found">Ez da hitzik aurkitu</string>
+    <string name="lyrics_not_synced">Sinkronizatu gabe</string>
+    <string name="lyrics_timing">Hitzen denbora</string>
+    <string name="lyrics_source">Iturria: %1$s</string>
     <string name="menu_search_lyrics">Bilatu letra</string>
     <string name="menu_speed_pitch">Abiadura eta tonua</string>
     <string name="link_open_failed">Ezin da ireki: %1$s</string>
@@ -627,7 +632,7 @@
     <string name="cd_move_to_top">Eraman goiko aldera</string>
     <string name="dialog_undo">Desegin</string>
     <string name="dialog_save">Gorde</string>
-    <string name="upgraded_message">YMusic %1$s bertsiora eguneratu da</string>
+    <string name="upgraded_message">Lyre %1$s bertsiora eguneratu da</string>
     <string name="upgraded_view_changelog">Ikusi aldaketak</string>
     <string name="menu_go_to_artist">Joan artistara</string>
     <string name="menu_go_to_album">Joan albumera</string>

@@ -339,7 +339,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Logi sisse YouTube'iga</string>
-    <string name="signin_preface_subtitle">ja saa kõik YouTube'i funktsioonid YMusicus</string>
+    <string name="signin_preface_subtitle">ja saa kõik YouTube'i funktsioonid Lyreus</string>
     <string name="signin_enables">Sisselogimine võimaldab:</string>
     <string name="signin_feature_home">Isikupärastatud YouTube'i avalehe voog</string>
     <string name="signin_feature_subscriptions">Tellimuste voog</string>
@@ -617,6 +617,11 @@
     <string name="cookie_unlock_sign_out_title">Kas logida välja?</string>
     <string name="cookie_unlock_sign_out_body">See eemaldab salvestatud sisselogimise sellest arvutist. Uuesti sisselogimiseks skanni QR-kood rakendusega YMusic.</string>
     <string name="menu_details_comments">Üksikasjad ja kommentaarid</string>
+    <string name="lyrics">Laulusõnad</string>
+    <string name="lyrics_not_found">Laulusõnu ei leitud</string>
+    <string name="lyrics_not_synced">Sünkroonimata</string>
+    <string name="lyrics_timing">Laulusõnade ajastus</string>
+    <string name="lyrics_source">Allikas: %1$s</string>
     <string name="menu_search_lyrics">Otsi laulusõnu</string>
     <string name="menu_speed_pitch">Kiirus ja helikõrgus</string>
     <string name="link_open_failed">Ei saa avada: %1$s</string>
@@ -627,7 +632,7 @@
     <string name="cd_move_to_top">Liiguta üles</string>
     <string name="dialog_undo">Võta tagasi</string>
     <string name="dialog_save">Salvesta</string>
-    <string name="upgraded_message">YMusic uuendati versioonile %1$s</string>
+    <string name="upgraded_message">Lyre uuendati versioonile %1$s</string>
     <string name="upgraded_view_changelog">Vaata muudatusi</string>
     <string name="menu_go_to_artist">Mine artisti juurde</string>
     <string name="menu_go_to_album">Mine albumisse</string>

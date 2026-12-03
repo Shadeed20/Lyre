@@ -30,7 +30,7 @@ import org.jetbrains.compose.resources.stringResource
 fun LinkPlayChooser(settings: SettingsStore, onPick: (LinkAction?) -> Unit) {
     val tag = settings.flow(AppSettings.uiLanguage).value.ifBlank { defaultUiLanguageTag() }
     remember(tag) { applyUiLocale(tag) }
-    val palette = designPaletteFor(
+    val palette = rememberDesignPalette(
         settings.flow(AppSettings.theme).value,
         androidx.compose.foundation.isSystemInDarkTheme(),
         settings.flow(AppSettings.themeAccent).value,

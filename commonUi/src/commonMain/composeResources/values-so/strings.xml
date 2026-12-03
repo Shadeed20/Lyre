@@ -339,7 +339,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Ku gal YouTube</string>
-    <string name="signin_preface_subtitle">oo YMusic gudihiisa ka hel dhammaan adeegyada YouTube</string>
+    <string name="signin_preface_subtitle">oo Lyre gudihiisa ka hel dhammaan adeegyada YouTube</string>
     <string name="signin_enables">Markaad gasho waxaa kuu furmaya:</string>
     <string name="signin_feature_home">Bogga hore ee YouTube oo kuu gaar ah</string>
     <string name="signin_feature_subscriptions">Bogga rukunka</string>
@@ -617,6 +617,11 @@
     <string name="cookie_unlock_sign_out_title">Ka bax?</string>
     <string name="cookie_unlock_sign_out_body">Tani waxay kombiyuutarkan ka tirtiraysaa galitaanka la kaydiyay. Si aad mar kale u gasho, ku baadh koodhka QR app-ka YMusic.</string>
     <string name="menu_details_comments">Faahfaahin iyo faallooyin</string>
+    <string name="lyrics">Erayada heesta</string>
+    <string name="lyrics_not_found">Erayo lama helin</string>
+    <string name="lyrics_not_synced">Lama waafajin</string>
+    <string name="lyrics_timing">Waqtiga erayada</string>
+    <string name="lyrics_source">Isha: %1$s</string>
     <string name="menu_search_lyrics">Raadi erayada heesta</string>
     <string name="menu_speed_pitch">Xawaaraha iyo teembada</string>
     <string name="link_open_failed">Lama furi karo: %1$s</string>
@@ -627,7 +632,7 @@
     <string name="cd_move_to_top">U dhaqaaji xagga sare</string>
     <string name="dialog_undo">Ka noqo</string>
     <string name="dialog_save">Kaydi</string>
-    <string name="upgraded_message">YMusic waxaa loo cusboonaysiiyay %1$s</string>
+    <string name="upgraded_message">Lyre waxaa loo cusboonaysiiyay %1$s</string>
     <string name="upgraded_view_changelog">Eeg isbeddelada</string>
     <string name="menu_go_to_artist">Booqo fanaanka</string>
     <string name="menu_go_to_album">Booqo albumka</string>

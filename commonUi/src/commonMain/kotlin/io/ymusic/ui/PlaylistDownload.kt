@@ -186,9 +186,9 @@ fun PlaylistDownloadScreen(graph: AppGraph, session: PlaylistDownloadSession, on
                     if (picked.any { it.id in offline }) confirming = picked else startDownload(picked)
                 },
                 enabled = count > 0,
-                modifier = Modifier.widthIn(max = CONTENT_MAX_WIDTH).fillMaxWidth().height(48.dp).focusRing(RoundedCornerShape(12.dp)),
-                shape = RoundedCornerShape(12.dp),
-                colors = ButtonDefaults.buttonColors(containerColor = downloadPrimary, contentColor = Color.White),
+                modifier = Modifier.widthIn(max = CONTENT_MAX_WIDTH).fillMaxWidth().height(48.dp).focusRing(RoundedCornerShape(16.dp)),
+                shape = RoundedCornerShape(16.dp),
+                colors = ButtonDefaults.buttonColors(containerColor = downloadPrimary, contentColor = DesignColors.OnAccent),
             ) {
                 Text(pluralText(Res.plurals.playlist_download_action, count, count), fontWeight = FontWeight.Bold)
             }
@@ -285,8 +285,8 @@ private fun OptionsCard(
             .widthIn(max = CONTENT_MAX_WIDTH)
             .fillMaxWidth()
             .padding(horizontal = DesignSpacing.Space16, vertical = DesignSpacing.Space8)
-            .clip(RoundedCornerShape(12.dp))
-            .border(1.dp, DesignColors.OutlineSoft, RoundedCornerShape(12.dp))
+            .clip(RoundedCornerShape(16.dp))
+            .border(1.dp, DesignColors.OutlineSoft, RoundedCornerShape(16.dp))
             .padding(DesignSpacing.Space16),
         verticalArrangement = Arrangement.spacedBy(DesignSpacing.Space8),
     ) {
@@ -408,10 +408,10 @@ private fun VideoCheckRow(
             colors = CheckboxDefaults.colors(checkedColor = DesignColors.Accent),
         )
         Box(
-            Modifier.size(width = 96.dp, height = 54.dp).clip(RoundedCornerShape(6.dp)).a11ySilent(),
+            Modifier.size(width = 96.dp, height = 54.dp).clip(RoundedCornerShape(12.dp)).a11ySilent(),
             contentAlignment = Alignment.Center,
         ) {
-            ThumbImage(video.thumbs, RoundedCornerShape(6.dp)) { ThumbPlaceholder(Icons.Outlined.Image, 20.dp) }
+            ThumbImage(video.thumbs, RoundedCornerShape(12.dp)) { ThumbPlaceholder(Icons.Outlined.Image, 20.dp) }
             Badges(video, Modifier.align(Alignment.BottomEnd).padding(DesignSpacing.Space2), textSize = 10, iconSize = 12.dp)
             if (downloaded) AvailableOfflineMark(Modifier.align(Alignment.TopStart))
         }

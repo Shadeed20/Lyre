@@ -1,8 +1,13 @@
 package io.ymusic.ui
 
 import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.ColorScheme
+import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.LocalContentColor
-import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.MaterialExpressiveTheme
+import androidx.compose.material3.MotionScheme
+import androidx.compose.material3.Shapes
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
@@ -16,6 +21,8 @@ import androidx.compose.ui.graphics.lerp
 import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.materialkolor.PaletteStyle
+import com.materialkolor.dynamicColorScheme
 
 /**
  * The wireframe design language (design/final/…html) as a resolvable palette: the mockups are the
@@ -61,6 +68,8 @@ data class DesignPalette(
     /** The search input's gray pill fill. */
     val FieldPill: Color,
     val BrandGreen: Color,
+    /** The Material scheme these roles were read from; null builds one from the roles. */
+    val scheme: ColorScheme? = null,
 ) {
     /** On-artwork badge fill — fixed across themes (sits on imagery, not the surface). */
     val BadgeInk = Color(0xFF333333)
@@ -178,16 +187,81 @@ fun accentHexOf(color: Color): String {
     return (channel(color.red) + channel(color.green) + channel(color.blue)).uppercase()
 }
 
-/** The palette for [AppSettings.theme] and [AppSettings.themeAccent]. */
+/** The palette for [AppSettings.theme] and [AppSettings.themeAccent]: a Material scheme grown from the accent. */
 fun designPaletteFor(theme: String, systemDark: Boolean, accentHex: String = ""): DesignPalette {
-    val base = when {
-        theme == "amoled" -> AmoledDesignColors
-        isDarkTheme(theme, systemDark) -> DarkDesignColors
-        else -> LightDesignColors
-    }
-    val accent = accentColorOf(accentHex)
-    return if (accent == base.Accent) base else base.copy(Accent = accent)
+    val dark = isDarkTheme(theme, systemDark)
+    return paletteOf(seedScheme(accentColorOf(accentHex), dark, amoled = theme == "amoled"), dark)
 }
+
+/**
+ * [designPaletteFor], except that with no accent picked ([accentHex] blank) the system's own wallpaper
+ * colors win where the platform has them.
+ */
+@Composable
+fun rememberDesignPalette(theme: String, systemDark: Boolean, accentHex: String): DesignPalette {
+    val dark = isDarkTheme(theme, systemDark)
+    val system = if (accentHex.isBlank()) systemColorScheme(dark) else null
+    return remember(theme, dark, accentHex, system) {
+        if (system == null) {
+            designPaletteFor(theme, systemDark, accentHex)
+        } else {
+            paletteOf(if (theme == "amoled") system.onBlack() else system, dark)
+        }
+    }
+}
+
+/** The palette grown from [seed] (a cover's color), keeping [base]'s light, dark or pure-black ground. */
+fun seededPalette(seed: Color, base: DesignPalette): DesignPalette =
+    paletteOf(seedScheme(seed, base.isDark, amoled = base.isDark && base.Surface == Color.Black), base.isDark)
+
+private fun seedScheme(seed: Color, dark: Boolean, amoled: Boolean): ColorScheme =
+    dynamicColorScheme(seedColor = seed, isDark = dark, isAmoled = amoled, style = PaletteStyle.TonalSpot)
+
+private fun ColorScheme.onBlack(): ColorScheme = copy(
+    background = Color.Black,
+    surface = Color.Black,
+    surfaceDim = Color.Black,
+    surfaceContainerLowest = Color.Black,
+    surfaceContainerLow = lerp(Color.Black, surfaceContainerLow, 0.5f),
+    surfaceContainer = lerp(Color.Black, surfaceContainer, 0.6f),
+)
+
+private fun paletteOf(scheme: ColorScheme, dark: Boolean): DesignPalette = with(scheme) {
+    DesignPalette(
+        isDark = dark,
+        Accent = primary,
+        InkStrong = onSurface,
+        Ink = onSurface,
+        InkMuted = onSurfaceVariant,
+        InkSoft = onSurfaceVariant,
+        InkSecondary = onSurfaceVariant,
+        InkFaint = lerp(onSurfaceVariant, surface, 0.2f),
+        IconDots = onSurfaceVariant,
+        OnInk = surface,
+        OnAccent = onPrimary,
+        Placeholder = surfaceContainerHighest,
+        PlaceholderDim = surfaceContainerHigh,
+        PlaceholderIcon = lerp(onSurfaceVariant, surface, 0.4f),
+        StackNear = surfaceContainerHigh,
+        StackFar = surfaceContainer,
+        StackTab = surfaceContainerHighest,
+        Outline = outlineVariant,
+        OutlineSoft = outlineVariant,
+        Divider = lerp(surface, outlineVariant, 0.5f),
+        DividerMini = lerp(surface, outlineVariant, 0.5f),
+        Surface = surface,
+        SurfaceDim = surfaceContainer,
+        SurfaceElevated = surfaceContainer,
+        SettingsCard = surfaceContainerLow,
+        FieldPill = surfaceContainerHigh,
+        BrandGreen = Color(0xFF1DB954),
+        scheme = scheme,
+    )
+}
+
+/** The system's wallpaper-derived scheme (Android 12+); null where there is none. */
+@Composable
+internal expect fun systemColorScheme(dark: Boolean): ColorScheme?
 
 val LocalDesignColors = staticCompositionLocalOf { LightDesignColors }
 
@@ -244,7 +318,7 @@ object DesignSpacing {
 
     /** Settings section card: its margin from the screen edge, corner, and the gap above each header. */
     val SettingsCardInset = Space16
-    val SettingsCardCorner = 12.dp
+    val SettingsCardCorner = 24.dp
     val SettingsSectionGap = Space24
 
     /** Row insets inside the elevated-bar picker dialog ([ElevatedBarDialog]) — the choice rows align
@@ -275,7 +349,7 @@ fun gridMetricsFor(windowWidth: androidx.compose.ui.unit.Dp): GridMetrics {
     )
 }
 
-private fun schemeFor(c: DesignPalette) = with(c) {
+private fun schemeFor(c: DesignPalette): ColorScheme = c.scheme ?: with(c) {
     val base = if (isDark) darkColorScheme() else lightColorScheme()
     base.copy(
         primary = Accent,
@@ -302,16 +376,20 @@ private fun schemeFor(c: DesignPalette) = with(c) {
     )
 }
 
+/** Menus and snackbars take the extra-small shape; the rest is Material's own. */
+private val AppShapes = Shapes(extraSmall = RoundedCornerShape(16.dp))
+
 @Composable
 fun YMusicTheme(dark: Boolean = isSystemInDarkTheme(), content: @Composable () -> Unit) =
     YMusicTheme(if (dark) DarkDesignColors else LightDesignColors, content)
 
+@OptIn(ExperimentalMaterial3ExpressiveApi::class)
 @Composable
 fun YMusicTheme(palette: DesignPalette, content: @Composable () -> Unit) {
     val scheme = remember(palette) { schemeFor(palette) }
     CompositionLocalProvider(LocalDesignColors provides palette) {
         SyncSystemBars(palette.isDark)
-        MaterialTheme(colorScheme = scheme) {
+        MaterialExpressiveTheme(colorScheme = scheme, motionScheme = MotionScheme.expressive(), shapes = AppShapes) {
             // No root Surface sets it, so an uncolored Text would fall back to black in dark theme.
             CompositionLocalProvider(LocalContentColor provides palette.Ink) {
                 AccentRipple(palette.Accent) { TvFocus(palette, content) }

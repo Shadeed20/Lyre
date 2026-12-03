@@ -1,5 +1,12 @@
 package io.ymusic.ui
 
+import androidx.compose.animation.core.LinearEasing
+import androidx.compose.animation.core.animateFloat
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.infiniteRepeatable
+import androidx.compose.animation.core.rememberInfiniteTransition
+import androidx.compose.animation.core.tween
+import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.gestures.detectHorizontalDragGestures
 import androidx.compose.foundation.gestures.detectTapGestures
@@ -25,9 +32,16 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.StrokeJoin
+import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.drawscope.clipRect
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.LocalLayoutDirection
@@ -36,7 +50,9 @@ import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import io.ymusic.player.SkipSegment
+import kotlin.math.PI
 import kotlin.math.roundToInt
+import kotlin.math.sin
 
 /** Amber marks on the seek track — contrast against the orange fill, like the legacy skip overlay. */
 val DefaultSkipSegmentColor = Color(0xFFFFC107)
@@ -89,6 +105,9 @@ fun SlimSeekBar(
     skipFractions: List<Pair<Float, Float>> = emptyList(),
     skipColor: Color = DefaultSkipSegmentColor,
     a11y: SliderA11y? = null,
+    /** Draws the played part as a wave that travels while [moving] and lies flat otherwise; the thumb is a bar. */
+    wavy: Boolean = false,
+    moving: Boolean = false,
 ) {
     var widthPx by remember { mutableStateOf(0) }
     var dragging by remember { mutableStateOf<Float?>(null) }
@@ -101,9 +120,10 @@ fun SlimSeekBar(
     fun fractionAt(x: Float, width: Int) = ((if (rtl) width - x else x) / width).coerceIn(0f, 1f)
     val focus = remember { MutableInteractionSource() }
     val focused by focus.collectIsFocusedAsState()
+    val wave by animateFloatAsState(if (wavy && moving && dragging == null) 1f else 0f, tween(WAVE_SETTLE_MS))
     Box(
         modifier
-            .height(barHeight)
+            .height(if (wavy) WavyBarHeight else barHeight)
             .then(
                 if (a11y == null) {
                     Modifier
@@ -149,8 +169,9 @@ fun SlimSeekBar(
         Box(
             Modifier
                 .fillMaxWidth()
-                .height(trackHeight)
-                .clip(RoundedCornerShape(trackHeight / 2))
+                .then(if (wavy) Modifier.clipAfter(shown, rtl) else Modifier)
+                .height(if (wavy) WavyTrackHeight else trackHeight)
+                .clip(RoundedCornerShape(trackHeight))
                 .background(trackColor)
                 .drawWithContent {
                     drawContent()
@@ -172,7 +193,11 @@ fun SlimSeekBar(
             if (buffered > 0f) {
                 Box(Modifier.fillMaxWidth(buffered).fillMaxHeight().background(bufferedColor))
             }
-            Box(Modifier.fillMaxWidth(shown).fillMaxHeight().background(fillColor))
+            if (!wavy) Box(Modifier.fillMaxWidth(shown).fillMaxHeight().background(fillColor))
+        }
+        if (wavy) {
+            WavyFill(shown, wave, fillColor, rtl)
+            return@Box
         }
         Box(
             Modifier
@@ -192,3 +217,62 @@ fun SlimSeekBar(
 }
 
 private val FocusRing = 5.dp
+private val WavyBarHeight = 32.dp
+private val WavyTrackHeight = 6.dp
+private val WaveLength = 36.dp
+private val WaveHeight = 4.dp
+private val WavyThumbWidth = 5.dp
+private val WavyThumbGap = 5.dp
+private const val WAVE_SETTLE_MS = 350
+private const val WAVE_PERIOD_MS = 1_400
+
+/** Draws only what lies past [fraction], the thumb and its gap. */
+private fun Modifier.clipAfter(fraction: Float, rtl: Boolean): Modifier = drawWithContent {
+    val cut = fraction * size.width + (WavyThumbWidth / 2 + WavyThumbGap).toPx()
+    if (cut >= size.width) return@drawWithContent
+    if (rtl) {
+        clipRect(right = size.width - cut) { this@drawWithContent.drawContent() }
+    } else {
+        clipRect(left = cut) { this@drawWithContent.drawContent() }
+    }
+}
+
+@Composable
+private fun WavyFill(fraction: Float, amplitude: Float, color: Color, rtl: Boolean) {
+    val phase = if (amplitude > 0f) {
+        rememberInfiniteTransition().animateFloat(0f, 1f, infiniteRepeatable(tween(WAVE_PERIOD_MS, easing = LinearEasing)))
+    } else {
+        null
+    }
+    val path = remember { Path() }
+    Canvas(Modifier.fillMaxWidth().fillMaxHeight().graphicsLayer { scaleX = if (rtl) -1f else 1f }) {
+        val stroke = WavyTrackHeight.toPx()
+        val thumbWidth = WavyThumbWidth.toPx()
+        val thumbX = (fraction * size.width).coerceIn(thumbWidth / 2, (size.width - thumbWidth / 2).coerceAtLeast(thumbWidth / 2))
+        val end = thumbX - thumbWidth / 2 - WavyThumbGap.toPx() - stroke / 2
+        val middle = size.height / 2
+        if (end > stroke / 2) {
+            val length = WaveLength.toPx()
+            val height = WaveHeight.toPx() * amplitude
+            val shift = (phase?.value ?: 0f) * length
+            path.rewind()
+            var x = stroke / 2
+            path.moveTo(x, middle + height * waveAt(x - shift, length))
+            while (x < end) {
+                x = (x + WAVE_STEP_PX).coerceAtMost(end)
+                path.lineTo(x, middle + height * waveAt(x - shift, length))
+            }
+            drawPath(path, color, style = Stroke(stroke, cap = StrokeCap.Round, join = StrokeJoin.Round))
+        }
+        drawRoundRect(
+            color,
+            topLeft = Offset(thumbX - thumbWidth / 2, 0f),
+            size = Size(thumbWidth, size.height),
+            cornerRadius = CornerRadius(thumbWidth / 2),
+        )
+    }
+}
+
+private const val WAVE_STEP_PX = 3f
+
+private fun waveAt(x: Float, length: Float): Float = sin(x / length * 2f * PI.toFloat())

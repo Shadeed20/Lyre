@@ -1,0 +1,16 @@
+# Building Lyre on Windows
+
+Lyre is a personal fork of [YMusicV4](https://github.com/ymusic-io/YMusicV4) (GPL-3.0). It builds in WSL, without root.
+
+1. Once: `bash tools/lyre/setup-wsl.sh` installs the toolchain, the Android SDK and NDK, and the FFmpeg sources under
+   `~/lyre-build`.
+2. Once per CPU: `bash tools/lyre/ffmpeg-wsl.sh arm64-v8a` (also `x86_64` for an emulator).
+3. Every build: `bash tools/lyre/build-wsl.sh` mirrors the checkout into WSL and builds a release APK into `../apk`.
+   Its arguments replace the Gradle tasks; `LYRE_ABIS` picks the CPUs (default `arm64-v8a`).
+
+Debug builds crash on purpose when the engine thread stalls; on a slow emulator use a release build.
+
+Without `android.signing.*` in `secrets.properties`, releases are signed with WSL's debug key
+(`~/.android/debug.keystore`): keep that file, an APK signed with another key can't update an installed one.
+
+To take upstream changes: `git fetch upstream`, then merge `upstream/master`.

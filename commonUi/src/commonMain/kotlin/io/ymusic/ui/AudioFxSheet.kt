@@ -184,7 +184,7 @@ private fun RateChip(label: String, selected: Boolean, onClick: () -> Unit) {
             label,
             style = TextStyle(
                 fontSize = ChipTextSize,
-                color = if (selected) Color.White else DesignColors.InkSoft,
+                color = if (selected) DesignColors.OnAccent else DesignColors.InkSoft,
             ),
             modifier = Modifier
                 .clip(shape)

@@ -94,10 +94,10 @@ fun CatalogueScreen(modifier: Modifier = Modifier) {
 private fun CatalogueList() {
     LazyColumn(Modifier.fillMaxSize()) {
         item { CatLabel("App bars — ONE bar language (AppBars.kt): home · search input · search results · detail") }
-        item { DesignAppBar("Home", onMenu = {}, onSearch = {}) }
+        item { DesignAppBar("Home", onSearch = {}) }
         item { BarGap() }
         item {
-            DesignAppBar("Home", onMenu = {}, onSearch = {}, inlineContent = {
+            DesignAppBar("Home", onSearch = {}, inlineContent = {
                 DiscoverTabRow(DiscoverTab.Home, inline = true) {}
             })
         }
@@ -326,24 +326,6 @@ private fun CatalogueList() {
             CatalogueGridRow { inset ->
                 FeedGridCard(mockVideo.copy(thumbs = mockVideoThumbs), mockActions, onClick = {}, modifier = Modifier.weight(1f), inset = inset)
                 FeedGridCard(mockChannel.copy(thumbs = mockAvatarThumbs), mockActions, onClick = {}, modifier = Modifier.weight(1f), inset = inset)
-            }
-        }
-
-        item { CatLabel("AppDrawer") }
-        item {
-            var selected by remember { mutableStateOf(AppSection.Discover) }
-            Box(
-                Modifier
-                    .padding(horizontal = 16.dp)
-                    .height(560.dp)
-                    .border(1.dp, DesignColors.Outline)
-                    .clipToBounds(),
-            ) {
-                AppDrawer(
-                    section = selected,
-                    appVersion = "catalogue · mock",
-                    onSelect = { selected = it },
-                )
             }
         }
 

@@ -26,8 +26,10 @@ import java.io.File
  * the staged host CLI via `-Dio.ymusic.ffmpeg`.
  */
 object FfmpegBuild {
-    /** The ABIs the apk and the device tests ship; every Android native (quickjs, mse, ffmpeg) is built for each. */
-    val ANDROID_ABIS = listOf("armeabi-v7a", "arm64-v8a", "x86", "x86_64")
+    /** The ABIs the apk and the device tests ship; every Android native (quickjs, mse, ffmpeg) is built for each.
+     *  Read per build: the Gradle daemon outlives the environment it started in. */
+    val ANDROID_ABIS: List<String>
+        get() = System.getenv("LYRE_ABIS")?.split(',')?.filter { it.isNotBlank() } ?: listOf("armeabi-v7a", "arm64-v8a", "x86", "x86_64")
 
     fun root(project: Project): File = project.rootProject.projectDir.parentFile.resolve("ffmpeg-build")
 

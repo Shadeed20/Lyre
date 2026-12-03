@@ -65,97 +65,15 @@ internal fun AppLogo(size: Dp, modifier: Modifier = Modifier) {
     )
 }
 
-/** The sections the app's navigation lists, on both the drawer and the rail. */
-internal fun listedSections(showCatalogue: Boolean, guest: Boolean, showDonate: Boolean): List<AppSection> =
+/** The sections the rail lists. */
+internal fun listedSections(showCatalogue: Boolean, guest: Boolean): List<AppSection> =
     AppSection.entries
+        .filter { it !in UpstreamSections }
         .filter { it != AppSection.Catalogue || showCatalogue }
         .filter { it != AppSection.PlayAgain || !guest }
-        .filter { it != AppSection.Donate || showDonate }
 
-/** The navigation drawer (design/final/drawer.html): brand header + three nav sections. */
-@Composable
-fun AppDrawer(
-    section: AppSection,
-    appVersion: String?,
-    onSelect: (AppSection) -> Unit,
-    showCatalogue: Boolean = false,
-    guest: Boolean = false,
-    /** The updater: "Check for update" is highlighted while it has an update waiting. */
-    updates: AppUpdates? = null,
-    /** "Check for update", or null where the app cannot update itself (iOS). */
-    onCheckUpdate: (() -> Unit)? = null,
-    /** Shows the PREMIUM badge. */
-    premium: Boolean = false,
-    /** Lists Donate (only where a donation screen exists). */
-    showDonate: Boolean = false,
-    websiteUrl: String = AppLinks(null).website,
-    /** Whether the drawer is open: each opening lands keyboard focus on the current section's item. */
-    open: Boolean = false,
-    /** The window inset the drawer's parent pads at its start: the sheet reaches under it, or a closed drawer leaves only the parent, not the window. */
-    startInset: Dp = 0.dp,
-) {
-    ModalDrawerSheet(
-        modifier = Modifier.offset(x = -startInset).width(DrawerSheetWidth + startInset),
-        drawerContainerColor = DesignColors.Surface,
-        drawerShape = RoundedCornerShape(0.dp),
-        windowInsets = WindowInsets(0),
-    ) {
-        Column(Modifier.fillMaxHeight().padding(start = startInset)) {
-            val updateStatus = updates?.status?.collectAsStateWithLifecycle()?.value
-            val updateWaiting = updateStatus is AppUpdateStatus.Offered
-            DrawerHeader(appVersion, premium, onCheckUpdate, updateWaiting, websiteUrl)
-            HorizontalDivider(color = DesignColors.Divider)
-            val listed = listedSections(showCatalogue, guest, showDonate)
-            // Keyed on open: Material3's drawer keeps its content composed while closed.
-            val activeItemFocus = remember { FocusRequester() }
-            LaunchedEffect(open) {
-                if (open && section in listed) activeItemFocus.requestFocus()
-            }
-            Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).listKeyboardNavigation().padding(vertical = 8.dp)) {
-                listed
-                    .groupBy { it.group }
-                    .entries
-                    .forEachIndexed { index, (_, sections) ->
-                        if (index > 0) {
-                            HorizontalDivider(color = DesignColors.Divider, modifier = Modifier.padding(vertical = 4.dp))
-                        }
-                        sections.forEach { s ->
-                            val active = s == section
-                            DrawerItem(s, active = active, focusRequester = if (active) activeItemFocus else null) { onSelect(s) }
-                        }
-                    }
-            }
-        }
-    }
-}
-
-@Composable
-private fun DrawerHeader(appVersion: String?, premium: Boolean, onCheckUpdate: (() -> Unit)?, updateWaiting: Boolean, websiteUrl: String) {
-    Column(Modifier.fillMaxWidth().padding(start = 18.dp, end = 18.dp, top = 16.dp, bottom = 13.dp)) {
-        Row(horizontalArrangement = Arrangement.spacedBy(16.dp), verticalAlignment = Alignment.CenterVertically) {
-            AppLogo(46.dp)
-            Column {
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
-                    Text(
-                        stringResource(Res.string.app_name),
-                        style = TextStyle(fontSize = 16.sp, fontWeight = FontWeight.ExtraBold, color = DesignColors.InkStrong),
-                    )
-                    if (premium) {
-                        PremiumBadge()
-                    }
-                }
-                appVersion?.let {
-                    Text(
-                        it,
-                        style = TextStyle(fontSize = 11.sp, color = DesignColors.InkFaint),
-                        modifier = Modifier.padding(top = 4.dp),
-                    )
-                }
-            }
-        }
-        DrawerLinks(onCheckUpdate, updateWaiting, websiteUrl)
-    }
-}
+/** YMusic's own support channels: not where this build's users should be sent. */
+private val UpstreamSections = setOf(AppSection.Donate, AppSection.Telegram, AppSection.Feedback)
 
 @Composable
 internal fun PremiumBadge() {

@@ -196,6 +196,18 @@ internal fun AudioOnlyArtWave(
     }
 }
 
+/** The cover filling the hole, with the song-change transition. */
+@Composable
+private fun CoverArt(player: Player, url: String?, modifier: Modifier) {
+    // One decode for every size the hole animates through.
+    val decodeSize = IntSize(COVER_PX, COVER_PX)
+    val art = rememberArtTransition(url, decodeSize)
+    PrefetchNextArt(player, decodeSize)
+    Box(modifier.clipToBounds()) { ArtSquare(art) }
+}
+
+private const val COVER_PX = 1080
+
 private const val ART_FADE_OUT_MS = 260
 private const val ART_FADE_IN_MS = 420
 private const val ART_MIN_SHADE_MS = 220L
@@ -364,13 +376,16 @@ internal fun PlayerSurfaceHole(
     modifier: Modifier = Modifier,
     fill: Boolean = false,
     wave: Boolean = true,
+    /** Audio-only fills the hole with the cover alone. */
+    cover: Boolean = false,
     settings: SettingsStore? = null,
 ) {
     val audioOnly = showsAudioOnly(player)
     Box(modifier) {
         VideoHole(player, surface, Modifier.fillMaxSize(), fill = fill)
         if (audioOnly) {
-            if (wave) AudioOnlyArtWave(player, artUrl, Modifier.fillMaxSize())
+            if (cover) CoverArt(player, artUrl, Modifier.fillMaxSize())
+            else if (wave) AudioOnlyArtWave(player, artUrl, Modifier.fillMaxSize())
             else AudioOnlyCover(artUrl, Modifier.fillMaxSize())
         } else if (settings != null) {
             FpsBadge(player, settings, Modifier.align(Alignment.TopStart).padding(8.dp))

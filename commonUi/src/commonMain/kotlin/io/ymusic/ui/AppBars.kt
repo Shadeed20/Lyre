@@ -51,10 +51,10 @@ import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.ChevronLeft
 import androidx.compose.material.icons.filled.ChevronRight
 import androidx.compose.material.icons.filled.Close
-import androidx.compose.material.icons.filled.Menu
 import androidx.compose.material.icons.filled.Mic
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.outlined.FilterAlt
+import androidx.compose.material.icons.outlined.History
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -121,11 +121,11 @@ import io.ymusic.ui.resources.Res
 import io.ymusic.ui.resources.cd_back
 import io.ymusic.ui.resources.cd_clear
 import io.ymusic.ui.resources.cd_filter
-import io.ymusic.ui.resources.cd_menu
 import io.ymusic.ui.resources.cd_more_tabs
 import io.ymusic.ui.resources.cd_search
 import io.ymusic.ui.resources.cd_voice_search
 import io.ymusic.ui.resources.search_youtube
+import io.ymusic.ui.resources.section_play_again
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.stringResource
@@ -164,10 +164,6 @@ internal class ScrollHost(scrolled: Boolean = false) {
 
 /** The app shell's [ScrollHost]; null outside the shell. */
 internal val LocalScrollHost = compositionLocalOf<ScrollHost?> { null }
-
-/** Opens the app's navigation drawer; null outside the shell. Lets content (e.g. the Library tab
- *  switcher's leading-edge swipe) trigger the drawer without holding its state. */
-internal val LocalOpenNavDrawer = compositionLocalOf<(() -> Unit)?> { null }
 
 /** Report whether this screen's primary scroll container is scrolled away from its top, so the shell
  *  can lift the app bar. Resets when the content leaves composition. Content calls this and stays
@@ -242,7 +238,7 @@ internal fun ElevatedBarColumn(bottomShadow: Boolean = true, content: @Composabl
     // swallowed in the Scaffold topBar slot. The stops approximate the 6dp elevation blur the
     // ElevatedBarDialog bars cast (soft peak, gaussian-ish falloff), so every lifted bar in the
     // app reads identically.
-    val shadowAlpha by animateFloatAsState(if (elevated && bottomShadow) 1f else 0f)
+    val shadowAlpha by animateFloatAsState(if (elevated && bottomShadow && desktopLayoutHole) 1f else 0f)
     val tone = chromeTone(elevated)
     Column(
         Modifier
@@ -348,8 +344,8 @@ private fun <T : Any> UnderlineTabIndicator(selected: T?, entries: List<T>, boun
         Modifier
             .offset(x = indicatorX)
             .width(indicatorWidth)
-            .height(2.dp)
-            .background(DesignColors.Accent),
+            .height(3.dp)
+            .background(DesignColors.Accent, RoundedCornerShape(topStart = 3.dp, topEnd = 3.dp)),
     )
 }
 
@@ -357,7 +353,7 @@ private fun <T : Any> UnderlineTabIndicator(selected: T?, entries: List<T>, boun
 @Composable
 internal fun TabLabel(text: String, active: Boolean) {
     // Both weights are always laid out, one hidden, so selecting a tab never changes its width.
-    Box(Modifier.padding(horizontal = 8.dp, vertical = 7.dp), contentAlignment = Alignment.Center) {
+    Box(Modifier.padding(horizontal = 12.dp, vertical = 12.dp), contentAlignment = Alignment.Center) {
         TabLabelText(text, FontWeight.Medium, DesignColors.InkFaint, shown = !active)
         TabLabelText(text, FontWeight.SemiBold, DesignColors.Accent, shown = active)
     }
@@ -367,7 +363,7 @@ internal fun TabLabel(text: String, active: Boolean) {
 private fun TabLabelText(text: String, weight: FontWeight, color: Color, shown: Boolean) {
     Text(
         text,
-        style = TextStyle(fontSize = 13.sp, fontWeight = weight, color = color),
+        style = TextStyle(fontSize = 14.sp, fontWeight = weight, color = color),
         maxLines = 1,
         modifier = if (shown) Modifier else Modifier.alpha(0f).clearAndSetSemantics {},
     )
@@ -385,7 +381,7 @@ private val AppBarIconHitSize = 40.dp
 internal fun AppBarRow(content: @Composable RowScope.() -> Unit) {
     Row(
         // A bar without icon buttons (Settings, Downloads in rail mode) keeps their height.
-        Modifier.fillMaxWidth().padding(start = 8.dp, end = 8.dp, top = 6.dp, bottom = 7.dp).heightIn(min = AppBarIconHitSize),
+        Modifier.fillMaxWidth().padding(start = 8.dp, end = 8.dp, top = 12.dp, bottom = 10.dp).heightIn(min = AppBarIconHitSize),
         horizontalArrangement = Arrangement.spacedBy(8.dp),
         verticalAlignment = Alignment.CenterVertically,
         content = content,
@@ -397,7 +393,7 @@ internal fun AppBarRow(content: @Composable RowScope.() -> Unit) {
  *  inline content keeps a fixed position while the title text changes underneath it. */
 @Composable
 internal fun RowScope.AppBarTitle(text: String, fill: Boolean = true, reserveWidthOf: List<String> = emptyList()) {
-    val style = TextStyle(fontSize = 17.sp, fontWeight = FontWeight.Bold, color = DesignColors.Ink)
+    val style = TextStyle(fontSize = 24.sp, fontWeight = FontWeight.Bold, color = DesignColors.Ink, letterSpacing = (-0.4).sp)
     val modifier = if (fill) Modifier.weight(1f) else Modifier
     if (reserveWidthOf.isEmpty()) {
         Text(text, style = style, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = modifier.semantics { heading() })
@@ -411,19 +407,21 @@ internal fun RowScope.AppBarTitle(text: String, fill: Boolean = true, reserveWid
     }
 }
 
-/** The home shell's app bar (design/final/home.html): menu · title · [inline tabs on landscape] ·
+/** The home shell's app bar: [back] · title · [inline tabs on landscape] ·
+ *  [history] ·
  *  search. Bare (no elevation wrap) — the shell's ElevatedBarColumn carries it plus the tab row. */
 @Composable
 internal fun DesignAppBar(
     title: String,
-    onMenu: (() -> Unit)?,
     onSearch: (() -> Unit)?,
     titleReserveWidthOf: List<String> = emptyList(),
+    onBack: (() -> Unit)? = null,
+    onHistory: (() -> Unit)? = null,
     inlineContent: (@Composable () -> Unit)? = null,
 ) {
     AppBarRow {
-        if (onMenu != null) {
-            ActionIcon(Icons.Default.Menu, stringResource(Res.string.cd_menu), onClick = onMenu)
+        if (onBack != null) {
+            ActionIcon(Icons.AutoMirrored.Filled.ArrowBack, stringResource(Res.string.cd_back), onClick = onBack)
         } else {
             Spacer(Modifier.width(DesignSpacing.Space8))
         }
@@ -432,6 +430,9 @@ internal fun DesignAppBar(
             Box(Modifier.weight(1f).padding(start = 16.dp)) { inlineContent() }
         } else {
             Box(Modifier.weight(1f))
+        }
+        if (onHistory != null) {
+            ActionIcon(Icons.Outlined.History, stringResource(Res.string.section_play_again), onClick = onHistory)
         }
         if (onSearch != null) {
             ActionIcon(Icons.Default.Search, stringResource(Res.string.cd_search), onClick = onSearch)
@@ -473,7 +474,7 @@ internal fun SearchInputBar(
         Row(
             Modifier
                 .weight(1f)
-                .height(40.dp)
+                .height(52.dp)
                 .clip(RoundedCornerShape(999.dp))
                 .background(DesignColors.FieldPill)
                 // The trailing icon's own 8dp inset is the trailing padding while it shows.
@@ -801,9 +802,7 @@ private fun weightedRubberPeek(rawPx: Float, k: Float): Float {
     return s * k * (1f - exp(-abs(rawPx) / k))
 }
 
-/** Width of the start-edge zone that opens the nav drawer instead of switching tabs (on top of the
- *  system back-gesture inset). Passed as SwipeTabSwitcher's leadingEdgeReserve on drawer screens. */
-internal val NavDrawerEdgeReserve = 24.dp
+
 internal val PeekSpring = spring<Float>(stiffness = Spring.StiffnessMediumLow)
 
 /** Finger travel that commits a Now Playing dismiss (heavier than the tab-switch 56.dp). */

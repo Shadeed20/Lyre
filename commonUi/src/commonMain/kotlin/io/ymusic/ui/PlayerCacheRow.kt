@@ -64,7 +64,7 @@ internal fun PlayerCacheRow(graph: AppGraph) {
         Column(Modifier.weight(1f)) {
             Text(
                 stringResource(Res.string.settings_player_cache),
-                style = TextStyle(fontSize = 14.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
+                style = TextStyle(fontSize = 16.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
             )
             Text(
                 if (maxMb > 0) {
@@ -77,7 +77,7 @@ internal fun PlayerCacheRow(graph: AppGraph) {
                 } else {
                     stringResource(Res.string.settings_player_cache_off)
                 },
-                style = TextStyle(fontSize = 12.sp, color = DesignColors.InkSecondary),
+                style = TextStyle(fontSize = 14.sp, color = DesignColors.InkSecondary),
                 modifier = Modifier.padding(top = DesignSpacing.Space2),
             )
         }

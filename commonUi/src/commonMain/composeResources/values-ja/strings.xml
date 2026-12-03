@@ -334,7 +334,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">YouTube でサインイン</string>
-    <string name="signin_preface_subtitle">YMusic で YouTube のすべての機能を利用できます</string>
+    <string name="signin_preface_subtitle">Lyre で YouTube のすべての機能を利用できます</string>
     <string name="signin_enables">サインインすると次のことが可能になります：</string>
     <string name="signin_feature_home">あなたに合わせた YouTube ホームフィード</string>
     <string name="signin_feature_subscriptions">登録チャンネルのフィード</string>
@@ -608,6 +608,11 @@
     <string name="cookie_unlock_sign_out_title">サインアウトしますか？</string>
     <string name="cookie_unlock_sign_out_body">保存されているサインイン情報をこのパソコンから削除します。もう一度サインインするには、YMusic アプリで QR コードをスキャンしてください。</string>
     <string name="menu_details_comments">詳細とコメント</string>
+    <string name="lyrics">歌詞</string>
+    <string name="lyrics_not_found">歌詞が見つかりません</string>
+    <string name="lyrics_not_synced">未同期</string>
+    <string name="lyrics_timing">歌詞のタイミング</string>
+    <string name="lyrics_source">提供元: %1$s</string>
     <string name="menu_search_lyrics">歌詞を検索</string>
     <string name="menu_speed_pitch">速度とピッチ</string>
     <string name="link_open_failed">開けません: %1$s</string>
@@ -618,7 +623,7 @@
     <string name="cd_move_to_top">一番上へ移動</string>
     <string name="dialog_undo">元に戻す</string>
     <string name="dialog_save">保存</string>
-    <string name="upgraded_message">YMusic を %1$s にアップデートしました</string>
+    <string name="upgraded_message">Lyre を %1$s にアップデートしました</string>
     <string name="upgraded_view_changelog">変更履歴を見る</string>
     <string name="menu_go_to_artist">アーティストへ移動</string>
     <string name="menu_go_to_album">アルバムへ移動</string>

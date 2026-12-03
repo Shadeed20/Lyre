@@ -339,7 +339,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Mag-sign in gamit ang YouTube</string>
-    <string name="signin_preface_subtitle">at makuha ang lahat ng feature ng YouTube sa YMusic</string>
+    <string name="signin_preface_subtitle">at makuha ang lahat ng feature ng YouTube sa Lyre</string>
     <string name="signin_enables">Kapag nag-sign in, magagamit mo ang:</string>
     <string name="signin_feature_home">Personalized na YouTube home feed</string>
     <string name="signin_feature_subscriptions">Feed ng mga subscription</string>
@@ -617,6 +617,11 @@
     <string name="cookie_unlock_sign_out_title">Mag-sign out?</string>
     <string name="cookie_unlock_sign_out_body">Aalisin nito ang naka-save na sign-in sa computer na ito. Para mag-sign in ulit, i-scan ang QR code gamit ang YMusic app.</string>
     <string name="menu_details_comments">Mga detalye at komento</string>
+    <string name="lyrics">Lyrics</string>
+    <string name="lyrics_not_found">Walang nahanap na lyrics</string>
+    <string name="lyrics_not_synced">Hindi naka-sync</string>
+    <string name="lyrics_timing">Timing ng lyrics</string>
+    <string name="lyrics_source">Pinagmulan: %1$s</string>
     <string name="menu_search_lyrics">Hanapin ang lyrics</string>
     <string name="menu_speed_pitch">Bilis at pitch</string>
     <string name="link_open_failed">Hindi mabuksan: %1$s</string>
@@ -627,7 +632,7 @@
     <string name="cd_move_to_top">Ilipat sa itaas</string>
     <string name="dialog_undo">I-undo</string>
     <string name="dialog_save">I-save</string>
-    <string name="upgraded_message">Na-update ang YMusic sa %1$s</string>
+    <string name="upgraded_message">Na-update ang Lyre sa %1$s</string>
     <string name="upgraded_view_changelog">Tingnan ang changelog</string>
     <string name="menu_go_to_artist">Pumunta sa artist</string>
     <string name="menu_go_to_album">Pumunta sa album</string>

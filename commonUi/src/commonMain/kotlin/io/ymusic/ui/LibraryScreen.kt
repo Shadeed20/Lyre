@@ -286,7 +286,7 @@ fun LibraryScreen(graph: AppGraph, coordinator: PlaybackCoordinator) {
 
     val loaded = content
     when {
-        loaded == null -> CenteredBox { CircularProgressIndicator() }
+        loaded == null -> CenteredBox { PageLoadingIndicator() }
         loaded.isEmpty -> EmptyLibrary(graph.scanLibraryFolder, scanController)
         else -> {
             // Download location (a Library folder, root or nested) — the Folders tab marks it and its
@@ -430,14 +430,11 @@ fun LibraryScreen(graph: AppGraph, coordinator: PlaybackCoordinator) {
                 }
                 Box(Modifier.weight(1f)) {
                     CompositionLocalProvider(LocalLibraryReveal provides reveal) {
-                        val openDrawer = LocalOpenNavDrawer.current
                         SwipeTabSwitcher(
                             tab,
                             LibraryTab.entries,
                             onSelect = selectTab,
                             onDragProgress = { tabDrag = it },
-                            leadingEdgeReserve = NavDrawerEdgeReserve,
-                            onLeadingEdgeSwipe = openDrawer,
                             swipeEnabled = !holdingTab,
                         ) { current ->
                             tabStateHolder.SaveableStateProvider(current.name) {
@@ -629,7 +626,7 @@ private fun FoldersTab(
     Column(Modifier.fillMaxSize()) {
         val children = folders
         if (children == null) {
-            CenteredBox { CircularProgressIndicator() }
+            CenteredBox { PageLoadingIndicator() }
             return@Column
         }
         // Excluded folders show but don't open; the three-dot menu removes a root or excludes/includes
@@ -957,7 +954,7 @@ private fun CrumbText(label: String, last: Boolean, onClick: () -> Unit) {
         ),
         maxLines = 1,
         modifier = Modifier
-            .clip(RoundedCornerShape(6.dp))
+            .clip(RoundedCornerShape(12.dp))
             .clickable(enabled = !last, onClick = onClick)
             .padding(horizontal = 4.dp, vertical = 4.dp),
     )
@@ -1704,13 +1701,12 @@ private val OpenPlaylistSaver = listSaver<Pair<Long, String>?, Any>(
 /** The outlined chip from the mockup's quick-action row (`.qa .q`). */
 @Composable
 internal fun LibraryChip(label: String, selected: Boolean, icon: ImageVector? = null, onClick: () -> Unit) {
-    val content = if (selected) Color.White else DesignColors.Ink
+    val content = if (selected) DesignColors.OnAccent else DesignColors.Ink
     ChipTapArea(onClick, selected = selected) { indication ->
         Row(
             Modifier
                 .clip(RoundedCornerShape(999.dp))
-                .background(if (selected) DesignColors.Accent else Color.Transparent)
-                .border(1.dp, if (selected) DesignColors.Accent else DesignColors.OutlineSoft, RoundedCornerShape(999.dp))
+                .background(if (selected) DesignColors.Accent else DesignColors.FieldPill)
                 .then(indication)
                 .chipPadding(leadingIcon = icon != null),
             horizontalArrangement = Arrangement.spacedBy(DesignSpacing.Space4),
@@ -2104,7 +2100,7 @@ private fun GroupedList(
     val sort = rememberSortState(sortId, settings)
     val songSort = rememberSortState("$sortId.songs", settings)
     if (grouped == null) {
-        CenteredBox { CircularProgressIndicator() }
+        CenteredBox { PageLoadingIndicator() }
         return
     }
 
@@ -2223,7 +2219,7 @@ private fun LibraryGridCard(
     val contentAlpha = if (dimmed) 0.4f else 1f
     Column(
         Modifier
-            .clip(RoundedCornerShape(10.dp))
+            .clip(RoundedCornerShape(14.dp))
             .clickable(enabled = !dimmed, onClick = onClick)
             .padding(6.dp),
     ) {
@@ -2236,10 +2232,10 @@ private fun LibraryGridCard(
                 Modifier
                     .fillMaxSize()
                     .alpha(contentAlpha)
-                    .clip(RoundedCornerShape(10.dp)),
+                    .clip(RoundedCornerShape(14.dp)),
                 contentAlignment = Alignment.Center,
             ) {
-                ArtImage(artUrl, RoundedCornerShape(10.dp)) {
+                ArtImage(artUrl, RoundedCornerShape(14.dp)) {
                     ThumbPlaceholder(icon, 28.dp)
                 }
             }
@@ -2325,7 +2321,7 @@ internal fun LibraryThumb(
                 modifier = Modifier
                     .align(Alignment.BottomEnd)
                     .padding(4.dp)
-                    .background(badgeColor, RoundedCornerShape(3.dp))
+                    .background(badgeColor, RoundedCornerShape(8.dp))
                     .padding(horizontal = 4.dp, vertical = 1.dp),
             )
         }

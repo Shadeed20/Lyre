@@ -67,7 +67,7 @@ import io.ymusic.ui.GlobalShortcutActions
 import io.ymusic.ui.IncomingLinks
 import io.ymusic.ui.LinkAction
 import io.ymusic.ui.YMusicTheme
-import io.ymusic.ui.designPaletteFor
+import io.ymusic.ui.rememberDesignPalette
 import io.ymusic.ui.rememberStartSection
 import io.ymusic.ui.resources.Res
 import io.ymusic.ui.resources.dialog_cancel
@@ -1050,7 +1050,7 @@ private fun AppThemed(content: @androidx.compose.runtime.Composable () -> Unit) 
     val settings = remember { PrefsSettingsStore.open(context) }
     val theme by settings.flow(AppSettings.theme).collectAsStateWithLifecycle()
     val accent by settings.flow(AppSettings.themeAccent).collectAsStateWithLifecycle()
-    YMusicTheme(designPaletteFor(theme, androidx.compose.foundation.isSystemInDarkTheme(), accent), content)
+    YMusicTheme(rememberDesignPalette(theme, androidx.compose.foundation.isSystemInDarkTheme(), accent), content)
 }
 
 @androidx.compose.runtime.Composable
@@ -1058,6 +1058,7 @@ private fun Booting(content: @androidx.compose.runtime.Composable () -> Unit) {
     // The first frame App will paint, so the launch window → this → App never changes colour.
     val context = androidx.compose.ui.platform.LocalContext.current
     val theme = remember { PrefsSettingsStore.open(context).flow(AppSettings.theme).value }
-    val ground = designPaletteFor(theme, androidx.compose.foundation.isSystemInDarkTheme()).Surface
+    val accent = remember { PrefsSettingsStore.open(context).flow(AppSettings.themeAccent).value }
+    val ground = rememberDesignPalette(theme, androidx.compose.foundation.isSystemInDarkTheme(), accent).Surface
     Box(Modifier.fillMaxSize().background(ground), contentAlignment = Alignment.Center) { content() }
 }

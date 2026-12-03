@@ -344,7 +344,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Conectează-te cu YouTube</string>
-    <string name="signin_preface_subtitle">și obține toate funcțiile YouTube în YMusic</string>
+    <string name="signin_preface_subtitle">și obține toate funcțiile YouTube în Lyre</string>
     <string name="signin_enables">Conectarea îți oferă:</string>
     <string name="signin_feature_home">Pagină de pornire YouTube personalizată</string>
     <string name="signin_feature_subscriptions">Feed abonamente</string>
@@ -626,6 +626,11 @@
     <string name="cookie_unlock_sign_out_title">Te deconectezi?</string>
     <string name="cookie_unlock_sign_out_body">Conectarea salvată va fi eliminată de pe acest computer. Pentru a te conecta din nou, scanează codul QR cu aplicația YMusic.</string>
     <string name="menu_details_comments">Detalii și comentarii</string>
+    <string name="lyrics">Versuri</string>
+    <string name="lyrics_not_found">Nu s-au găsit versuri</string>
+    <string name="lyrics_not_synced">Nesincronizate</string>
+    <string name="lyrics_timing">Sincronizarea versurilor</string>
+    <string name="lyrics_source">Sursă: %1$s</string>
     <string name="menu_search_lyrics">Caută versurile</string>
     <string name="menu_speed_pitch">Viteză și tonalitate</string>
     <string name="link_open_failed">Nu se poate deschide: %1$s</string>
@@ -636,7 +641,7 @@
     <string name="cd_move_to_top">Mută sus</string>
     <string name="dialog_undo">Anulează</string>
     <string name="dialog_save">Salvează</string>
-    <string name="upgraded_message">YMusic a fost actualizat la %1$s</string>
+    <string name="upgraded_message">Lyre a fost actualizat la %1$s</string>
     <string name="upgraded_view_changelog">Vezi modificările</string>
     <string name="menu_go_to_artist">Spre artist</string>
     <string name="menu_go_to_album">Spre album</string>
