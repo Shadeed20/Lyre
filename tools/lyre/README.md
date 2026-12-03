@@ -10,8 +10,8 @@ Lyre is a personal fork of [YMusicV4](https://github.com/ymusic-io/YMusicV4) (GP
 
 Debug builds crash on purpose when the engine thread stalls; on a slow emulator use a release build.
 
-Without `android.signing.*` in `secrets.properties`, releases are signed with WSL's debug key
-(`~/.android/debug.keystore`): keep that file, an APK signed with another key can't update an installed one.
+Releases are signed with the key `~/.lyre-signing/env.sh` names (`YMUSIC_ANDROID_*`, read by `AndroidSigning.kt`); without it,
+with WSL's debug key. Keep a backup: an APK signed with another key can't update an installed one.
 
 ## Releasing
 

@@ -4,6 +4,8 @@
 # LYRE_ABIS picks the CPUs (comma-separated; arm64-v8a when unset). APKs land in <repo>/../apk.
 set -euo pipefail
 source "$HOME/lyre-build/env.sh"
+# The release key, as YMUSIC_ANDROID_*. Without it the build is debug-signed.
+[ ! -f "$HOME/.lyre-signing/env.sh" ] || source "$HOME/.lyre-signing/env.sh"
 export LYRE_ABIS="${LYRE_ABIS:-arm64-v8a}"
 SRC="$(cd "$(dirname "$0")/../.." && pwd)"
 DST="$HOME/lyre-build/Lyre"
