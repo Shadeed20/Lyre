@@ -27,35 +27,19 @@
 >
 > Lyre is not affiliated with YMusic, YouTube or Google. Please report Lyre's bugs here, not to the YMusic team.
 
-## What Lyre adds
+## How Lyre differs from YMusic
 
-<!-- Keep this list current: each change people can see adds or edits a line here, in the same branch. -->
+<!-- Only the major differences from YMusic: no fixes, no small changes. A new one is added in the branch that makes it. -->
 
-### Interface
+### A new interface
 - Material 3 Expressive design, colored by your wallpaper (Android 12 and newer) or by an accent you pick
 - A bottom bar in place of the side drawer, and a floating mini player
 - A new Now Playing screen that takes its colors from the cover, with the queue and lyrics as panels
-- Lyre's own name and icon; it installs beside YMusic
 
-### Lyrics
-- Synced lyrics that follow the song; tap a line to jump to it
+### Synced lyrics
+- Lines follow the song; tap one to jump to it
 - Found in the file's own tags, on YouTube Music and on LRCLIB
 - Search for another version or correct the timing; both are kept for that song
-
-### Playback and sharing
-- SponsorBlock: skips sponsors, self-promotion, like-and-subscribe reminders and parts that aren't music. It asks in a way
-  that doesn't tell the server which video you play
-- Share sends the YouTube link
-
-### Updates and settings
-- Finds new versions on this page, checks the download and offers to install it; or use **Check for update** in Settings
-- Source code, changelog and bug reports open Lyre's GitHub
-
-### Fixes
-- The equalizer, speed, caption style and other dialogs no longer flicker between two heights
-- Lyrics tags with several lines are read in full
-
-### From YMusic
 
 Everything else comes from YMusic: YouTube and YouTube Music browsing and search, downloads, the music on your device,
 the equalizer and audio effects, the sleep timer, widgets, Android Auto and Android TV.

@@ -18,7 +18,7 @@ with WSL's debug key. Keep a backup: an APK signed with another key can't update
 Installed copies update themselves from this repository's GitHub releases (`LyreReleases.kt`).
 
 1. Raise `lyre.versionName` and `lyre.versionCode` in `gradle.properties`; the code must grow, or phones ignore the release.
-   Check that the root README's "What Lyre adds" and "Thank you" cover what is new.
+   Check that the root README lists any new major difference from YMusic, and thanks any new library.
 2. Build (step 3 above).
 3. Write short notes to a file (the update dialog shows 7 lines), then `bash tools/lyre/publish-release.sh notes.md`
    to check the files it makes, and once more with `--publish` to release them.
