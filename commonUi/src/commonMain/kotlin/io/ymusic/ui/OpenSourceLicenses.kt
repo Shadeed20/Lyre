@@ -60,5 +60,6 @@ internal val OssComponents: List<OssComponent> = listOf(
     OssComponent("sqlite-jdbc (Xerial)", "Apache-2.0", "https://github.com/xerial/sqlite-jdbc", scope = "Desktop"),
     OssComponent("Java Native Access (JNA)", "Apache-2.0 / LGPL-2.1+", "https://github.com/java-native-access/jna", scope = "Desktop"),
     OssComponent("normalize (Doist)", "MIT", "https://github.com/Doist/doistx-normalize", scope = "iOS"),
+    OssComponent("SponsorBlock segment data", "CC BY-NC-SA 4.0", "https://sponsor.ajay.app"),
     OssComponent("Public Suffix List", "MPL-2.0", "https://publicsuffix.org", scope = "iOS"),
 )
