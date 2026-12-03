@@ -13,4 +13,17 @@ Debug builds crash on purpose when the engine thread stalls; on a slow emulator 
 Without `android.signing.*` in `secrets.properties`, releases are signed with WSL's debug key
 (`~/.android/debug.keystore`): keep that file, an APK signed with another key can't update an installed one.
 
+## Releasing
+
+Installed copies update themselves from this repository's GitHub releases (`LyreReleases.kt`).
+
+1. Raise `lyre.versionName` and `lyre.versionCode` in `gradle.properties`; the code must grow, or phones ignore the release.
+2. Build (step 3 above).
+3. Write short notes to a file (the update dialog shows 7 lines), then `bash tools/lyre/publish-release.sh notes.md`
+   to check the files it makes, and once more with `--publish` to release them.
+
+The APK must be signed with the same key as the installed one.
+
+## Upstream
+
 To take upstream changes: `git fetch upstream`, then merge `upstream/master`.
