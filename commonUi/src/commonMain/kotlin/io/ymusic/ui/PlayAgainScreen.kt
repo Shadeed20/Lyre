@@ -20,7 +20,6 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.MusicNote
 import androidx.compose.material.icons.filled.PlayArrow
-import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -116,7 +115,7 @@ fun PlayAgainScreen(graph: AppGraph, coordinator: PlaybackCoordinator) {
     val list = sessions
     when {
         code != null -> ErrorState(code) { reloads++ }
-        list == null -> CenteredBox { CircularProgressIndicator() }
+        list == null -> CenteredBox { PageLoadingIndicator() }
         list.isEmpty() -> EmptyState(stringResource(Res.string.play_again_empty), onReload = { reloads++ })
         else -> LazyVerticalGrid(
             columns = railStableAdaptive(PlayAgainCardMinWidth),
@@ -225,7 +224,7 @@ private fun QueueStrip(session: PlayAgainSession, modifier: Modifier) {
         val shown = session.stripThumbs.drop(first).take(fit)
         val more = session.queueSize - session.stripStart - first - shown.size
         Row(horizontalArrangement = Arrangement.spacedBy(gap), verticalAlignment = Alignment.CenterVertically) {
-            val tileShape = RoundedCornerShape(6.dp)
+            val tileShape = RoundedCornerShape(12.dp)
             shown.forEachIndexed { offset, url ->
                 val index = session.stripStart + first + offset
                 Box(

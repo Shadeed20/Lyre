@@ -23,7 +23,7 @@ import org.jetbrains.compose.resources.stringResource
 internal fun SettingsSection(title: StringResource, content: @Composable ColumnScope.() -> Unit) {
     Text(
         stringResource(title),
-        style = TextStyle(fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Accent),
+        style = TextStyle(fontSize = 14.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Accent),
         modifier = Modifier.semantics { heading() }.padding(
             start = DesignSpacing.SettingsCardInset + DesignSpacing.SettingsRowHorizontal,
             end = DesignSpacing.SettingsCardInset + DesignSpacing.SettingsRowHorizontal,

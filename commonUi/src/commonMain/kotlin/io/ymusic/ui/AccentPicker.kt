@@ -68,10 +68,10 @@ internal fun AccentRow(current: Color, onPick: (Color) -> Unit) {
     ) {
         Text(
             stringResource(Res.string.settings_accent_color),
-            style = TextStyle(fontSize = 14.sp, fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold, color = DesignColors.Ink),
+            style = TextStyle(fontSize = 16.sp, fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold, color = DesignColors.Ink),
             modifier = Modifier.weight(1f),
         )
-        Box(Modifier.size(20.dp).clip(CircleShape).background(current))
+        Box(Modifier.size(28.dp).clip(CircleShape).background(current))
     }
     if (open) {
         AccentPickerDialog(

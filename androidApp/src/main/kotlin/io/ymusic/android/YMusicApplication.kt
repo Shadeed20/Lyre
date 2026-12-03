@@ -108,6 +108,10 @@ import io.ymusic.ui.mediaStoreArtFetcher
 import io.ymusic.ui.playhistory.PlayHistoryStore
 import io.ymusic.ui.playhistory.playHistoryAndroidDriver
 import io.ymusic.ui.registerCompletedDownload
+import io.ymusic.ui.lyrics.LrcLibProvider
+import io.ymusic.ui.lyrics.LyricsService
+import io.ymusic.ui.lyrics.LyricsStore
+import io.ymusic.ui.lyrics.YtMusicLyricsProvider
 import io.ymusic.ui.sponsorblock.SqliteSponsorBlockStore
 import io.ymusic.ui.sponsorblock.sponsorBlockAndroidDriver
 import io.ymusic.ytmedia.YOUTUBE_USER_AGENT
@@ -746,6 +750,7 @@ class YMusicApplication : Application() {
             mediaStore = shared.mediaStore,
             playHistory = PlayHistoryStore(playHistoryAndroidDriver(this)),
             sponsorBlockStore = SqliteSponsorBlockStore(sponsorBlockAndroidDriver(this)),
+            lyrics = lyricsService(shared.http.image),
             scanLibraryFolder = { onProgress -> scanPickedFolder(shared.mediaStore, onProgress) },
             libraryFolderPicker = { pickAndRegisterFolder(shared.mediaStore) },
             canWriteFolder = { uri ->
@@ -1043,6 +1048,21 @@ class YMusicApplication : Application() {
                 .log(Logger.Level.WARN, "folder grant lost; soft-deleting its library rows")
             store.deleteBucket(bucket.id)
         }
+    }
+
+    private fun lyricsService(client: KmpHttpClient): LyricsService {
+        val lrcLib = LrcLibProvider(client, userAgent = "Lyre/${BuildConfig.VERSION_NAME}")
+        val ffmpeg = File(applicationInfo.nativeLibraryDir, "libffmpeg.so").takeIf { it.exists() }
+        val tags = ffmpeg?.let { FfmpegMetadataGetter(it.absolutePath, AndroidFfInputResolver(contentResolver)) }
+        return LyricsService(
+            online = listOf(YtMusicLyricsProvider(client), lrcLib),
+            catalogue = lrcLib,
+            store = LyricsStore(FileSystem.SYSTEM, File(filesDir, "lyrics").toOkioPath()),
+            embedded = tags?.let { getter ->
+                { uri -> getter.getMetadata(Uri.parse(uri)).container.metadataMap.lyrics.values.firstOrNull { !it.isNullOrBlank() } }
+            },
+            logger = rootLogger,
+        )
     }
 
     /** Scans each root [uris] into [store] via SAF + the bundled ffmpeg (content:// proxied over ymix),

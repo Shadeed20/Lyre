@@ -61,7 +61,7 @@ internal fun VoiceMicButton(
             .clickable(role = Role.Button, onClick = onClick),
         contentAlignment = Alignment.Center,
     ) {
-        Icon(Icons.Default.Mic, null, Modifier.size(24.dp), tint = if (listening) Color.White else DesignColors.Ink)
+        Icon(Icons.Default.Mic, null, Modifier.size(24.dp), tint = if (listening) DesignColors.OnAccent else DesignColors.Ink)
     }
 }
 

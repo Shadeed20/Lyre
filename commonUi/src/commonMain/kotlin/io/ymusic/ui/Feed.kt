@@ -392,7 +392,7 @@ fun FeedList(
         when (val s = state) {
             is Pager.State.Loading -> Column(modifier) {
                 topContent?.invoke()
-                CenteredBox { CircularProgressIndicator() }
+                CenteredBox { PageLoadingIndicator() }
             }
             is Pager.State.Failed -> Column(modifier) {
                 topContent?.invoke()
@@ -1035,13 +1035,12 @@ private fun YtChip.isReloading(state: Pager.State.Ready): Boolean =
  *  spins after the title while the page it filters to loads. */
 @Composable
 fun FeedChip(title: String, selected: Boolean, choice: Boolean = true, loading: Boolean = false, onClick: (() -> Unit)?) {
-    val contentColor = if (selected) Color.White else DesignColors.InkSoft
+    val contentColor = if (selected) DesignColors.OnAccent else DesignColors.InkMuted
     ChipTapArea(onClick, selected = selected.takeIf { choice }) { indication ->
         Row(
             Modifier
                 .clip(RoundedCornerShape(999.dp))
-                .background(if (selected) DesignColors.Accent else Color.Transparent)
-                .border(1.dp, if (selected) DesignColors.Accent else DesignColors.Outline, RoundedCornerShape(999.dp))
+                .background(if (selected) DesignColors.Accent else DesignColors.FieldPill)
                 .then(indication)
                 .chipPadding(),
             verticalAlignment = Alignment.CenterVertically,

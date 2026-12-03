@@ -4,20 +4,26 @@ Module detail for the one-line summary in the root [`AGENTS.md`](../AGENTS.md) �
 
 The shared Compose Multiplatform app UI (jvm + android; iOS later).
 
-- **Screens** — drawer navigation (Discover/YT Music/Library/Downloads/Settings); Discover feed tabs + search
+- **Screens** — bottom-bar navigation (Discover/YT Music/Library/Downloads/Settings); Discover feed tabs + search
   (live suggestions, paged results) over `:dynamic-engine`'s `yt` task methods; LibraryScreen over `:media-store`
   flows; the persistent mini-player + full Now Playing (transport, sleep timer, capability selectors, queue).
 
-- **Now Playing layouts** — a tall window stacks video, controls and queue; a wide one puts the queue in a side
+- **Now Playing layouts** — a tall window stacks the cover or video and the controls, with the queue and the lyrics as panels (`NowPlayingPanel`) in their place; a wide one puts the queue in a side
   pane, but only from `SideBySideMinWidth`, below which the pane would out-size the video and the layout stacks
   (video height capped so the list stays usable).
 
-- **Navigation shell** — phones use the drawer and the bottom mini-player. Windows at least 750dp wide and 480dp tall
+- **Theme** — `DesignPalette` reads every role from a Material color scheme: the system's wallpaper colors with no accent
+  picked (Android 12+), else a scheme grown from the accent (material-kolor). `ArtworkTheme` re-themes the player from
+  the cover.
+- **Lyrics** (`lyrics/`) — `LyricsService` answers from its store, then the file's own tags, then YouTube Music (by
+  video id) and LRCLIB (by cleaned title, `SongTitle`) at once; synced lyrics beat plain ones. A pick from the search
+  dialog or a timing correction is kept per song. `LyricsPane` shows them.
+- **Navigation shell** — phones use the bottom bar (`BottomBar.kt`) and the floating mini-player; Play again opens from the app bar. Windows at least 750dp wide and 480dp tall
   use `AppRail` (`Rail.kt`) instead: a left rail carrying the same sections and the mini-player, which hosts the shared
   video surface in its art tile. The expanded rail always sits beside the content (expanding moves it over) and starts
   open on desktop windows from 1200dp; touch windows start collapsed. The user's toggle is saved
   (`AppSettings.railExpanded`) and wins over that default at every start, until the window crosses 1200dp, which
-  hands it back to the width for the session; the drawer layout never touches it. A TV expands it while it holds focus. Now Playing and Search are the same screens on every size.
+  hands it back to the width for the session; the bottom-bar layout never touches it. A TV expands it while it holds focus. Now Playing and Search are the same screens on every size.
   Width-based layout reads `railStableWidth`, so expanding resizes cards without changing a column count.
 
 - **Screen-owned app bar** — a section screen with a mode of its own swaps the shell's app bar through

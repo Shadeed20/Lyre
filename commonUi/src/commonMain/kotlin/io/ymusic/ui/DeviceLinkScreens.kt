@@ -79,11 +79,11 @@ internal fun LinkDevicesRow(graph: AppGraph, signedIn: Boolean, onLogin: () -> U
         Column(Modifier.weight(1f)) {
             Text(
                 stringResource(Res.string.settings_link_devices),
-                style = TextStyle(fontSize = 14.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
+                style = TextStyle(fontSize = 16.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
             )
             Text(
                 stringResource(Res.string.settings_link_devices_hint),
-                style = TextStyle(fontSize = 12.sp, color = DesignColors.InkSecondary),
+                style = TextStyle(fontSize = 14.sp, color = DesignColors.InkSecondary),
                 modifier = Modifier.padding(top = DesignSpacing.Space2),
             )
         }
@@ -195,7 +195,7 @@ private fun LinkDevicesDialog(
             when {
                 done -> Text(
                     stringResource(Res.string.device_link_done),
-                    style = TextStyle(fontSize = 14.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
+                    style = TextStyle(fontSize = 16.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
                 )
                 busy -> Row(
                     verticalAlignment = Alignment.CenterVertically,

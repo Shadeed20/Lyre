@@ -107,11 +107,11 @@ internal fun CaptionStyleRow(graph: AppGraph) {
         Column(Modifier.weight(1f)) {
             Text(
                 stringResource(Res.string.settings_caption_style),
-                style = TextStyle(fontSize = 14.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
+                style = TextStyle(fontSize = 16.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
             )
             Text(
                 stringResource(Res.string.settings_caption_style_hint),
-                style = TextStyle(fontSize = 12.sp, color = DesignColors.InkSecondary),
+                style = TextStyle(fontSize = 14.sp, color = DesignColors.InkSecondary),
                 modifier = Modifier.padding(top = DesignSpacing.Space2),
             )
         }
@@ -235,7 +235,7 @@ private fun ValueSlider(
         )
         Text(
             label,
-            style = TextStyle(fontSize = 14.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Accent, textAlign = TextAlign.End),
+            style = TextStyle(fontSize = 16.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Accent, textAlign = TextAlign.End),
             modifier = Modifier.widthIn(min = DesignSpacing.Space48),
         )
     }

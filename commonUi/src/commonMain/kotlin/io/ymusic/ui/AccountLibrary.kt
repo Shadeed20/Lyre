@@ -23,7 +23,6 @@ import androidx.compose.material.icons.outlined.History
 import androidx.compose.material.icons.outlined.Schedule
 import androidx.compose.material.icons.outlined.Subscriptions
 import androidx.compose.material.icons.outlined.ThumbUp
-import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
@@ -70,7 +69,7 @@ internal fun AccountLibraryScreen(
 ) {
     val feedState by session.pager.state.collectAsStateWithLifecycle()
     if (feedState is Pager.State.Loading) {
-        CenteredBox { CircularProgressIndicator() }
+        CenteredBox { PageLoadingIndicator() }
         return
     }
     FeedList(

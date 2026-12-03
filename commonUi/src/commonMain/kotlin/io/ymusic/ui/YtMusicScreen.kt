@@ -118,7 +118,6 @@ fun YtMusicScreen(
     // Live swipe progress (−1..1) so the underline tracks the drag, not just the commit — same as
     // Discover / Library.
     var tabDrag by remember { mutableFloatStateOf(0f) }
-    val openDrawer = LocalOpenNavDrawer.current
     Column(Modifier.fillMaxSize()) {
         // The tab row is pinned under the app bar and elevates with it (one continuous surface),
         // exactly like Library's — the shell app bar drops its own bottom shadow for this section.
@@ -131,8 +130,6 @@ fun YtMusicScreen(
             tabs,
             onSelect = { tab = it },
             onDragProgress = { tabDrag = it },
-            leadingEdgeReserve = NavDrawerEdgeReserve,
-            onLeadingEdgeSwipe = openDrawer,
         ) { current ->
             if (current == YtMusicTab.Library && !signedIn) {
                 LoginPreface(onLogin)
@@ -321,14 +318,14 @@ internal fun PlayAllBar(onPlayAll: () -> Unit, onShuffleAll: () -> Unit) {
 @Composable
 internal fun PlayPill(icon: ImageVector, label: String, filled: Boolean, modifier: Modifier = Modifier, onClick: () -> Unit) {
     val shape = RoundedCornerShape(999.dp)
-    val content = if (filled) DesignColors.OnInk else DesignColors.Ink
+    val content = if (filled) DesignColors.OnAccent else DesignColors.Ink
     Row(
         modifier
             .clip(shape)
-            .then(if (filled) Modifier.background(DesignColors.InkStrong) else Modifier.border(1.dp, DesignColors.OutlineSoft, shape))
+            .background(if (filled) DesignColors.Accent else DesignColors.FieldPill)
             .clickable(onClick = onClick)
-            .padding(horizontal = DesignSpacing.Space16, vertical = DesignSpacing.Space8),
-        horizontalArrangement = Arrangement.spacedBy(DesignSpacing.Space4),
+            .padding(horizontal = 20.dp, vertical = 12.dp),
+        horizontalArrangement = Arrangement.spacedBy(DesignSpacing.Space8),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Icon(icon, null, Modifier.size(18.dp), tint = content)
@@ -338,7 +335,7 @@ internal fun PlayPill(icon: ImageVector, label: String, filled: Boolean, modifie
             Modifier.offset { IntOffset(0, -max(1, 0.4.dp.roundToPx())) },
             maxLines = 1,
             softWrap = false,
-            style = TextStyle(fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = content),
+            style = TextStyle(fontSize = 14.sp, fontWeight = FontWeight.SemiBold, color = content),
         )
     }
 }

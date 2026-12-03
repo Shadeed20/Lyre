@@ -107,13 +107,13 @@ import org.jetbrains.compose.resources.stringResource
  */
 
 internal val ListTitleStyle: TextStyle @Composable get() =
-    TextStyle(fontSize = 13.5.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink, lineHeight = 17.5.sp)
+    TextStyle(fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink, lineHeight = 20.sp)
 internal val ListTitleCompactStyle: TextStyle @Composable get() =
-    TextStyle(fontSize = 12.5.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink, lineHeight = 16.sp)
-internal val ListSubStyle: TextStyle @Composable get() = TextStyle(fontSize = 11.5.sp, color = DesignColors.InkSecondary)
+    TextStyle(fontSize = 14.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink, lineHeight = 18.sp)
+internal val ListSubStyle: TextStyle @Composable get() = TextStyle(fontSize = 13.sp, color = DesignColors.InkSecondary, lineHeight = 17.sp)
 internal val GridTitleStyle: TextStyle @Composable get() =
-    TextStyle(fontSize = 12.5.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink, lineHeight = 15.6.sp)
-internal val GridSubStyle: TextStyle @Composable get() = TextStyle(fontSize = 11.sp, color = DesignColors.InkSecondary)
+    TextStyle(fontSize = 14.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink, lineHeight = 18.sp)
+internal val GridSubStyle: TextStyle @Composable get() = TextStyle(fontSize = 12.sp, color = DesignColors.InkSecondary)
 
 /** What the ⋮ overflow offers for an item; empty = no overflow shown. */
 class ItemActions(
@@ -172,14 +172,6 @@ fun SectionHeader(
         horizontalArrangement = Arrangement.spacedBy(DesignSpacing.Space8),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        // The scanning anchor: a small accent tick before the title — the same accent the tab
-        // underline uses — so a section boundary registers in peripheral vision while scrolling,
-        // where a bold-only title blends into the item titles around it.
-        Box(
-            Modifier
-                .size(width = 4.dp, height = 16.dp)
-                .background(DesignColors.Accent, RoundedCornerShape(2.dp)),
-        )
         if (header != null && header.iconThumbs.isNotEmpty()) {
             Box(
                 Modifier.size(26.dp).clip(CircleShape),
@@ -192,9 +184,7 @@ fun SectionHeader(
         }
         Text(
             sectionTitle(header),
-            // A step above the 13.5sp item titles — with the tick, what makes headers land at a
-            // glance rather than reading as another row of metadata.
-            style = TextStyle(fontSize = 16.5.sp, fontWeight = FontWeight.ExtraBold, color = DesignColors.Ink),
+            style = TextStyle(fontSize = 20.sp, fontWeight = FontWeight.Bold, color = DesignColors.Ink, letterSpacing = (-0.2).sp),
             maxLines = 1,
             overflow = TextOverflow.Ellipsis,
             modifier = Modifier.weight(1f, fill = true).semantics { heading() },
@@ -317,7 +307,7 @@ fun FeedGridCard(
     // around the content (grid callers shave the inset off their gaps to keep the visual metrics).
     Column(
         modifier
-            .clip(RoundedCornerShape(12.dp))
+            .clip(RoundedCornerShape(20.dp))
             .then(if (onClick != null) Modifier.clickable(onClick = onClick) else Modifier)
             .a11yRowLabel(feedItemLabel(item))
             .padding(inset),
@@ -333,17 +323,17 @@ fun FeedGridCard(
                         .padding(horizontal = 6.dp)
                         .offset(y = (-4).dp)
                         .height(4.dp)
-                        .background(DesignColors.StackTab, RoundedCornerShape(topStart = 6.dp, topEnd = 6.dp)),
+                        .background(DesignColors.StackTab, RoundedCornerShape(topStart = 8.dp, topEnd = 8.dp)),
                 )
             }
             Box(
                 Modifier
                     .fillMaxWidth()
                     .aspectRatio(16f / 9f)
-                    .clip(RoundedCornerShape(5.dp)),
+                    .clip(RoundedCornerShape(16.dp)),
                 contentAlignment = Alignment.Center,
             ) {
-                ThumbImage(item.thumbs, RoundedCornerShape(5.dp)) {
+                ThumbImage(item.thumbs, RoundedCornerShape(16.dp)) {
                     ThumbPlaceholder(Icons.Outlined.Image, 22.dp)
                 }
                 WatchedBar(item, Modifier.align(Alignment.BottomCenter))
@@ -390,7 +380,7 @@ private fun ChannelGridCard(
 ) {
     Box(
         modifier
-            .clip(RoundedCornerShape(12.dp))
+            .clip(RoundedCornerShape(20.dp))
             .then(if (onClick != null) Modifier.clickable(onClick = onClick) else Modifier)
             .a11yRowLabel(feedItemLabel(item))
             .padding(inset),
@@ -425,7 +415,7 @@ fun ShowMoreButton(label: String, expanded: Boolean, onClick: () -> Unit, modifi
         Row(
             Modifier
                 .clip(RoundedCornerShape(999.dp))
-                .border(1.dp, DesignColors.OutlineSoft, RoundedCornerShape(999.dp))
+                .background(DesignColors.FieldPill)
                 .then(indication)
                 .chipPadding(),
             horizontalArrangement = Arrangement.spacedBy(4.dp, Alignment.CenterHorizontally),
@@ -471,7 +461,7 @@ internal fun ChannelCarousel(items: List<YtFeedItem>, onOpen: ((YtFeedItem) -> U
             Column(
                 Modifier
                     .width(CAROUSEL_CELL_WIDTH)
-                    .clip(RoundedCornerShape(12.dp))
+                    .clip(RoundedCornerShape(20.dp))
                     .then(itemModifier(i))
                     .then(if (onOpen != null) Modifier.clickable { onOpen(item) } else Modifier)
                     .padding(DesignSpacing.Space4),
@@ -644,10 +634,10 @@ private fun RectThumb(
         modifier
             .size(width = width, height = height)
             .then(if (stacked) Modifier.drawBehind { drawPlaylistStack(stackFar, stackNear) } else Modifier)
-            .clip(RoundedCornerShape(6.dp)),
+            .clip(RoundedCornerShape(14.dp)),
         contentAlignment = Alignment.Center,
     ) {
-        ThumbImage(item.thumbs, RoundedCornerShape(6.dp)) {
+        ThumbImage(item.thumbs, RoundedCornerShape(14.dp)) {
             ThumbPlaceholder(Icons.Outlined.Image, if (height < 80.dp) 21.dp else 30.dp)
         }
         WatchedBar(item, Modifier.align(Alignment.BottomCenter))
@@ -681,7 +671,7 @@ internal fun LiveBadge(textSize: Int, modifier: Modifier = Modifier) {
     Text(
         stringResource(Res.string.badge_live),
         style = TextStyle(fontSize = textSize.sp, fontWeight = FontWeight.Bold, color = Color.White),
-        modifier = modifier.background(Color(0xFFCC0000), RoundedCornerShape(3.dp)).padding(horizontal = 5.dp, vertical = 2.dp),
+        modifier = modifier.background(Color(0xFFCC0000), RoundedCornerShape(8.dp)).padding(horizontal = 5.dp, vertical = 2.dp),
     )
 }
 
@@ -696,7 +686,7 @@ internal fun Badges(item: YtFeedItem, modifier: Modifier, textSize: Int, iconSiz
         // just the icon when it didn't (YouTube Music cards). The glyph names the kind: an endless
         // Mix (RD… id) → infinity, an album → the record, anything else → the playlist mark.
         item.kind == YtFeedItem.KIND_PLAYLIST || item.itemCount != null -> Row(
-            modifier.background(DesignColors.BadgeScrim, RoundedCornerShape(3.dp)).padding(horizontal = 5.dp, vertical = 2.dp),
+            modifier.background(DesignColors.BadgeScrim, RoundedCornerShape(8.dp)).padding(horizontal = 5.dp, vertical = 2.dp),
             horizontalArrangement = Arrangement.spacedBy(3.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
@@ -713,7 +703,7 @@ internal fun Badges(item: YtFeedItem, modifier: Modifier, textSize: Int, iconSiz
             item.itemCount?.let { Text(it, style = badgeText) }
         }
         item.duration != null -> Row(
-            modifier.background(DesignColors.BadgeInk, RoundedCornerShape(3.dp)).padding(horizontal = 5.dp, vertical = 2.dp)
+            modifier.background(DesignColors.BadgeInk, RoundedCornerShape(8.dp)).padding(horizontal = 5.dp, vertical = 2.dp)
                 .spokenAs(
                     listOfNotNull(
                         if (item.musicVideo) stringResource(Res.string.a11y_kind_music_video) else null,
@@ -733,7 +723,7 @@ internal fun Badges(item: YtFeedItem, modifier: Modifier, textSize: Int, iconSiz
             Icons.Outlined.MusicNote,
             null,
             modifier
-                .background(DesignColors.BadgeInk, RoundedCornerShape(3.dp))
+                .background(DesignColors.BadgeInk, RoundedCornerShape(8.dp))
                 .padding(horizontal = 4.dp, vertical = 2.dp)
                 .size(iconSize)
                 .spokenAs(stringResource(Res.string.a11y_kind_music_video)),
@@ -743,7 +733,7 @@ internal fun Badges(item: YtFeedItem, modifier: Modifier, textSize: Int, iconSiz
             Icons.Outlined.Album,
             null,
             modifier
-                .background(DesignColors.BadgeScrim, RoundedCornerShape(3.dp))
+                .background(DesignColors.BadgeScrim, RoundedCornerShape(8.dp))
                 .padding(horizontal = 4.dp, vertical = 2.dp)
                 .size(iconSize)
                 .spokenAs(stringResource(Res.string.a11y_kind_album)),

@@ -19,6 +19,7 @@ import io.ymusic.settings.SettingsStore
 import io.ymusic.settings.flow
 import io.ymusic.settings.mapState
 import io.ymusic.settings.put
+import io.ymusic.ui.lyrics.LyricsService
 import io.ymusic.ui.playhistory.PlayAgainRecorder
 import io.ymusic.ui.playhistory.PlayHistoryStore
 import io.ymusic.ui.sponsorblock.InMemorySponsorBlockStore
@@ -256,6 +257,8 @@ class AppGraph(
      */
     sponsorBlockApi: SponsorBlockApi? = api?.let(::ServiceSponsorBlockApi),
     sponsorBlockStore: SponsorBlockStore = InMemorySponsorBlockStore(),
+    /** Finds song lyrics; null hides them. */
+    val lyrics: LyricsService? = null,
     // Kept last so shells pass it as the trailing lambda.
     val playerSurface: @Composable (modifier: Modifier) -> Unit,
 ) {
@@ -431,6 +434,9 @@ class AppGraph(
 
     /** Landscape Now Playing shows the queue beside the video, in full screen too; kept while the app runs. */
     val nowPlayingQueueShown = mutableStateOf(true)
+
+    /** The panel Now Playing has open; kept while the app runs. */
+    internal val nowPlayingPanel = mutableStateOf<NowPlayingPanel?>(null)
 
     /** Fullscreen only: how the video follows the phone's rotation, regardless of the system lock. */
     val videoRotation = mutableStateOf(VideoRotation.Free)

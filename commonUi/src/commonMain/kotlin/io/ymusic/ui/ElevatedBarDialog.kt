@@ -1,6 +1,5 @@
 package io.ymusic.ui
 
-import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.foundation.background
 import androidx.compose.foundation.focusable
 import androidx.compose.foundation.layout.Arrangement
@@ -17,6 +16,7 @@ import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -28,7 +28,6 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.focus.FocusDirection
 import androidx.compose.ui.focus.FocusManager
 import androidx.compose.ui.focus.FocusRequester
@@ -55,11 +54,10 @@ import androidx.compose.ui.zIndex
 
 /**
  * The app's standard picker/confirm dialog chrome (first used by the content-region picker): a
- * full-bleed [body] on [DesignColors.Surface], with the title and the button bar sitting on
- * [DesignColors.SurfaceElevated] behind a divider and casting a shadow onto the content when it can
- * scroll under them — the ElevatedBarColumn idiom. The body is bounded to a scrollable region; pass the
+ * full-bleed [body] between the title and the button bar, each with a divider while content can scroll
+ * under it. The body is bounded to a scrollable region; pass the
  * scroll edges of whatever scrollable it hosts ([androidx.compose.foundation.lazy.LazyListState] or a
- * [androidx.compose.foundation.ScrollState]) as [canScrollBackward]/[canScrollForward] so the shadows
+ * [androidx.compose.foundation.ScrollState]) as [canScrollBackward]/[canScrollForward] so the dividers
  * follow it. [buttons] fills the bottom bar (right-aligned). [maxWidth] widens it past the 560dp
  * picker width for a dialog with more to lay out (the download options). [titleAction] sits at the
  * title bar's end (the equalizer's preset menu). [dismissOnClickOutside] false keeps it open on a
@@ -79,10 +77,7 @@ fun ElevatedBarDialog(
     keyboardNav: Boolean = false,
     body: @Composable () -> Unit,
 ) {
-    // The title/button bars sit a step above the body. On dark, the full SurfaceElevated lift (0x12 →
-    // 0x1F) reads too strongly against the near-black body, so use the gentler SurfaceDim step there
-    // (the divider + scroll shadow still delineate the bars); light keeps the usual elevated grey.
-    val barColor = if (DesignColors.isDark) DesignColors.SurfaceDim else DesignColors.SurfaceElevated
+    val barColor = MaterialTheme.colorScheme.surfaceContainerHigh
     val wide = maxWidth > 560.dp
     // Dialog, not BasicAlertDialog: that one clamps its content to 560dp whatever the properties.
     val properties = if (wide) {
@@ -110,23 +105,22 @@ fun ElevatedBarDialog(
             var titleFocusable by remember { mutableStateOf(true) }
             LaunchedEffect(Unit) { titleFocus.requestFocus() }
             Surface(
-                shape = RoundedCornerShape(4.dp),
-                color = DesignColors.Surface,
+                shape = RoundedCornerShape(28.dp),
+                color = barColor,
                 modifier = Modifier
                     .then(if (wide) Modifier.padding(horizontal = 24.dp) else Modifier)
                     .widthIn(min = 280.dp, max = maxWidth)
                     .then(if (keyboardNav) Modifier.onKeyEvent { arrowMovesFocus(it, focusManager) } else Modifier),
             ) {
                 Column {
-                    val topShadow by animateDpAsState(if (canScrollBackward) 6.dp else 0.dp)
-                    Column(Modifier.fillMaxWidth().zIndex(1f).shadow(topShadow).background(barColor)) {
+                    Column(Modifier.fillMaxWidth().zIndex(1f).background(barColor)) {
                         Row(
                             Modifier.fillMaxWidth().padding(start = 24.dp, end = if (titleAction != null) 16.dp else 24.dp),
                             verticalAlignment = Alignment.CenterVertically,
                         ) {
                             Text(
                                 title,
-                                style = TextStyle(fontSize = 17.sp, fontWeight = FontWeight.Bold, color = DesignColors.Ink),
+                                style = TextStyle(fontSize = 22.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
                                 modifier = Modifier
                                     .weight(1f)
                                     .semantics { heading() }
@@ -136,18 +130,17 @@ fun ElevatedBarDialog(
                                     }
                                     .focusProperties { canFocus = titleFocusable }
                                     .focusable()
-                                    .padding(vertical = 16.dp),
+                                    .padding(top = 24.dp, bottom = 16.dp),
                             )
                             titleAction?.invoke()
                         }
-                        HorizontalDivider(color = DesignColors.Divider)
+                        if (canScrollBackward) HorizontalDivider(color = DesignColors.Outline)
                     }
                     Box(Modifier.weight(1f, fill = false).heightIn(max = bodyMax)) { body() }
-                    val bottomShadow by animateDpAsState(if (canScrollForward) 6.dp else 0.dp)
-                    Column(Modifier.fillMaxWidth().zIndex(1f).shadow(bottomShadow).background(barColor)) {
-                        HorizontalDivider(color = DesignColors.Divider)
+                    Column(Modifier.fillMaxWidth().zIndex(1f).background(barColor)) {
+                        if (canScrollForward) HorizontalDivider(color = DesignColors.Outline)
                         Row(
-                            Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 2.dp),
+                            Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 12.dp),
                             horizontalArrangement = Arrangement.End,
                             verticalAlignment = Alignment.CenterVertically,
                             content = buttons,

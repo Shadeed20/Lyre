@@ -9,6 +9,8 @@ import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.hasClickAction
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.onFirst
+import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.runComposeUiTest
 import androidx.compose.ui.unit.dp
@@ -38,11 +40,13 @@ class NowPlayingQueueTest {
                 setContent {
                     val graph = AppGraph(settings = InMemorySettingsStore(), engines = engines, player = player, playerSurface = {})
                     val coordinator = PlaybackCoordinator(graph, rememberCoroutineScope())
-                    // Portrait bounds: the phone layout with the sticky Up-next header above the rows.
+                    // Portrait bounds: the phone layout, where the queue is a panel.
                     Box(Modifier.requiredSize(400.dp, 800.dp)) {
                         NowPlayingScreen(graph, coordinator, onClose = {})
                     }
                 }
+                waitForIdle()
+                onNodeWithText("Up next").performClick()
                 waitForIdle()
 
                 // The handle is the row's unlabelled leading icon: 16dp row padding, then 18dp of glyph.

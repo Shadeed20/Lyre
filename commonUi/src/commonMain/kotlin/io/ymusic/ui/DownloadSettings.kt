@@ -184,7 +184,7 @@ internal fun DefaultDownloadLocationPrompt(graph: AppGraph) {
         ) {
             Text(
                 stringResource(Res.string.download_location_prompt_message, bucket.name),
-                style = TextStyle(fontSize = 14.sp, color = DesignColors.Ink),
+                style = TextStyle(fontSize = 16.sp, color = DesignColors.Ink),
                 modifier = Modifier.padding(horizontal = DesignSpacing.DialogRowHorizontal, vertical = DesignSpacing.Space16),
             )
         }
@@ -204,7 +204,7 @@ internal fun SettingRow(title: String, value: String, onClick: () -> Unit) {
     ) {
         Text(
             title,
-            style = TextStyle(fontSize = 14.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
+            style = TextStyle(fontSize = 16.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
             modifier = Modifier.weight(1f),
         )
         Text(value, style = TextStyle(fontSize = 13.sp, color = DesignColors.InkSecondary))
