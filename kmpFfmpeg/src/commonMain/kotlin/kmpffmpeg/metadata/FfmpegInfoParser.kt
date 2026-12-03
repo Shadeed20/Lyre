@@ -71,6 +71,7 @@ object FfmpegInfoParser {
         // Tag entries belong to whatever block is currently "open": the container's Metadata, or the
         // most recent stream's Metadata. `metaTarget` points at that map (or null = ignore tags).
         var metaTarget: MutableMap<String, String?>? = null
+        var openKey = ""
 
         for (raw in lines.subList(inputIdx + 1, lines.size)) {
             if (raw.isBlank()) continue
@@ -107,7 +108,13 @@ object FfmpegInfoParser {
                 metaTarget != null && indent >= 4 && ':' in content -> {
                     val key = content.substringBefore(':').trim()
                     val value = content.substringAfter(':').trim()
-                    if (key.isNotEmpty()) metaTarget[key] = value
+                    if (key.isNotEmpty()) {
+                        metaTarget[key] = value
+                        openKey = key
+                    } else if (openKey.lowercase().startsWith(MetadataMap.LYRICS_KEY_PREFIX)) {
+                        // A multi-line value continues on keyless lines; only lyrics are kept past the first.
+                        metaTarget[openKey] = "${metaTarget[openKey].orEmpty()}\n$value"
+                    }
                 }
 
                 // Any other indent<=4 header (Side data:, Chapters:, …) closes the current tag block.
