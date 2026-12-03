@@ -339,7 +339,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">YouTube ನೊಂದಿಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ</string>
-    <string name="signin_preface_subtitle">ಮತ್ತು YMusic ಒಳಗೇ YouTube ನ ಎಲ್ಲಾ ವೈಶಿಷ್ಟ್ಯಗಳನ್ನು ಪಡೆಯಿರಿ</string>
+    <string name="signin_preface_subtitle">ಮತ್ತು Lyre ಒಳಗೇ YouTube ನ ಎಲ್ಲಾ ವೈಶಿಷ್ಟ್ಯಗಳನ್ನು ಪಡೆಯಿರಿ</string>
     <string name="signin_enables">ಸೈನ್ ಇನ್ ಮಾಡುವುದರಿಂದ ಇವುಗಳು ಸಕ್ರಿಯಗೊಳ್ಳುತ್ತವೆ:</string>
     <string name="signin_feature_home">ವೈಯಕ್ತೀಕರಿಸಿದ YouTube ಮುಖಪುಟ ಫೀಡ್</string>
     <string name="signin_feature_subscriptions">ಸಬ್‌ಸ್ಕ್ರಿಪ್ಶನ್ ಫೀಡ್</string>
@@ -617,6 +617,11 @@
     <string name="cookie_unlock_sign_out_title">ಸೈನ್ ಔಟ್ ಮಾಡಬೇಕೇ?</string>
     <string name="cookie_unlock_sign_out_body">ಇದು ಈ ಕಂಪ್ಯೂಟರ್‌ನಿಂದ ಉಳಿಸಿದ ಸೈನ್ ಇನ್ ಅನ್ನು ತೆಗೆದುಹಾಕುತ್ತದೆ. ಮತ್ತೆ ಸೈನ್ ಇನ್ ಮಾಡಲು, YMusic ಆ್ಯಪ್ ಮೂಲಕ QR ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ.</string>
     <string name="menu_details_comments">ವಿವರಗಳು ಮತ್ತು ಕಾಮೆಂಟ್‌ಗಳು</string>
+    <string name="lyrics">ಸಾಹಿತ್ಯ</string>
+    <string name="lyrics_not_found">ಸಾಹಿತ್ಯ ಸಿಗಲಿಲ್ಲ</string>
+    <string name="lyrics_not_synced">ಸಿಂಕ್ ಆಗಿಲ್ಲ</string>
+    <string name="lyrics_timing">ಸಾಹಿತ್ಯದ ಸಮಯ</string>
+    <string name="lyrics_source">ಮೂಲ: %1$s</string>
     <string name="menu_search_lyrics">ಹಾಡಿನ ಸಾಹಿತ್ಯ ಹುಡುಕಿ</string>
     <string name="menu_speed_pitch">ವೇಗ ಮತ್ತು ಪಿಚ್</string>
     <string name="link_open_failed">ತೆರೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ: %1$s</string>
@@ -627,7 +632,7 @@
     <string name="cd_move_to_top">ಮೇಲಕ್ಕೆ ಸರಿಸಿ</string>
     <string name="dialog_undo">ರದ್ದುಮಾಡಿ</string>
     <string name="dialog_save">ಉಳಿಸಿ</string>
-    <string name="upgraded_message">YMusic ಅನ್ನು %1$s ಗೆ ನವೀಕರಿಸಲಾಗಿದೆ</string>
+    <string name="upgraded_message">Lyre ಅನ್ನು %1$s ಗೆ ನವೀಕರಿಸಲಾಗಿದೆ</string>
     <string name="upgraded_view_changelog">ಬದಲಾವಣೆಗಳನ್ನು ವೀಕ್ಷಿಸಿ</string>
     <string name="menu_go_to_artist">ಕಲಾವಿದರ ಬಳಿ ಹೋಗಿ</string>
     <string name="menu_go_to_album">ಆಲ್ಬಮ್ ಬಳಿ ಹೋಗಿ</string>

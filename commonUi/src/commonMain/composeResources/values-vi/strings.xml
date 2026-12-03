@@ -370,7 +370,7 @@
     <string name="cd_drag_to_reorder">Kéo để sắp xếp lại</string>
     <string name="cd_send">Gửi</string>
     <string name="cd_vote">Bình chọn</string>
-    <string name="cd_open_app">Mở YMusic</string>
+    <string name="cd_open_app">Mở Lyre</string>
     <string name="cd_stop_dismiss">Dừng và đóng</string>
     <string name="mini_player_nothing_playing">Không có gì đang phát</string>
     <string name="folder_picker_title">Chọn thư mục nhạc</string>
@@ -405,7 +405,7 @@
     <string name="settings_system_audio_fx">Dùng hiệu ứng âm thanh hệ thống</string>
     <string name="settings_system_audio_fx_hint">Cho phép ứng dụng equalizer trên thiết bị chỉnh âm thanh. Tắt equalizer trong ứng dụng.</string>
     <string name="signin_preface_title">Đăng nhập bằng YouTube</string>
-    <string name="signin_preface_subtitle">và dùng mọi tính năng của YouTube ngay trong YMusic</string>
+    <string name="signin_preface_subtitle">và dùng mọi tính năng của YouTube ngay trong Lyre</string>
     <string name="signin_enables">Đăng nhập để có:</string>
     <string name="signin_feature_home">Trang chủ YouTube dành riêng cho bạn</string>
     <string name="signin_feature_subscriptions">Nguồn cấp kênh đăng ký</string>
@@ -686,11 +686,16 @@
     <string name="cookie_unlock_sign_out_hint">Xoá thông tin đăng nhập đã lưu này.</string>
     <string name="cookie_unlock_sign_out_title">Đăng xuất?</string>
     <string name="cookie_unlock_sign_out_body">Thao tác này xoá thông tin đăng nhập đã lưu trên máy tính này. Để đăng nhập lại, hãy quét mã QR bằng ứng dụng YMusic.</string>
-    <string name="link_unsupported">YMusic không mở được liên kết này</string>
+    <string name="link_unsupported">Lyre không mở được liên kết này</string>
     <string name="link_open_failed">Không mở được: %1$s</string>
     <string name="link_queued_next">Sẽ phát tiếp theo</string>
     <string name="link_queued_last">Đã thêm vào cuối danh sách phát</string>
     <string name="menu_details_comments">Chi tiết &amp; bình luận</string>
+    <string name="lyrics">Lời bài hát</string>
+    <string name="lyrics_not_found">Không tìm thấy lời bài hát</string>
+    <string name="lyrics_not_synced">Chưa đồng bộ</string>
+    <string name="lyrics_timing">Căn thời gian lời</string>
+    <string name="lyrics_source">Nguồn: %1$s</string>
     <string name="menu_search_lyrics">Tìm lời bài hát</string>
     <string name="menu_speed_pitch">Tốc độ &amp; cao độ</string>
     <string name="playlist_menu_import_device">Nhập từ thiết bị</string>
@@ -739,7 +744,7 @@
     <string name="cd_move_to_top">Đưa lên đầu</string>
     <string name="dialog_undo">Hoàn tác</string>
     <string name="dialog_save">Lưu</string>
-    <string name="upgraded_message">YMusic đã được cập nhật lên %1$s</string>
+    <string name="upgraded_message">Lyre đã được cập nhật lên %1$s</string>
     <string name="upgraded_view_changelog">Xem nhật ký thay đổi</string>
     <string name="menu_go_to_artist">Đến nghệ sĩ</string>
     <string name="menu_go_to_album">Đến album</string>

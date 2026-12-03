@@ -339,7 +339,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">YouTube સાથે સાઇન ઇન કરો</string>
-    <string name="signin_preface_subtitle">અને YMusic ની અંદર YouTube ની બધી સુવિધાઓ મેળવો</string>
+    <string name="signin_preface_subtitle">અને Lyre ની અંદર YouTube ની બધી સુવિધાઓ મેળવો</string>
     <string name="signin_enables">સાઇન ઇન કરવાથી મળે છે:</string>
     <string name="signin_feature_home">વ્યક્તિગત YouTube હોમ ફીડ</string>
     <string name="signin_feature_subscriptions">સબ્સ્ક્રિપ્શન ફીડ</string>
@@ -617,6 +617,11 @@
     <string name="cookie_unlock_sign_out_title">સાઇન આઉટ કરવું છે?</string>
     <string name="cookie_unlock_sign_out_body">આનાથી આ કમ્પ્યુટર પરથી સેવ કરેલું સાઇન ઇન દૂર થશે. ફરી સાઇન ઇન કરવા, YMusic ઍપ વડે QR કોડ સ્કૅન કરો.</string>
     <string name="menu_details_comments">વિગતો અને ટિપ્પણીઓ</string>
+    <string name="lyrics">ગીતના શબ્દો</string>
+    <string name="lyrics_not_found">ગીતના શબ્દો મળ્યા નથી</string>
+    <string name="lyrics_not_synced">સમન્વયિત નથી</string>
+    <string name="lyrics_timing">શબ્દોનો સમય</string>
+    <string name="lyrics_source">સ્રોત: %1$s</string>
     <string name="menu_search_lyrics">ગીતના શબ્દો શોધો</string>
     <string name="menu_speed_pitch">ઝડપ અને પિચ</string>
     <string name="link_open_failed">ખોલી શકાતું નથી: %1$s</string>
@@ -627,7 +632,7 @@
     <string name="cd_move_to_top">ટોચ પર ખસેડો</string>
     <string name="dialog_undo">પૂર્વવત્ કરો</string>
     <string name="dialog_save">સાચવો</string>
-    <string name="upgraded_message">YMusic %1$s પર અપડેટ થયું</string>
+    <string name="upgraded_message">Lyre %1$s પર અપડેટ થયું</string>
     <string name="upgraded_view_changelog">ફેરફારો જુઓ</string>
     <string name="menu_go_to_artist">કલાકાર પર જાઓ</string>
     <string name="menu_go_to_album">આલ્બમ પર જાઓ</string>

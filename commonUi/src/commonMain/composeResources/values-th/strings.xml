@@ -334,7 +334,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">ลงชื่อเข้าใช้ด้วย YouTube</string>
-    <string name="signin_preface_subtitle">และใช้ฟีเจอร์ทั้งหมดของ YouTube ใน YMusic</string>
+    <string name="signin_preface_subtitle">และใช้ฟีเจอร์ทั้งหมดของ YouTube ใน Lyre</string>
     <string name="signin_enables">การลงชื่อเข้าใช้จะเปิดใช้:</string>
     <string name="signin_feature_home">ฟีดหน้าแรก YouTube ที่ปรับให้เหมาะกับคุณ</string>
     <string name="signin_feature_subscriptions">ฟีดช่องที่ติดตาม</string>
@@ -608,6 +608,11 @@
     <string name="cookie_unlock_sign_out_title">ออกจากระบบไหม</string>
     <string name="cookie_unlock_sign_out_body">การดำเนินการนี้จะลบข้อมูลลงชื่อเข้าใช้ที่บันทึกไว้ออกจากคอมพิวเตอร์เครื่องนี้ หากต้องการลงชื่อเข้าใช้อีกครั้ง ให้สแกนคิวอาร์โค้ดด้วยแอป YMusic</string>
     <string name="menu_details_comments">รายละเอียดและความคิดเห็น</string>
+    <string name="lyrics">เนื้อเพลง</string>
+    <string name="lyrics_not_found">ไม่พบเนื้อเพลง</string>
+    <string name="lyrics_not_synced">ไม่ได้ซิงค์</string>
+    <string name="lyrics_timing">เวลาของเนื้อเพลง</string>
+    <string name="lyrics_source">แหล่งที่มา: %1$s</string>
     <string name="menu_search_lyrics">ค้นหาเนื้อเพลง</string>
     <string name="menu_speed_pitch">ความเร็วและระดับเสียง</string>
     <string name="link_open_failed">เปิดไม่ได้: %1$s</string>
@@ -618,7 +623,7 @@
     <string name="cd_move_to_top">ย้ายไปบนสุด</string>
     <string name="dialog_undo">เลิกทำ</string>
     <string name="dialog_save">บันทึก</string>
-    <string name="upgraded_message">อัปเดต YMusic เป็น %1$s แล้ว</string>
+    <string name="upgraded_message">อัปเดต Lyre เป็น %1$s แล้ว</string>
     <string name="upgraded_view_changelog">ดูบันทึกการเปลี่ยนแปลง</string>
     <string name="menu_go_to_artist">ไปที่ศิลปิน</string>
     <string name="menu_go_to_album">ไปที่อัลบั้ม</string>

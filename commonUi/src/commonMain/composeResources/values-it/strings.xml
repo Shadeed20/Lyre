@@ -344,7 +344,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Accedi con YouTube</string>
-    <string name="signin_preface_subtitle">e ottieni tutte le funzioni di YouTube in YMusic</string>
+    <string name="signin_preface_subtitle">e ottieni tutte le funzioni di YouTube in Lyre</string>
     <string name="signin_enables">Con l'accesso puoi:</string>
     <string name="signin_feature_home">Home di YouTube personalizzata</string>
     <string name="signin_feature_subscriptions">Feed delle iscrizioni</string>
@@ -626,6 +626,11 @@
     <string name="cookie_unlock_sign_out_title">Uscire dall'account?</string>
     <string name="cookie_unlock_sign_out_body">L'accesso salvato verrà rimosso da questo computer. Per accedere di nuovo, scansiona il codice QR con l'app YMusic.</string>
     <string name="menu_details_comments">Dettagli e commenti</string>
+    <string name="lyrics">Testo</string>
+    <string name="lyrics_not_found">Nessun testo trovato</string>
+    <string name="lyrics_not_synced">Non sincronizzato</string>
+    <string name="lyrics_timing">Tempi del testo</string>
+    <string name="lyrics_source">Fonte: %1$s</string>
     <string name="menu_search_lyrics">Cerca il testo</string>
     <string name="menu_speed_pitch">Velocità e intonazione</string>
     <string name="link_open_failed">Impossibile aprire: %1$s</string>
@@ -636,7 +641,7 @@
     <string name="cd_move_to_top">Sposta in cima</string>
     <string name="dialog_undo">Annulla</string>
     <string name="dialog_save">Salva</string>
-    <string name="upgraded_message">YMusic aggiornato alla %1$s</string>
+    <string name="upgraded_message">Lyre aggiornato alla %1$s</string>
     <string name="upgraded_view_changelog">Vedi le novità</string>
     <string name="menu_go_to_artist">Vai all'artista</string>
     <string name="menu_go_to_album">Vai all'album</string>

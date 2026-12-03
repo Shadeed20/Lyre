@@ -339,7 +339,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Meld aan met YouTube</string>
-    <string name="signin_preface_subtitle">en kry al die YouTube-funksies binne YMusic</string>
+    <string name="signin_preface_subtitle">en kry al die YouTube-funksies binne Lyre</string>
     <string name="signin_enables">Aanmelding stel jou in staat tot:</string>
     <string name="signin_feature_home">Gepersonaliseerde YouTube-tuisstroom</string>
     <string name="signin_feature_subscriptions">Intekeningstroom</string>
@@ -617,6 +617,11 @@
     <string name="cookie_unlock_sign_out_title">Meld af?</string>
     <string name="cookie_unlock_sign_out_body">Dit verwyder die gestoorde aanmelding van hierdie rekenaar. Skandeer die QR-kode met die YMusic-app om weer aan te meld.</string>
     <string name="menu_details_comments">Besonderhede en kommentaar</string>
+    <string name="lyrics">Lirieke</string>
+    <string name="lyrics_not_found">Geen lirieke gevind nie</string>
+    <string name="lyrics_not_synced">Nie gesinkroniseer nie</string>
+    <string name="lyrics_timing">Liriektydsberekening</string>
+    <string name="lyrics_source">Bron: %1$s</string>
     <string name="menu_search_lyrics">Soek lirieke</string>
     <string name="menu_speed_pitch">Spoed en toonhoogte</string>
     <string name="link_open_failed">Kan nie oopmaak nie: %1$s</string>
@@ -627,7 +632,7 @@
     <string name="cd_move_to_top">Skuif na bo</string>
     <string name="dialog_undo">Ontdoen</string>
     <string name="dialog_save">Stoor</string>
-    <string name="upgraded_message">YMusic is opgedateer na %1$s</string>
+    <string name="upgraded_message">Lyre is opgedateer na %1$s</string>
     <string name="upgraded_view_changelog">Bekyk veranderinglys</string>
     <string name="menu_go_to_artist">Gaan na kunstenaar</string>
     <string name="menu_go_to_album">Gaan na album</string>

@@ -334,7 +334,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Masuk dengan YouTube</string>
-    <string name="signin_preface_subtitle">dan dapatkan semua fitur YouTube di YMusic</string>
+    <string name="signin_preface_subtitle">dan dapatkan semua fitur YouTube di Lyre</string>
     <string name="signin_enables">Dengan masuk, Anda bisa:</string>
     <string name="signin_feature_home">Feed beranda YouTube yang dipersonalisasi</string>
     <string name="signin_feature_subscriptions">Feed langganan</string>
@@ -608,6 +608,11 @@
     <string name="cookie_unlock_sign_out_title">Keluar?</string>
     <string name="cookie_unlock_sign_out_body">Tindakan ini menghapus info masuk tersimpan dari komputer ini. Untuk masuk lagi, pindai kode QR dengan aplikasi YMusic.</string>
     <string name="menu_details_comments">Detail dan komentar</string>
+    <string name="lyrics">Lirik</string>
+    <string name="lyrics_not_found">Lirik tidak ditemukan</string>
+    <string name="lyrics_not_synced">Tidak tersinkron</string>
+    <string name="lyrics_timing">Waktu lirik</string>
+    <string name="lyrics_source">Sumber: %1$s</string>
     <string name="menu_search_lyrics">Cari lirik</string>
     <string name="menu_speed_pitch">Kecepatan dan nada</string>
     <string name="link_open_failed">Tidak dapat membuka: %1$s</string>
@@ -618,7 +623,7 @@
     <string name="cd_move_to_top">Pindahkan ke atas</string>
     <string name="dialog_undo">Urungkan</string>
     <string name="dialog_save">Simpan</string>
-    <string name="upgraded_message">YMusic diperbarui ke %1$s</string>
+    <string name="upgraded_message">Lyre diperbarui ke %1$s</string>
     <string name="upgraded_view_changelog">Lihat catatan perubahan</string>
     <string name="menu_go_to_artist">Buka artis</string>
     <string name="menu_go_to_album">Buka album</string>

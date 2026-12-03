@@ -339,7 +339,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">YouTube मार्फत साइन इन गर्नुहोस्</string>
-    <string name="signin_preface_subtitle">र YMusic भित्रै YouTube का सबै सुविधाहरू पाउनुहोस्</string>
+    <string name="signin_preface_subtitle">र Lyre भित्रै YouTube का सबै सुविधाहरू पाउनुहोस्</string>
     <string name="signin_enables">साइन इन गर्दा सक्षम हुन्छ:</string>
     <string name="signin_feature_home">तपाईंका लागि YouTube गृह फिड</string>
     <string name="signin_feature_subscriptions">सब्स्क्रिप्सन फिड</string>
@@ -617,6 +617,11 @@
     <string name="cookie_unlock_sign_out_title">साइन आउट गर्ने?</string>
     <string name="cookie_unlock_sign_out_body">यसले यो कम्प्युटरबाट सेभ गरिएको साइन इन हटाउँछ। फेरि साइन इन गर्न YMusic एपबाट QR कोड स्क्यान गर्नुहोस्।</string>
     <string name="menu_details_comments">विवरण र टिप्पणीहरू</string>
+    <string name="lyrics">गीतका शब्द</string>
+    <string name="lyrics_not_found">शब्द फेला परेन</string>
+    <string name="lyrics_not_synced">सिङ्क गरिएको छैन</string>
+    <string name="lyrics_timing">शब्दको समय</string>
+    <string name="lyrics_source">स्रोत: %1$s</string>
     <string name="menu_search_lyrics">गीतका शब्द खोज्नुहोस्</string>
     <string name="menu_speed_pitch">गति र पिच</string>
     <string name="link_open_failed">खोल्न सकिएन: %1$s</string>
@@ -627,7 +632,7 @@
     <string name="cd_move_to_top">माथि सार्नुहोस्</string>
     <string name="dialog_undo">अन्डू गर्नुहोस्</string>
     <string name="dialog_save">सेभ गर्नुहोस्</string>
-    <string name="upgraded_message">YMusic %1$s मा अद्यावधिक भयो</string>
+    <string name="upgraded_message">Lyre %1$s मा अद्यावधिक भयो</string>
     <string name="upgraded_view_changelog">परिवर्तनहरू हेर्नुहोस्</string>
     <string name="menu_go_to_artist">कलाकारमा जानुहोस्</string>
     <string name="menu_go_to_album">एल्बममा जानुहोस्</string>

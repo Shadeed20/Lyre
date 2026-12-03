@@ -339,7 +339,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Մուտք գործել YouTube-ով</string>
-    <string name="signin_preface_subtitle">և ստանալ YouTube-ի բոլոր հնարավորությունները YMusic-ում</string>
+    <string name="signin_preface_subtitle">և ստանալ YouTube-ի բոլոր հնարավորությունները Lyre-ում</string>
     <string name="signin_enables">Մուտք գործելով ակտիվանում են՝</string>
     <string name="signin_feature_home">Անհատականացված YouTube գլխավոր լրահոս</string>
     <string name="signin_feature_subscriptions">Բաժանորդագրությունների լրահոս</string>
@@ -617,6 +617,11 @@
     <string name="cookie_unlock_sign_out_title">Դուրս գա՞լ</string>
     <string name="cookie_unlock_sign_out_body">Սա կհեռացնի պահված մուտքը այս համակարգչից։ Կրկին մուտք գործելու համար սկանավորեք QR կոդը YMusic հավելվածով։</string>
     <string name="menu_details_comments">Մանրամասներ և մեկնաբանություններ</string>
+    <string name="lyrics">Երգի բառեր</string>
+    <string name="lyrics_not_found">Բառեր չեն գտնվել</string>
+    <string name="lyrics_not_synced">Համաժամեցված չէ</string>
+    <string name="lyrics_timing">Բառերի ժամանակը</string>
+    <string name="lyrics_source">Աղբյուր՝ %1$s</string>
     <string name="menu_search_lyrics">Որոնել երգի բառերը</string>
     <string name="menu_speed_pitch">Արագություն և տոն</string>
     <string name="link_open_failed">Հնարավոր չէ բացել՝ %1$s</string>
@@ -627,7 +632,7 @@
     <string name="cd_move_to_top">Տեղափոխել վերև</string>
     <string name="dialog_undo">Հետարկել</string>
     <string name="dialog_save">Պահել</string>
-    <string name="upgraded_message">YMusic-ը թարմացվեց %1$s տարբերակի</string>
+    <string name="upgraded_message">Lyre-ը թարմացվեց %1$s տարբերակի</string>
     <string name="upgraded_view_changelog">Դիտել փոփոխությունները</string>
     <string name="menu_go_to_artist">Անցնել կատարողին</string>
     <string name="menu_go_to_album">Անցնել ալբոմին</string>

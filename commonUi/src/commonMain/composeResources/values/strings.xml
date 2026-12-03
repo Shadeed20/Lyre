@@ -1,6 +1,6 @@
 <resources>
     <!-- Brand marks — identical in every language; translations omit them on purpose. -->
-    <string name="app_name">YMusic</string>
+    <string name="app_name">Lyre</string>
     <string name="badge_premium">PREMIUM</string>
 
     <!-- Drawer sections -->
@@ -399,7 +399,7 @@
     <string name="cd_drag_to_reorder">Drag to reorder</string>
     <string name="cd_send">Send</string>
     <string name="cd_vote">Vote</string>
-    <string name="cd_open_app">Open YMusic</string>
+    <string name="cd_open_app">Open Lyre</string>
     <string name="cd_stop_dismiss">Stop and dismiss</string>
     <string name="mini_player_nothing_playing">Nothing playing</string>
     <string name="folder_picker_title">Choose a music folder</string>
@@ -411,7 +411,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Sign in with YouTube</string>
-    <string name="signin_preface_subtitle">and get all YouTube features inside YMusic</string>
+    <string name="signin_preface_subtitle">and get all YouTube features inside Lyre</string>
     <string name="signin_enables">Signing in enables:</string>
     <string name="signin_feature_home">Personalized YouTube home feed</string>
     <string name="signin_feature_subscriptions">Subscriptions feed</string>
@@ -724,11 +724,17 @@
     <string name="cookie_unlock_sign_out_hint">Removes this saved sign-in.</string>
     <string name="cookie_unlock_sign_out_title">Sign out?</string>
     <string name="cookie_unlock_sign_out_body">This removes the saved sign-in from this computer. To sign in again, scan the QR code with the YMusic app.</string>
-    <string name="link_unsupported">YMusic can't open this link</string>
+    <string name="link_unsupported">Lyre can't open this link</string>
     <string name="link_open_failed">Can't open: %1$s</string>
     <string name="link_queued_next">Will play next</string>
     <string name="link_queued_last">Added to the end of the queue</string>
     <string name="menu_details_comments">Details &amp; comments</string>
+    <string name="lyrics">Lyrics</string>
+    <string name="lyrics_not_found">No lyrics found</string>
+    <string name="lyrics_not_synced">Not synced</string>
+    <string name="lyrics_timing">Lyrics timing</string>
+    <!-- %1$s: where the lyrics came from, e.g. "YouTube Music · Musixmatch" -->
+    <string name="lyrics_source">Source: %1$s</string>
     <string name="menu_search_lyrics">Search lyrics</string>
     <string name="menu_speed_pitch">Speed &amp; pitch</string>
     <string name="playlist_menu_import_device">Import from device</string>
@@ -782,7 +788,7 @@
     <string name="cd_move_to_top">Move to top</string>
     <string name="dialog_undo">Undo</string>
     <string name="dialog_save">Save</string>
-    <string name="upgraded_message">YMusic updated to %1$s</string>
+    <string name="upgraded_message">Lyre updated to %1$s</string>
     <string name="upgraded_view_changelog">View changelog</string>
     <string name="menu_go_to_artist">Go to artist</string>
     <string name="menu_go_to_album">Go to album</string>

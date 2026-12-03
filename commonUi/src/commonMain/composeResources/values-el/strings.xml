@@ -339,7 +339,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Σύνδεση με το YouTube</string>
-    <string name="signin_preface_subtitle">και αποκτήστε όλες τις λειτουργίες του YouTube μέσα στο YMusic</string>
+    <string name="signin_preface_subtitle">και αποκτήστε όλες τις λειτουργίες του YouTube μέσα στο Lyre</string>
     <string name="signin_enables">Η σύνδεση ενεργοποιεί:</string>
     <string name="signin_feature_home">Εξατομικευμένη αρχική ροή YouTube</string>
     <string name="signin_feature_subscriptions">Ροή εγγραφών</string>
@@ -617,6 +617,11 @@
     <string name="cookie_unlock_sign_out_title">Αποσύνδεση;</string>
     <string name="cookie_unlock_sign_out_body">Η αποθηκευμένη σύνδεση θα αφαιρεθεί από αυτόν τον υπολογιστή. Για να συνδεθείτε ξανά, σαρώστε τον κωδικό QR με την εφαρμογή YMusic.</string>
     <string name="menu_details_comments">Λεπτομέρειες και σχόλια</string>
+    <string name="lyrics">Στίχοι</string>
+    <string name="lyrics_not_found">Δεν βρέθηκαν στίχοι</string>
+    <string name="lyrics_not_synced">Χωρίς συγχρονισμό</string>
+    <string name="lyrics_timing">Χρονισμός στίχων</string>
+    <string name="lyrics_source">Πηγή: %1$s</string>
     <string name="menu_search_lyrics">Αναζήτηση στίχων</string>
     <string name="menu_speed_pitch">Ταχύτητα και τονικότητα</string>
     <string name="link_open_failed">Δεν είναι δυνατό το άνοιγμα: %1$s</string>
@@ -627,7 +632,7 @@
     <string name="cd_move_to_top">Μετακίνηση στην κορυφή</string>
     <string name="dialog_undo">Αναίρεση</string>
     <string name="dialog_save">Αποθήκευση</string>
-    <string name="upgraded_message">Το YMusic ενημερώθηκε στην έκδοση %1$s</string>
+    <string name="upgraded_message">Το Lyre ενημερώθηκε στην έκδοση %1$s</string>
     <string name="upgraded_view_changelog">Προβολή αλλαγών</string>
     <string name="menu_go_to_artist">Πήγαινε στον καλλιτέχνη</string>
     <string name="menu_go_to_album">Πήγαινε στο άλμπουμ</string>
