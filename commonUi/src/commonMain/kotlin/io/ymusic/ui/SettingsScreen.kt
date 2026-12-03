@@ -34,6 +34,7 @@ import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -47,6 +48,7 @@ import io.ymusic.settings.BoolSetting
 import io.ymusic.settings.flow
 import io.ymusic.settings.put
 import io.ymusic.ui.resources.Res
+import io.ymusic.ui.resources.app_name
 import io.ymusic.ui.resources.dialog_cancel
 import io.ymusic.ui.resources.settings_audio_focus
 import io.ymusic.ui.resources.settings_audio_focus_apps
@@ -62,6 +64,7 @@ import io.ymusic.ui.resources.settings_debug
 import io.ymusic.ui.resources.settings_enable_pip
 import io.ymusic.ui.resources.settings_enable_pip_hint
 import io.ymusic.ui.resources.settings_eq_hint
+import io.ymusic.ui.resources.settings_fork_credit
 import io.ymusic.ui.resources.settings_language
 import io.ymusic.ui.resources.settings_licenses
 import io.ymusic.ui.resources.settings_licenses_intro
@@ -94,6 +97,7 @@ import io.ymusic.ui.resources.settings_versions_engine
 import io.ymusic.ui.resources.settings_versions_player
 import io.ymusic.ui.resources.sound_eq
 import io.ymusic.ui.resources.sound_speed
+import io.ymusic.ui.resources.update_check
 import kmpcommon.log.Logger
 import kotlinx.coroutines.NonCancellable
 import kotlinx.coroutines.flow.emptyFlow
@@ -106,7 +110,12 @@ import projectcommon.error.runSuspendCatching
 import projectcommon.log.captureUnlessEnvironmental
 
 @Composable
-fun SettingsScreen(graph: AppGraph, signedIn: Boolean = false, onLogin: () -> Unit = {}) {
+fun SettingsScreen(
+    graph: AppGraph,
+    signedIn: Boolean = false,
+    onLogin: () -> Unit = {},
+    onCheckUpdate: (() -> Unit)? = null,
+) {
     val scope = rememberCoroutineScope()
     val uiLanguage by remember(graph) { graph.settings.flow(AppSettings.uiLanguage) }.collectAsStateWithLifecycle()
     val theme by remember(graph) { graph.settings.flow(AppSettings.theme) }.collectAsStateWithLifecycle()
@@ -212,13 +221,14 @@ fun SettingsScreen(graph: AppGraph, signedIn: Boolean = false, onLogin: () -> Un
         }
         SettingsSection(Res.string.settings_section_about) {
             VersionsRow(graph)
+            if (onCheckUpdate != null) ActionRow(Res.string.update_check, onCheckUpdate)
             // Download updates in the background (on by default); installing still waits for a tap.
             if (graph.updates != null) {
                 ToggleRow(graph, AppSettings.autoDownloadUpdates, Res.string.settings_auto_update, Res.string.settings_auto_update_hint)
             }
             val config by remember(graph) { graph.remoteConfig ?: emptyFlow() }.collectAsStateWithLifecycle(initialValue = null)
-            config?.features?.changelogUrl?.let { LinkRow(Res.string.settings_changelog, it) }
             val links = AppLinks(config)
+            LinkRow(Res.string.settings_changelog, links.changelog)
             LinkRow(Res.string.settings_source_code, links.sourceCode)
             LinkRow(Res.string.settings_terms, links.terms)
             LicensesRow()
@@ -226,6 +236,32 @@ fun SettingsScreen(graph: AppGraph, signedIn: Boolean = false, onLogin: () -> Un
         SettingsSection(Res.string.settings_debug) {
             ToggleRow(graph, AppSettings.showFps, Res.string.settings_show_fps, Res.string.settings_show_fps_hint)
         }
+        ForkCredit(graph)
+    }
+}
+
+/** The page's footer: what this build is, and who keeps it. Opens Lyre's GitHub page. */
+@Composable
+private fun ForkCredit(graph: AppGraph) {
+    val uriHandler = LocalUriHandler.current
+    Column(
+        Modifier
+            .fillMaxWidth()
+            .padding(top = DesignSpacing.SettingsSectionGap)
+            .clickable(role = Role.Button) { uriHandler.openUri(LYRE_REPOSITORY) }
+            .padding(horizontal = DesignSpacing.SettingsRowHorizontal, vertical = DesignSpacing.SettingsRowVertical),
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.spacedBy(DesignSpacing.Space4),
+    ) {
+        AppLogo(40.dp)
+        Text(
+            listOfNotNull(stringResource(Res.string.app_name), graph.appVersionName).joinToString(" "),
+            style = TextStyle(fontSize = 14.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
+        )
+        Text(
+            stringResource(Res.string.settings_fork_credit, "YMusic", "Shadeed"),
+            style = TextStyle(fontSize = 13.sp, color = DesignColors.InkSecondary, textAlign = TextAlign.Center),
+        )
     }
 }
 
@@ -330,12 +366,17 @@ private fun AudioFocusRow(graph: AppGraph) {
 @Composable
 private fun LinkRow(label: StringResource, url: String) {
     val uriHandler = LocalUriHandler.current
+    ActionRow(label) { uriHandler.openUri(url) }
+}
+
+@Composable
+private fun ActionRow(label: StringResource, onClick: () -> Unit) {
     Text(
         stringResource(label),
         style = TextStyle(fontSize = 16.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
         modifier = Modifier
             .fillMaxWidth()
-            .clickable { uriHandler.openUri(url) }
+            .clickable(onClick = onClick)
             .padding(horizontal = DesignSpacing.SettingsRowHorizontal, vertical = DesignSpacing.SettingsRowVertical),
     )
 }

@@ -702,4 +702,5 @@
     <string name="downloads_cancel_selected_message">Досега преземеното ќе се избрише.</string>
     <string name="downloads_cancel_selected_keep">Задржи</string>
     <string name="data_dir_unusable">YMusic не може да ја отвори својата папка со податоци, %1$s. Проверете дали е папка во која можете да запишувате, а потоа повторно отворете го YMusic. (%2$s)</string>
+    <string name="settings_fork_credit">Форк на %1$s, го ажурира %2$s</string>
 </resources>

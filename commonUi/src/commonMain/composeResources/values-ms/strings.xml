@@ -689,4 +689,5 @@
     <string name="downloads_cancel_selected_message">Bahagian yang sudah dimuat turun akan dipadam.</string>
     <string name="downloads_cancel_selected_keep">Kekalkan</string>
     <string name="data_dir_unusable">YMusic tidak dapat membuka folder datanya, %1$s. Pastikan ia folder yang boleh anda tulis, kemudian buka YMusic semula. (%2$s)</string>
+    <string name="settings_fork_credit">Fork bagi %1$s, dikemas kini oleh %2$s</string>
 </resources>

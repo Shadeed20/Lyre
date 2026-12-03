@@ -319,6 +319,7 @@
     <string name="settings_show_fps_hint">Показувати кількість кадрів за секунду поверх відео на екрані відтворення. Підрахунок зупиняється на паузі або коли ви залишаєте екран.</string>
     <string name="settings_changelog">Журнал змін</string>
     <string name="settings_source_code">Вихідний код</string>
+    <string name="settings_fork_credit">Форк %1$s, оновлює %2$s</string>
     <string name="settings_licenses">Ліцензії відкритого ПЗ</string>
     <string name="settings_terms">Умови та конфіденційність</string>
     <string name="settings_versions">Версії</string>
@@ -530,8 +531,8 @@
     <string name="update_version">Версія %1$s</string>
     <string name="update_download">Завантажити</string>
     <string name="update_install_now">Установити зараз</string>
-    <string name="update_install_permission">Android потребує вашого дозволу, перш ніж YMusic зможе встановлювати оновлення. Дозвольте це або завантажте нову версію у браузері.</string>
-    <string name="update_install_permission_allow">Android потребує вашого дозволу, перш ніж YMusic зможе встановлювати оновлення.</string>
+    <string name="update_install_permission">Android потребує вашого дозволу, перш ніж Lyre зможе встановлювати оновлення. Дозвольте це або завантажте нову версію у браузері.</string>
+    <string name="update_install_permission_allow">Android потребує вашого дозволу, перш ніж Lyre зможе встановлювати оновлення.</string>
     <string name="update_allow_install">Дозволити</string>
     <string name="update_download_in_browser">Завантажити у браузері</string>
     <string name="update_ask_later">Запитати пізніше</string>
