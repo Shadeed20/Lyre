@@ -819,7 +819,7 @@ private fun AppRoot(
             }
         }
 
-        // "Check for update" from the drawer; a found update bumps [updateRecheck] so the prompt
+        // "Check for update" from the rail or Settings; a found update bumps [updateRecheck] so the prompt
         // shows it even after an earlier "Ask later".
         val uriHandler = LocalUriHandler.current
         val config by remember(graph) { graph.remoteConfig ?: emptyFlow() }.collectAsStateWithLifecycle(initialValue = null)
@@ -1279,6 +1279,7 @@ private fun AppRoot(
                                                     graph,
                                                     signedIn = signedIn,
                                                     onLogin = openLogin,
+                                                    onCheckUpdate = onCheckUpdate,
                                                 )
                                                 AppSection.Feedback -> FeedbackScreen(graph, onDismiss = { onSection(AppSection.Discover) })
                                                 AppSection.Catalogue ->

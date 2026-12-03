@@ -699,6 +699,7 @@ class MainActivity : FragmentActivity() {
         (application as YMusicApplication).resumedActivity = WeakReference(this)
         val g = appGraph
         (g?.updates as? AndroidAppUpdates)?.onResume()
+        (application as YMusicApplication).checkForRelease()
         if (pipExitPending) {
             pipExitPending = false
             g?.pip?.onPipStopped(appInForeground = true)

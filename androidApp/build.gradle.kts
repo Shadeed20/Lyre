@@ -35,7 +35,7 @@ sentry {
     telemetry.set(false)
 }
 
-val appVersionName = appVersionName()
+val appVersionName = lyreVersionName()
 
 // Outputs read Lyre-<versionName>-<abi>-release.apk.
 base { archivesName.set("Lyre-$appVersionName") }
@@ -56,8 +56,10 @@ android {
         applicationId = "app.lyre.music"
         minSdk = Versions.minSdk
         targetSdk = Versions.targetSdk
-        versionCode = appVersionCode()
+        versionCode = lyreVersionCode()
         versionName = appVersionName
+        // The YMusic version this is based on: what the engine bundles' version guards compare against.
+        buildConfigField("int", "YMUSIC_VERSION_CODE", "${appVersionCode()}")
         buildConfigField("String", "SENTRY_DSN", "\"${sentryDsn()}\"")
         buildConfigField("String", "SENTRY_ENVIRONMENT", "\"${sentryEnvironment()}\"")
         buildConfigField("String", "GIT_COMMIT", "\"${gitCommit()}\"")

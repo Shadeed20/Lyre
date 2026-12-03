@@ -73,6 +73,7 @@ import io.ymusic.quickjs.QuickJsRuntime
 import io.ymusic.remoteconfig.ApiService
 import io.ymusic.remoteconfig.HttpApiService
 import io.ymusic.remoteconfig.RemoteConfig
+import io.ymusic.remoteconfig.RemoteConfigData
 import io.ymusic.remoteconfig.RunningBundles
 import io.ymusic.remoteconfig.StatUsage
 import io.ymusic.settings.AppSettings
@@ -97,6 +98,8 @@ import io.ymusic.ui.AppGraph
 import io.ymusic.ui.AppHttpClients
 import io.ymusic.ui.CookieSignInScreen
 import io.ymusic.ui.FolderWriteProblem
+import io.ymusic.ui.LYRE_REPOSITORY
+import io.ymusic.ui.LyreReleases
 import io.ymusic.ui.ScanResult
 import io.ymusic.ui.YtEngineSabrSpecResolver
 import io.ymusic.ui.bundleConfig
@@ -182,6 +185,7 @@ class SharedServices(
     val imageLoader: ImageLoader,
     val stats: StatUsage,
     val updates: AndroidAppUpdates,
+    val releases: LyreReleases,
     /** The YMusic service; null when this build has no service url. */
     val api: ApiService?,
     val remoteConfig: RemoteConfig,
@@ -198,6 +202,12 @@ class YMusicApplication : Application() {
 
     fun refreshPremium() {
         _premium.value = SupportApp.installed(this)
+    }
+
+    /** Looks for a newer Lyre, on every resume; [LyreReleases.check] spaces the requests out. */
+    @OptIn(ExperimentalCoroutinesApi::class)
+    fun checkForRelease() {
+        services.takeIf { it.isCompleted && !it.isCancelled }?.getCompleted()?.releases?.check()
     }
 
     /** The resumed MainActivity, for launches that must stay in YMusic's task (Donate). */
@@ -432,7 +442,7 @@ class YMusicApplication : Application() {
         val cacheStore = androidEngineCacheStore(this, logger = rootLogger)
         val engines = DynamicEngineManager(
             http.engine,
-            appVersion = BuildConfig.VERSION_CODE,
+            appVersion = BuildConfig.YMUSIC_VERSION_CODE,
             logger = rootLogger,
             cacheStore = cacheStore,
             cookieJar = cookies,
@@ -500,7 +510,14 @@ class YMusicApplication : Application() {
             logger = rootLogger,
             ioDispatcher = Dispatchers.IO,
         )
-        // In-app updates from the config's appUpdate.
+        // In-app updates from Lyre's GitHub releases.
+        val releases = LyreReleases(
+            client = http.engine,
+            abi = Build.SUPPORTED_ABIS.first(),
+            scope = appScope,
+            log = rootLogger.fork("lyre-releases"),
+            now = { System.currentTimeMillis() },
+        ).also { it.check() }
         val updates = AndroidAppUpdates(
             context = this,
             client = http.engine,
@@ -510,12 +527,12 @@ class YMusicApplication : Application() {
             autoDownload = { settings.flow(AppSettings.autoDownloadUpdates).value },
             autoDownloadFailed = { settings.flow(AppSettings.updateAutoDownloadFailed).value },
             rememberAutoDownloadFailed = { settings.put(AppSettings.updateAutoDownloadFailed, it) },
-            freshConfig = { remoteConfig.awaitFresh(timeoutMs = 3_000L) },
-            downloadSite = { remoteConfig.config.value.features.downloadPageUrl },
-            configUpdates = remoteConfig.appUpdate,
+            freshConfig = { if (releases.checkNow()) RemoteConfigData(appUpdate = releases.latest.value) else null },
+            downloadSite = { "$LYRE_REPOSITORY/releases/latest" },
+            configUpdates = releases.latest,
         )
         updates.pruneDownloads()
-        return SharedServices(http, cookies, settings, engines, cacheStore, mediaStore, playerJs, imageLoader, stats, updates, api, remoteConfig, runningBundles)
+        return SharedServices(http, cookies, settings, engines, cacheStore, mediaStore, playerJs, imageLoader, stats, updates, releases, api, remoteConfig, runningBundles)
     }
 
     private suspend fun buildGraph(): AppGraph {
@@ -636,7 +653,7 @@ class YMusicApplication : Application() {
                 youtube = {
                     MsePlayer.create(
                         client = shared.http.engine,
-                        appVersion = BuildConfig.VERSION_CODE,
+                        appVersion = BuildConfig.YMUSIC_VERSION_CODE,
                         logger = rootLogger,
                         cacheStore = shared.cacheStore,
                         cookieJar = shared.cookies,
