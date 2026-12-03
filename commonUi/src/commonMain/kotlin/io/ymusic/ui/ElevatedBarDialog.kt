@@ -4,7 +4,6 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.focusable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.RowScope
@@ -34,13 +33,16 @@ import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusProperties
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.focus.onFocusChanged
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.input.key.Key
 import androidx.compose.ui.input.key.KeyEvent
 import androidx.compose.ui.input.key.KeyEventType
 import androidx.compose.ui.input.key.key
 import androidx.compose.ui.input.key.onKeyEvent
 import androidx.compose.ui.input.key.type
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.platform.LocalWindowInfo
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.TextStyle
@@ -85,16 +87,12 @@ fun ElevatedBarDialog(
     } else {
         DialogProperties(usePlatformDefaultWidth = true, dismissOnClickOutside = dismissOnClickOutside)
     }
+    // The app's window, never the dialog's own: Android re-measures a dialog against the height it already
+    // has, and a bound read from that shrinks on every pass.
+    val windowHeight = with(LocalDensity.current) { LocalWindowInfo.current.containerSize.height.toDp() }
+    val bodyMax = if (windowHeight > 0.dp) (windowHeight * 0.85f - 112.dp).coerceAtLeast(240.dp) else 420.dp
     Dialog(onDismissRequest = onDismiss, properties = properties) {
-        // Measured inside the Dialog: its constraints are the window. Outside, a caller in a scrolling
-        // column has no height bound at all.
-        BoxWithConstraints(if (wide) Modifier.safeDrawingPadding() else Modifier) {
-            val windowHeight = this.maxHeight
-            val bodyMax = if (windowHeight.value.isFinite() && windowHeight > 0.dp) {
-                (windowHeight * 0.85f - 112.dp).coerceAtLeast(240.dp)
-            } else {
-                420.dp
-            }
+        Box(if (wide) Modifier.safeDrawingPadding() else Modifier) {
             // Read inside the Dialog: it has its own focus owner.
             val focusManager = LocalFocusManager.current
             // The title takes focus on open so a screen reader announces the dialog by name. It draws no
@@ -134,11 +132,11 @@ fun ElevatedBarDialog(
                             )
                             titleAction?.invoke()
                         }
-                        if (canScrollBackward) HorizontalDivider(color = DesignColors.Outline)
+                        ScrollEdge(canScrollBackward)
                     }
                     Box(Modifier.weight(1f, fill = false).heightIn(max = bodyMax)) { body() }
                     Column(Modifier.fillMaxWidth().zIndex(1f).background(barColor)) {
-                        if (canScrollForward) HorizontalDivider(color = DesignColors.Outline)
+                        ScrollEdge(canScrollForward)
                         Row(
                             Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 12.dp),
                             horizontalArrangement = Arrangement.End,
@@ -150,6 +148,12 @@ fun ElevatedBarDialog(
             }
         }
     }
+}
+
+/** Takes its space while hidden: a divider coming and going would resize the dialog as its body scrolls. */
+@Composable
+private fun ScrollEdge(visible: Boolean) {
+    HorizontalDivider(color = if (visible) DesignColors.Outline else Color.Transparent)
 }
 
 private fun arrowMovesFocus(event: KeyEvent, focusManager: FocusManager): Boolean {
