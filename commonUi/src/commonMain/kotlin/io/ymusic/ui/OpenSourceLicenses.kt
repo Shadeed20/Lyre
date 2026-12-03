@@ -28,6 +28,7 @@ internal val OssComponents: List<OssComponent> = listOf(
         "Apache-2.0",
         "https://github.com/JetBrains/compose-multiplatform",
     ),
+    OssComponent("MaterialKolor", "MIT", "https://github.com/jordond/MaterialKolor"),
     OssComponent("Okio", "Apache-2.0", "https://github.com/square/okio"),
     OssComponent("OkHttp (and kmpHttp's port of it)", "Apache-2.0", "https://github.com/square/okhttp"),
     OssComponent("SQLDelight", "Apache-2.0", "https://github.com/sqldelight/sqldelight"),
@@ -60,6 +61,7 @@ internal val OssComponents: List<OssComponent> = listOf(
     OssComponent("sqlite-jdbc (Xerial)", "Apache-2.0", "https://github.com/xerial/sqlite-jdbc", scope = "Desktop"),
     OssComponent("Java Native Access (JNA)", "Apache-2.0 / LGPL-2.1+", "https://github.com/java-native-access/jna", scope = "Desktop"),
     OssComponent("normalize (Doist)", "MIT", "https://github.com/Doist/doistx-normalize", scope = "iOS"),
+    OssComponent("LRCLIB (lyrics service)", "MIT", "https://github.com/tranxuanthang/lrclib"),
     OssComponent("SponsorBlock segment data", "CC BY-NC-SA 4.0", "https://sponsor.ajay.app"),
     OssComponent("Public Suffix List", "MPL-2.0", "https://publicsuffix.org", scope = "iOS"),
 )
