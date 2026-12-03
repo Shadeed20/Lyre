@@ -18,6 +18,7 @@ with WSL's debug key. Keep a backup: an APK signed with another key can't update
 Installed copies update themselves from this repository's GitHub releases (`LyreReleases.kt`).
 
 1. Raise `lyre.versionName` and `lyre.versionCode` in `gradle.properties`; the code must grow, or phones ignore the release.
+   Check that the root README's "What Lyre adds" and "Thank you" cover what is new.
 2. Build (step 3 above).
 3. Write short notes to a file (the update dialog shows 7 lines), then `bash tools/lyre/publish-release.sh notes.md`
    to check the files it makes, and once more with `--publish` to release them.
@@ -27,3 +28,4 @@ The APK must be signed with the same key as the installed one.
 ## Upstream
 
 To take upstream changes: `git fetch upstream`, then merge `upstream/master`.
+The root README is Lyre's own: keep it in a conflict.
