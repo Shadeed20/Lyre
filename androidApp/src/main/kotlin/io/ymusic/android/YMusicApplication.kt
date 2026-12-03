@@ -112,6 +112,7 @@ import io.ymusic.ui.lyrics.LrcLibProvider
 import io.ymusic.ui.lyrics.LyricsService
 import io.ymusic.ui.lyrics.LyricsStore
 import io.ymusic.ui.lyrics.YtMusicLyricsProvider
+import io.ymusic.ui.sponsorblock.PublicSponsorBlockApi
 import io.ymusic.ui.sponsorblock.SqliteSponsorBlockStore
 import io.ymusic.ui.sponsorblock.sponsorBlockAndroidDriver
 import io.ymusic.ytmedia.YOUTUBE_USER_AGENT
@@ -749,6 +750,7 @@ class YMusicApplication : Application() {
             remoteConfig = shared.remoteConfig.config,
             mediaStore = shared.mediaStore,
             playHistory = PlayHistoryStore(playHistoryAndroidDriver(this)),
+            sponsorBlockApi = PublicSponsorBlockApi(shared.http.image, userAgent = "Lyre/${BuildConfig.VERSION_NAME}"),
             sponsorBlockStore = SqliteSponsorBlockStore(sponsorBlockAndroidDriver(this)),
             lyrics = lyricsService(shared.http.image),
             scanLibraryFolder = { onProgress -> scanPickedFolder(shared.mediaStore, onProgress) },
