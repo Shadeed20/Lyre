@@ -874,6 +874,7 @@ private fun TitleBlock(coordinator: PlaybackCoordinator, current: PlayableItem?,
                 Modifier.padding(top = DesignSpacing.Space4),
             )
         }
+        LikeAction(coordinator.graph, current?.videoId)
         DownloadAction(coordinator)
     }
 }

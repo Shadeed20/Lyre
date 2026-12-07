@@ -104,6 +104,7 @@ E20164 D player/setAudioTrack before Application.create (no movie_player) (engin
 E20165 D a PO token re-mint ran before the player session's first mint left anything to re-mint from (engine-js logic/player/pot.ts remint)
 E20190 - loading lyrics failed with an uncoded error (commonUi LyricsPane.kt rememberLyrics)
 E20191 - searching lyrics failed with an uncoded error (commonUi LyricsPane.kt LyricsSearchDialog)
+E20192 - liking a video from the player failed with an uncoded error (commonUi LikeButton.kt LikeAction)
 E24242 - (example) dynamic-engine HostCommandTest fixture
 E29999 - (example) EngineErrorDecodeTest / HOST_PROTOCOLS.md fixture
 

@@ -172,7 +172,7 @@ internal class VideoDetailsState(
         scope.launch {
             try {
                 val loaded = graph.engines.extractVideoDetails(videoId, log)
-                likeStatus = loaded.likeStatus
+                likeStatus = LikedVideos.ratings[videoId] ?: loaded.likeStatus
                 details = loaded
                 loaded.commentsContinuation?.let { reloadComments(it) }
             } catch (error: CancellationException) {
@@ -226,6 +226,7 @@ internal class VideoDetailsState(
         val token = details?.rateTokens?.get(target) ?: return
         val previous = likeStatus
         likeStatus = target
+        LikedVideos.ratings[videoId] = target
         scope.launch {
             try {
                 graph.engines.rateVideo(videoId, target, token, log)
@@ -234,6 +235,7 @@ internal class VideoDetailsState(
             } catch (error: Throwable) {
                 log?.log(Logger.Level.WARN, "rate video failed", error)
                 if (likeStatus == target) likeStatus = previous
+                if (LikedVideos.ratings[videoId] == target) LikedVideos.ratings[videoId] = previous
                 actionErrorCode = error.errorCode() ?: "E20097"
             }
         }
