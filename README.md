@@ -32,6 +32,8 @@
 <!-- Only the major differences from YMusic: no fixes, no small changes. A new one is added in the branch that makes it. -->
 
 ### A new interface
+- Music first: four tabs, Home, Search, Library and Profile. YouTube videos are still in search, links and shares
+- A like button in the player; liked songs go to your YouTube Music library
 - Material 3 Expressive design, colored by your wallpaper (Android 12 and newer) or by an accent you pick
 - A bottom bar in place of the side drawer, and a floating mini player
 - A new Now Playing screen that takes its colors from the cover, with the queue and lyrics as panels
@@ -40,6 +42,11 @@
 - Lines follow the song; tap one to jump to it
 - Found in the file's own tags, on YouTube Music and on LRCLIB
 - Search for another version or correct the timing; both are kept for that song
+- A translation and a Latin-letter reading under each line, for songs in other languages and scripts
+
+### Import from Spotify
+- Paste a public Spotify playlist or album link; Lyre finds the songs on YouTube Music, lets you check the unsure ones
+  and saves them as a playlist in your account. Up to the first 100 songs
 
 Everything else comes from YMusic: YouTube and YouTube Music browsing and search, downloads, the music on your device,
 the equalizer and audio effects, the sleep timer, widgets, Android Auto and Android TV.
@@ -47,7 +54,8 @@ the equalizer and audio effects, the sleep timer, widgets, Android Auto and Andr
 ## Download
 
 Get the `.apk` from the **[latest release](https://github.com/Shadeed20/Lyre/releases/latest)**. It needs Android 7.0 or
-newer and a 64-bit ARM phone, which is nearly every recent one. After that, Lyre offers its own updates.
+newer. Most phones take the `arm64-v8a` file; older 32-bit phones take `armeabi-v7a`. If unsure, try `arm64-v8a`
+first: a phone that can't run it refuses to install it. After that, Lyre offers its own updates.
 
 ## Building
 
@@ -63,9 +71,10 @@ Android on another system, see [YMusic's README](https://github.com/ymusic-io/YM
 with changes on top: the player, the YouTube engine, downloads and the library are theirs. Thank you for making it open
 source.
 
-**To the services Lyre uses:** [LRCLIB](https://lrclib.net) for lyrics, and [SponsorBlock](https://sponsor.ajay.app) and
+**To the services Lyre uses:** [LRCLIB](https://lrclib.net) for lyrics, Google Translate for lyrics translation, and [SponsorBlock](https://sponsor.ajay.app) and
 everyone who submits segments to it. SponsorBlock's data is used under
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+The Spotify import's song matching follows [spotify_to_ytmusic](https://github.com/sigma67/spotify_to_ytmusic) (MIT).
 
 **To the libraries in the app:**
 
