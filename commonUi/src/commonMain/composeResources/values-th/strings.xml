@@ -699,4 +699,25 @@
     <string name="lyre_lyrics_romanize">เนื้อเพลงเป็นอักษรละติน</string>
     <string name="lyre_lyrics_romanize_hint">บรรทัดที่เป็นอักษรอื่น เช่น บังกลาหรือญี่ปุ่น จะแสดงเป็นอักษรละตินด้วย</string>
     <string name="lyre_profile">โปรไฟล์</string>
+    <string name="lyre_help">ความช่วยเหลือ</string>
+    <string name="lyre_spotify_import">นำเข้าจาก Spotify</string>
+    <string name="lyre_spotify_intro">วางลิงก์เพลย์ลิสต์หรืออัลบั้มสาธารณะของ Spotify แล้ว Lyre จะค้นหาแต่ละเพลงใน YouTube Music และบันทึกเป็นเพลย์ลิสต์ส่วนตัวในบัญชีของคุณ</string>
+    <string name="lyre_spotify_link">ลิงก์ Spotify</string>
+    <string name="lyre_spotify_find">ค้นหาเพลง</string>
+    <string name="lyre_spotify_reading">กำลังอ่านจาก Spotify…</string>
+    <string name="lyre_spotify_matching">กำลังค้นหาเพลงใน YouTube Music: %1$d จาก %2$d</string>
+    <string name="lyre_spotify_summary">พบ: %1$d · ตรวจสอบ: %2$d · ไม่พบ: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify แชร์เพียง 100 เพลงแรกของเพลย์ลิสต์ เพลย์ลิสต์ที่ยาวกว่านั้นจึงหยุดอยู่ตรงนั้น</string>
+    <string name="lyre_spotify_name">ชื่อเพลย์ลิสต์</string>
+    <string name="lyre_spotify_saving">กำลังบันทึกลง YouTube Music…</string>
+    <string name="lyre_spotify_saved">บันทึกลงในคลังเพลง YouTube Music ของคุณในชื่อ “%1$s” แล้ว</string>
+    <string name="lyre_spotify_open">เปิดเพลย์ลิสต์</string>
+    <string name="lyre_spotify_another">นำเข้ารายการอื่น</string>
+    <string name="lyre_spotify_check">ตรวจสอบเพลงนี้</string>
+    <string name="lyre_spotify_missing">ไม่พบใน YouTube Music</string>
+    <string name="lyre_spotify_pick">เลือกเพลงที่ถูกต้อง</string>
+    <string name="lyre_spotify_leave_out">ไม่ใส่</string>
+    <string name="lyre_spotify_not_link">นี่ไม่ใช่ลิงก์เพลย์ลิสต์หรืออัลบั้มของ Spotify</string>
+    <string name="lyre_spotify_nothing">Spotify ไม่ได้แชร์เพลงใดจากรายการนี้ ตรวจสอบว่าเพลย์ลิสต์เป็นสาธารณะ</string>
+    <string name="lyre_spotify_help">Lyre อ่านรายการจากหน้าสาธารณะของ Spotify ค้นหาแต่ละเพลงใน YouTube Music และบันทึกเป็นเพลย์ลิสต์ส่วนตัวในบัญชีของคุณ ไม่ต้องมีบัญชี Spotify\n\n• เฉพาะ 100 เพลงแรก: หน้าสาธารณะของ Spotify หยุดอยู่ตรงนั้น\n• เฉพาะเพลย์ลิสต์และอัลบั้มสาธารณะ ไม่รวมเพลย์ลิสต์ส่วนตัว เพลงที่ชอบ หรือพอดแคสต์\n• เพลงอาจจับคู่กับเวอร์ชันที่ผิด เช่น การบันทึกสดหรือเพลงคัฟเวอร์ ลองดูเพลงที่มีป้าย “ตรวจสอบเพลงนี้” และแตะเพลงใดก็ได้เพื่อเลือกเพลงอื่น\n• เพลงที่ไม่มีใน YouTube Music จะไม่ถูกใส่\n\nเคล็ดลับ: สำหรับเพลย์ลิสต์ยาวหรือทั้งคลังเพลง YouTube Music มีตัวเลือกนำเข้าของตัวเองในการตั้งค่าของแอป</string>
 </resources>

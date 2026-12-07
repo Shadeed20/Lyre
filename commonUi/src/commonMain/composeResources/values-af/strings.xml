@@ -712,4 +712,25 @@
     <string name="lyre_lyrics_romanize">Lirieke in Latynse letters</string>
     <string name="lyre_lyrics_romanize_hint">Reëls in ander skrifte, soos Bangla of Japannees, word ook in Latynse letters gewys</string>
     <string name="lyre_profile">Profiel</string>
+    <string name="lyre_help">Hulp</string>
+    <string name="lyre_spotify_import">Voer in vanaf Spotify</string>
+    <string name="lyre_spotify_intro">Plak 'n skakel na 'n openbare Spotify-snitlys of -album. Lyre soek elke liedjie op YouTube Music en stoor hulle as 'n privaat snitlys in jou rekening.</string>
+    <string name="lyre_spotify_link">Spotify-skakel</string>
+    <string name="lyre_spotify_find">Soek liedjies</string>
+    <string name="lyre_spotify_reading">Lees van Spotify af…</string>
+    <string name="lyre_spotify_matching">Soek liedjies op YouTube Music: %1$d van %2$d</string>
+    <string name="lyre_spotify_summary">Gevind: %1$d · Kontroleer: %2$d · Nie gevind nie: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify deel net die eerste 100 liedjies van 'n snitlys, so 'n langer een stop daar.</string>
+    <string name="lyre_spotify_name">Snitlysnaam</string>
+    <string name="lyre_spotify_saving">Stoor tans in YouTube Music…</string>
+    <string name="lyre_spotify_saved">Gestoor in jou YouTube Music-biblioteek as “%1$s”.</string>
+    <string name="lyre_spotify_open">Maak snitlys oop</string>
+    <string name="lyre_spotify_another">Voer nog een in</string>
+    <string name="lyre_spotify_check">Kontroleer hierdie een</string>
+    <string name="lyre_spotify_missing">Nie op YouTube Music gevind nie</string>
+    <string name="lyre_spotify_pick">Kies die regte liedjie</string>
+    <string name="lyre_spotify_leave_out">Laat uit</string>
+    <string name="lyre_spotify_not_link">Dit is nie 'n skakel na 'n Spotify-snitlys of -album nie.</string>
+    <string name="lyre_spotify_nothing">Spotify het geen liedjies uit hierdie lys gedeel nie. Maak seker die snitlys is openbaar.</string>
+    <string name="lyre_spotify_help">Lyre lees die lys van Spotify se openbare bladsy af, soek elke liedjie op YouTube Music en stoor hulle as 'n privaat snitlys in jou rekening. Jy het nie 'n Spotify-rekening nodig nie.\n\n• Net die eerste 100 liedjies: Spotify se openbare bladsy stop daar.\n• Net openbare snitlyste en albums, nie privaat snitlyste, gunsteling-liedjies of podsendings nie.\n• 'n Liedjie kan by die verkeerde weergawe pas, soos 'n lewendige opname of 'n cover. Kyk na dié wat “Kontroleer hierdie een” sê, en tik op enige liedjie om 'n ander te kies.\n• Liedjies wat nie op YouTube Music is nie, word uitgelaat.\n\nWenk: vir lang snitlyste of 'n hele biblioteek het YouTube Music sy eie invoeropsie in die app se instellings.</string>
 </resources>

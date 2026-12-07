@@ -712,4 +712,25 @@
     <string name="lyre_lyrics_romanize">लैटिन अक्षरों में बोल</string>
     <string name="lyre_lyrics_romanize_hint">बांग्ला या जापानी जैसी दूसरी लिपियों की पंक्तियाँ लैटिन अक्षरों में भी दिखती हैं</string>
     <string name="lyre_profile">प्रोफ़ाइल</string>
+    <string name="lyre_help">मदद</string>
+    <string name="lyre_spotify_import">Spotify से इंपोर्ट करें</string>
+    <string name="lyre_spotify_intro">Spotify की किसी सार्वजनिक प्लेलिस्ट या एल्बम का लिंक पेस्ट करें. Lyre हर गाना YouTube Music पर ढूंढता है और उन्हें आपके खाते में एक निजी प्लेलिस्ट के रूप में सेव करता है.</string>
+    <string name="lyre_spotify_link">Spotify लिंक</string>
+    <string name="lyre_spotify_find">गाने ढूंढें</string>
+    <string name="lyre_spotify_reading">Spotify से पढ़ा जा रहा है…</string>
+    <string name="lyre_spotify_matching">YouTube Music पर गाने ढूंढे जा रहे हैं: %2$d में से %1$d</string>
+    <string name="lyre_spotify_summary">मिले: %1$d · जांचें: %2$d · नहीं मिले: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify किसी प्लेलिस्ट के सिर्फ़ पहले 100 गाने देता है, इसलिए लंबी प्लेलिस्ट वहीं रुक जाती है.</string>
+    <string name="lyre_spotify_name">प्लेलिस्ट का नाम</string>
+    <string name="lyre_spotify_saving">YouTube Music में सेव किया जा रहा है…</string>
+    <string name="lyre_spotify_saved">आपकी YouTube Music लाइब्रेरी में “%1$s” नाम से सेव हो गई.</string>
+    <string name="lyre_spotify_open">प्लेलिस्ट खोलें</string>
+    <string name="lyre_spotify_another">एक और इंपोर्ट करें</string>
+    <string name="lyre_spotify_check">इसे जांचें</string>
+    <string name="lyre_spotify_missing">YouTube Music पर नहीं मिला</string>
+    <string name="lyre_spotify_pick">सही गाना चुनें</string>
+    <string name="lyre_spotify_leave_out">छोड़ दें</string>
+    <string name="lyre_spotify_not_link">यह Spotify प्लेलिस्ट या एल्बम का लिंक नहीं है.</string>
+    <string name="lyre_spotify_nothing">Spotify ने इस सूची से कोई गाना नहीं दिया. देखें कि प्लेलिस्ट सार्वजनिक है या नहीं.</string>
+    <string name="lyre_spotify_help">Lyre सूची को Spotify के सार्वजनिक पेज से पढ़ता है, हर गाना YouTube Music पर ढूंढता है और उन्हें आपके खाते में एक निजी प्लेलिस्ट के रूप में सेव करता है. Spotify खाते की ज़रूरत नहीं है.\n\n• सिर्फ़ पहले 100 गाने: Spotify का सार्वजनिक पेज वहीं रुक जाता है.\n• सिर्फ़ सार्वजनिक प्लेलिस्ट और एल्बम; निजी प्लेलिस्ट, पसंद किए गए गाने या पॉडकास्ट नहीं.\n• कोई गाना गलत वर्शन से मेल खा सकता है, जैसे लाइव रिकॉर्डिंग या कवर. “इसे जांचें” वाले गाने देखें, और दूसरा चुनने के लिए किसी भी गाने पर टैप करें.\n• जो गाने YouTube Music पर नहीं हैं, वे छोड़ दिए जाते हैं.\n\nसुझाव: लंबी प्लेलिस्ट या पूरी लाइब्रेरी के लिए YouTube Music ऐप की सेटिंग में उसका अपना इंपोर्ट विकल्प है.</string>
 </resources>

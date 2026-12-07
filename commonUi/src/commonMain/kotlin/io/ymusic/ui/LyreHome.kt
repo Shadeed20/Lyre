@@ -11,6 +11,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.outlined.PlaylistAdd
 import androidx.compose.material.icons.automirrored.outlined.TrendingUp
 import androidx.compose.material.icons.outlined.Explore
 import androidx.compose.material.icons.outlined.FavoriteBorder
@@ -46,6 +47,7 @@ import io.ymusic.dynamicengine.yt.extractMusicLibrary
 import io.ymusic.dynamicengine.yt.extractMusicNewReleases
 import io.ymusic.ui.resources.Res
 import io.ymusic.ui.resources.lyre_liked_music
+import io.ymusic.ui.resources.lyre_spotify_import
 import io.ymusic.ui.resources.lyre_youtube
 import io.ymusic.ui.resources.section_discover
 import io.ymusic.ui.resources.section_play_again
@@ -199,10 +201,11 @@ internal const val LikedMusicLink = "$MusicBrowsePrefix?id=VLLM"
  * their own in Lyre. The account's music is on the Profile tab.
  */
 @Composable
-internal fun LibraryShortcuts(guest: Boolean, onSection: (AppSection) -> Unit) {
+internal fun LibraryShortcuts(guest: Boolean, onSection: (AppSection) -> Unit, onImport: (() -> Unit)? = null) {
     ChipRow {
         if (!guest) {
             ShortcutChip(stringResource(Res.string.section_play_again), Icons.Outlined.History) { onSection(AppSection.PlayAgain) }
+            onImport?.let { ShortcutChip(stringResource(Res.string.lyre_spotify_import), Icons.AutoMirrored.Outlined.PlaylistAdd, it) }
         }
         ShortcutChip(stringResource(Res.string.settings_section_downloads), Icons.Outlined.FileDownload) { onSection(AppSection.Downloads) }
         ShortcutChip(stringResource(Res.string.section_discover), Icons.Outlined.OndemandVideo) { onSection(AppSection.Discover) }
@@ -228,6 +231,7 @@ internal fun ProfileScreen(
     onSignOut: () -> Unit,
     onSwitchAccount: () -> Unit,
     onSection: (AppSection) -> Unit,
+    onImport: (() -> Unit)?,
     onOpen: (YtFeedItem) -> Unit,
     onDeeplink: (link: String, title: String?) -> Unit,
 ) {
@@ -255,6 +259,7 @@ internal fun ProfileScreen(
                             ShortcutChip(stringResource(Res.string.settings_section_downloads), Icons.Outlined.FileDownload) {
                                 onSection(AppSection.Downloads)
                             }
+                            onImport?.let { ShortcutChip(stringResource(Res.string.lyre_spotify_import), Icons.AutoMirrored.Outlined.PlaylistAdd, it) }
                         }
                     }
                 },

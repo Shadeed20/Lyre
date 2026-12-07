@@ -259,6 +259,8 @@ class AppGraph(
     sponsorBlockStore: SponsorBlockStore = InMemorySponsorBlockStore(),
     /** Finds song lyrics; null hides them. */
     val lyrics: LyricsService? = null,
+    /** Lyre: reads public Spotify lists for the import; null hides it. */
+    val spotify: io.ymusic.ui.spotify.SpotifyReader? = null,
     // Kept last so shells pass it as the trailing lambda.
     val playerSurface: @Composable (modifier: Modifier) -> Unit,
 ) {

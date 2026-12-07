@@ -725,4 +725,25 @@
     <string name="lyre_lyrics_romanize">Versuri cu litere latine</string>
     <string name="lyre_lyrics_romanize_hint">Versurile în alte scrieri, cum ar fi bengaleza sau japoneza, apar și cu litere latine</string>
     <string name="lyre_profile">Profil</string>
+    <string name="lyre_help">Ajutor</string>
+    <string name="lyre_spotify_import">Importă din Spotify</string>
+    <string name="lyre_spotify_intro">Lipește linkul unui playlist sau album public de pe Spotify. Lyre găsește fiecare melodie pe YouTube Music și le salvează ca playlist privat în contul tău.</string>
+    <string name="lyre_spotify_link">Link Spotify</string>
+    <string name="lyre_spotify_find">Găsește melodiile</string>
+    <string name="lyre_spotify_reading">Se citește din Spotify…</string>
+    <string name="lyre_spotify_matching">Se caută melodiile pe YouTube Music: %1$d din %2$d</string>
+    <string name="lyre_spotify_summary">Găsite: %1$d · De verificat: %2$d · Negăsite: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify oferă doar primele 100 de melodii dintr-un playlist, așa că unul mai lung se oprește acolo.</string>
+    <string name="lyre_spotify_name">Numele playlistului</string>
+    <string name="lyre_spotify_saving">Se salvează pe YouTube Music…</string>
+    <string name="lyre_spotify_saved">Salvat în biblioteca ta YouTube Music ca „%1$s”.</string>
+    <string name="lyre_spotify_open">Deschide playlistul</string>
+    <string name="lyre_spotify_another">Importă altul</string>
+    <string name="lyre_spotify_check">Verifică aceasta</string>
+    <string name="lyre_spotify_missing">Nu s-a găsit pe YouTube Music</string>
+    <string name="lyre_spotify_pick">Alege melodia corectă</string>
+    <string name="lyre_spotify_leave_out">Exclude</string>
+    <string name="lyre_spotify_not_link">Acesta nu este linkul unui playlist sau album Spotify.</string>
+    <string name="lyre_spotify_nothing">Spotify nu a oferit nicio melodie din această listă. Verifică dacă playlistul este public.</string>
+    <string name="lyre_spotify_help">Lyre citește lista de pe pagina publică Spotify, găsește fiecare melodie pe YouTube Music și le salvează ca playlist privat în contul tău. Nu ai nevoie de cont Spotify.\n\n• Doar primele 100 de melodii: pagina publică Spotify se oprește acolo.\n• Doar playlisturi și albume publice, nu playlisturi private, melodii apreciate sau podcasturi.\n• O melodie se poate potrivi cu o versiune greșită, cum ar fi o înregistrare live sau un cover. Uită-te la cele marcate „Verifică aceasta” și atinge orice melodie pentru a alege alta.\n• Melodiile care nu sunt pe YouTube Music sunt excluse.\n\nSfat: pentru playlisturi lungi sau o bibliotecă întreagă, YouTube Music are propria opțiune de import în setările aplicației sale.</string>
 </resources>

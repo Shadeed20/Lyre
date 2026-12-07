@@ -712,4 +712,25 @@
     <string name="lyre_lyrics_romanize">Songtexte in lateinischer Schrift</string>
     <string name="lyre_lyrics_romanize_hint">Zeilen in anderen Schriften, etwa Bengalisch oder Japanisch, erscheinen auch in lateinischer Schrift</string>
     <string name="lyre_profile">Profil</string>
+    <string name="lyre_help">Hilfe</string>
+    <string name="lyre_spotify_import">Aus Spotify importieren</string>
+    <string name="lyre_spotify_intro">Füge den Link zu einer öffentlichen Spotify-Playlist oder einem Album ein. Lyre sucht jeden Song auf YouTube Music und speichert sie als private Playlist in deinem Konto.</string>
+    <string name="lyre_spotify_link">Spotify-Link</string>
+    <string name="lyre_spotify_find">Songs suchen</string>
+    <string name="lyre_spotify_reading">Wird von Spotify gelesen…</string>
+    <string name="lyre_spotify_matching">Songs werden auf YouTube Music gesucht: %1$d von %2$d</string>
+    <string name="lyre_spotify_summary">Gefunden: %1$d · Prüfen: %2$d · Nicht gefunden: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify gibt nur die ersten 100 Songs einer Playlist heraus, längere enden also dort.</string>
+    <string name="lyre_spotify_name">Name der Playlist</string>
+    <string name="lyre_spotify_saving">Wird in YouTube Music gespeichert…</string>
+    <string name="lyre_spotify_saved">In deiner YouTube Music-Mediathek als „%1$s“ gespeichert.</string>
+    <string name="lyre_spotify_open">Playlist öffnen</string>
+    <string name="lyre_spotify_another">Weitere importieren</string>
+    <string name="lyre_spotify_check">Bitte prüfen</string>
+    <string name="lyre_spotify_missing">Nicht auf YouTube Music gefunden</string>
+    <string name="lyre_spotify_pick">Richtigen Song auswählen</string>
+    <string name="lyre_spotify_leave_out">Weglassen</string>
+    <string name="lyre_spotify_not_link">Das ist kein Link zu einer Spotify-Playlist oder einem Album.</string>
+    <string name="lyre_spotify_nothing">Spotify hat keine Songs aus dieser Liste geteilt. Prüfe, ob die Playlist öffentlich ist.</string>
+    <string name="lyre_spotify_help">Lyre liest die Liste von der öffentlichen Spotify-Seite, sucht jeden Song auf YouTube Music und speichert sie als private Playlist in deinem Konto. Ein Spotify-Konto ist nicht nötig.\n\n• Nur die ersten 100 Songs: Die öffentliche Spotify-Seite endet dort.\n• Nur öffentliche Playlists und Alben, keine privaten Playlists, Lieblingssongs oder Podcasts.\n• Ein Song kann der falschen Version zugeordnet werden, etwa einer Live-Aufnahme oder einem Cover. Sieh dir die mit „Bitte prüfen“ markierten an und tippe auf einen Song, um einen anderen zu wählen.\n• Songs, die es auf YouTube Music nicht gibt, werden weggelassen.\n\nTipp: Für lange Playlists oder eine ganze Mediathek hat YouTube Music eine eigene Importfunktion in den Einstellungen der App.</string>
 </resources>

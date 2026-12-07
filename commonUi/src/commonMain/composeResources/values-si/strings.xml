@@ -712,4 +712,25 @@
     <string name="lyre_lyrics_romanize">ලතින් අකුරින් ගී පද</string>
     <string name="lyre_lyrics_romanize_hint">බංග්ලා හෝ ජපන් වැනි වෙනත් අක්ෂරවල පේළි ලතින් අකුරින්ද පෙන්වයි</string>
     <string name="lyre_profile">පැතිකඩ</string>
+    <string name="lyre_help">උදව්</string>
+    <string name="lyre_spotify_import">Spotify වෙතින් ආයාත කරන්න</string>
+    <string name="lyre_spotify_intro">පොදු Spotify ධාවන ලැයිස්තුවක හෝ ඇල්බමයක සබැඳියක් අලවන්න. Lyre සෑම ගීතයක්ම YouTube Music හි සොයා, ඔබගේ ගිණුමේ පෞද්ගලික ධාවන ලැයිස්තුවක් ලෙස සුරකියි.</string>
+    <string name="lyre_spotify_link">Spotify සබැඳිය</string>
+    <string name="lyre_spotify_find">ගීත සොයන්න</string>
+    <string name="lyre_spotify_reading">Spotify වෙතින් කියවමින්…</string>
+    <string name="lyre_spotify_matching">YouTube Music හි ගීත සොයමින්: %2$d න් %1$d</string>
+    <string name="lyre_spotify_summary">හමු විය: %1$d · පරීක්ෂා කරන්න: %2$d · හමු නොවිය: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify ධාවන ලැයිස්තුවක පළමු ගීත 100 පමණක් ලබා දෙන නිසා, දිගු ලැයිස්තු එතැනින් නතර වේ.</string>
+    <string name="lyre_spotify_name">ධාවන ලැයිස්තුවේ නම</string>
+    <string name="lyre_spotify_saving">YouTube Music වෙත සුරකිමින්…</string>
+    <string name="lyre_spotify_saved">ඔබගේ YouTube Music පුස්තකාලයේ “%1$s” ලෙස සුරකින ලදී.</string>
+    <string name="lyre_spotify_open">ධාවන ලැයිස්තුව විවෘත කරන්න</string>
+    <string name="lyre_spotify_another">තවත් එකක් ආයාත කරන්න</string>
+    <string name="lyre_spotify_check">මෙය පරීක්ෂා කරන්න</string>
+    <string name="lyre_spotify_missing">YouTube Music හි හමු නොවිය</string>
+    <string name="lyre_spotify_pick">නිවැරදි ගීතය තෝරන්න</string>
+    <string name="lyre_spotify_leave_out">ඉවත් කරන්න</string>
+    <string name="lyre_spotify_not_link">මෙය Spotify ධාවන ලැයිස්තුවක හෝ ඇල්බමයක සබැඳියක් නොවේ.</string>
+    <string name="lyre_spotify_nothing">Spotify මෙම ලැයිස්තුවෙන් කිසිදු ගීතයක් ලබා දුන්නේ නැත. ධාවන ලැයිස්තුව පොදු දැයි පරීක්ෂා කරන්න.</string>
+    <string name="lyre_spotify_help">Lyre ලැයිස්තුව Spotify හි පොදු පිටුවෙන් කියවා, සෑම ගීතයක්ම YouTube Music හි සොයා, ඔබගේ ගිණුමේ පෞද්ගලික ධාවන ලැයිස්තුවක් ලෙස සුරකියි. Spotify ගිණුමක් අවශ්‍ය නැත.\n\n• පළමු ගීත 100 පමණි: Spotify හි පොදු පිටුව එතැනින් නතර වේ.\n• පොදු ධාවන ලැයිස්තු සහ ඇල්බම පමණි; පෞද්ගලික ලැයිස්තු, කැමති ගීත හෝ පොඩ්කාස්ට් නොවේ.\n• ගීතයක් වැරදි අනුවාදයකට ගැළපිය හැක, සජීවී පටිගත කිරීමක් හෝ කවරයක් වැනි. “මෙය පරීක්ෂා කරන්න” ලෙස සලකුණු කළ ඒවා බලන්න, සහ වෙනත් එකක් තේරීමට ඕනෑම ගීතයක් තට්ටු කරන්න.\n• YouTube Music හි නැති ගීත ඉවත් වේ.\n\nඉඟිය: දිගු ධාවන ලැයිස්තු හෝ සම්පූර්ණ පුස්තකාලයක් සඳහා YouTube Music යෙදුමේ සැකසීම්වල එයටම ආවේණික ආයාත විකල්පයක් ඇත.</string>
 </resources>

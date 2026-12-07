@@ -712,4 +712,25 @@
     <string name="lyre_lyrics_romanize">متن آهنگ با حروف لاتین</string>
     <string name="lyre_lyrics_romanize_hint">خط‌هایی با خط‌های دیگر، مثل بنگالی یا ژاپنی، با حروف لاتین هم نشان داده می‌شوند</string>
     <string name="lyre_profile">نمایه</string>
+    <string name="lyre_help">راهنما</string>
+    <string name="lyre_spotify_import">وارد کردن از Spotify</string>
+    <string name="lyre_spotify_intro">پیوند یک فهرست پخش یا آلبوم عمومی Spotify را جای‌گذاری کنید. Lyre هر آهنگ را در YouTube Music پیدا می‌کند و آن‌ها را به‌صورت فهرست پخش خصوصی در حسابتان ذخیره می‌کند.</string>
+    <string name="lyre_spotify_link">پیوند Spotify</string>
+    <string name="lyre_spotify_find">یافتن آهنگ‌ها</string>
+    <string name="lyre_spotify_reading">در حال خواندن از Spotify…</string>
+    <string name="lyre_spotify_matching">در حال یافتن آهنگ‌ها در YouTube Music: %1$d از %2$d</string>
+    <string name="lyre_spotify_summary">پیدا شد: %1$d · بررسی کنید: %2$d · پیدا نشد: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify فقط ۱۰۰ آهنگ اول یک فهرست پخش را می‌دهد، پس فهرست‌های بلندتر همان‌جا تمام می‌شوند.</string>
+    <string name="lyre_spotify_name">نام فهرست پخش</string>
+    <string name="lyre_spotify_saving">در حال ذخیره در YouTube Music…</string>
+    <string name="lyre_spotify_saved">با نام «%1$s» در کتابخانه YouTube Music شما ذخیره شد.</string>
+    <string name="lyre_spotify_open">باز کردن فهرست پخش</string>
+    <string name="lyre_spotify_another">وارد کردن فهرستی دیگر</string>
+    <string name="lyre_spotify_check">این را بررسی کنید</string>
+    <string name="lyre_spotify_missing">در YouTube Music پیدا نشد</string>
+    <string name="lyre_spotify_pick">آهنگ درست را انتخاب کنید</string>
+    <string name="lyre_spotify_leave_out">کنار گذاشتن</string>
+    <string name="lyre_spotify_not_link">این پیوند یک فهرست پخش یا آلبوم Spotify نیست.</string>
+    <string name="lyre_spotify_nothing">Spotify هیچ آهنگی از این فهرست نداد. مطمئن شوید فهرست پخش عمومی است.</string>
+    <string name="lyre_spotify_help">Lyre فهرست را از صفحه عمومی Spotify می‌خواند، هر آهنگ را در YouTube Music پیدا می‌کند و آن‌ها را به‌صورت فهرست پخش خصوصی در حسابتان ذخیره می‌کند. به حساب Spotify نیازی نیست.\n\n• فقط ۱۰۰ آهنگ اول: صفحه عمومی Spotify همان‌جا تمام می‌شود.\n• فقط فهرست‌های پخش و آلبوم‌های عمومی؛ نه فهرست‌های خصوصی، آهنگ‌های پسندیده یا پادکست‌ها.\n• ممکن است آهنگی با نسخه اشتباه جور شود، مثل اجرای زنده یا بازخوانی. آهنگ‌هایی را که «این را بررسی کنید» دارند ببینید و برای انتخاب آهنگی دیگر روی هر آهنگ بزنید.\n• آهنگ‌هایی که در YouTube Music نیستند کنار گذاشته می‌شوند.\n\nنکته: برای فهرست‌های بلند یا کل کتابخانه، YouTube Music در تنظیمات برنامه‌اش گزینه وارد کردن خودش را دارد.</string>
 </resources>

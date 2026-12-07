@@ -725,4 +725,25 @@
     <string name="lyre_lyrics_romanize">Lletra en caràcters llatins</string>
     <string name="lyre_lyrics_romanize_hint">Els versos en altres escriptures, com el bengalí o el japonès, també es mostren en caràcters llatins</string>
     <string name="lyre_profile">Perfil</string>
+    <string name="lyre_help">Ajuda</string>
+    <string name="lyre_spotify_import">Importa des de Spotify</string>
+    <string name="lyre_spotify_intro">Enganxa un enllaç a una llista o un àlbum públic de Spotify. Lyre troba cada cançó a YouTube Music i les desa com a llista privada al teu compte.</string>
+    <string name="lyre_spotify_link">Enllaç de Spotify</string>
+    <string name="lyre_spotify_find">Troba les cançons</string>
+    <string name="lyre_spotify_reading">S'està llegint de Spotify…</string>
+    <string name="lyre_spotify_matching">S'estan cercant les cançons a YouTube Music: %1$d de %2$d</string>
+    <string name="lyre_spotify_summary">Trobades: %1$d · Per revisar: %2$d · No trobades: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify només comparteix les 100 primeres cançons d'una llista, així que les més llargues s'aturen aquí.</string>
+    <string name="lyre_spotify_name">Nom de la llista</string>
+    <string name="lyre_spotify_saving">S'està desant a YouTube Music…</string>
+    <string name="lyre_spotify_saved">S'ha desat a la teva biblioteca de YouTube Music com a “%1$s”.</string>
+    <string name="lyre_spotify_open">Obre la llista</string>
+    <string name="lyre_spotify_another">Importa'n una altra</string>
+    <string name="lyre_spotify_check">Revisa aquesta</string>
+    <string name="lyre_spotify_missing">No s'ha trobat a YouTube Music</string>
+    <string name="lyre_spotify_pick">Tria la cançó correcta</string>
+    <string name="lyre_spotify_leave_out">Deixa-la fora</string>
+    <string name="lyre_spotify_not_link">Això no és un enllaç a una llista o un àlbum de Spotify.</string>
+    <string name="lyre_spotify_nothing">Spotify no ha compartit cap cançó d'aquesta llista. Comprova que la llista sigui pública.</string>
+    <string name="lyre_spotify_help">Lyre llegeix la llista de la pàgina pública de Spotify, troba cada cançó a YouTube Music i les desa com a llista privada al teu compte. No cal cap compte de Spotify.\n\n• Només les 100 primeres cançons: la pàgina pública de Spotify s'atura aquí.\n• Només llistes i àlbums públics; no llistes privades, cançons que t'agraden ni pòdcasts.\n• Una cançó pot coincidir amb una versió equivocada, com ara un directe o una versió d'un altre artista. Revisa les marcades amb “Revisa aquesta” i toca qualsevol cançó per triar-ne una altra.\n• Les cançons que no són a YouTube Music queden fora.\n\nConsell: per a llistes llargues o una biblioteca sencera, YouTube Music té la seva pròpia opció d'importació a la configuració de la seva aplicació.</string>
 </resources>

@@ -712,4 +712,25 @@
     <string name="lyre_lyrics_romanize">ল্যাটিন অক্ষরে গানের কথা</string>
     <string name="lyre_lyrics_romanize_hint">বাংলা বা জাপানির মতো অন্য লিপির লাইনগুলো ল্যাটিন অক্ষরেও দেখায়</string>
     <string name="lyre_profile">প্রোফাইল</string>
+    <string name="lyre_help">সাহায্য</string>
+    <string name="lyre_spotify_import">Spotify থেকে আনুন</string>
+    <string name="lyre_spotify_intro">Spotify-এর একটি পাবলিক প্লেলিস্ট বা অ্যালবামের লিংক পেস্ট করুন। Lyre প্রতিটি গান YouTube Music-এ খুঁজে আপনার অ্যাকাউন্টে একটি প্রাইভেট প্লেলিস্ট হিসেবে সেভ করবে।</string>
+    <string name="lyre_spotify_link">Spotify লিংক</string>
+    <string name="lyre_spotify_find">গান খুঁজুন</string>
+    <string name="lyre_spotify_reading">Spotify থেকে পড়া হচ্ছে…</string>
+    <string name="lyre_spotify_matching">YouTube Music-এ গান খোঁজা হচ্ছে: %2$d-এর মধ্যে %1$d</string>
+    <string name="lyre_spotify_summary">পাওয়া গেছে: %1$d · দেখে নিন: %2$d · পাওয়া যায়নি: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify একটি প্লেলিস্টের শুধু প্রথম ১০০টি গান দেখায়, তাই বড় প্লেলিস্ট সেখানেই থেমে যায়।</string>
+    <string name="lyre_spotify_name">প্লেলিস্টের নাম</string>
+    <string name="lyre_spotify_saving">YouTube Music-এ সেভ করা হচ্ছে…</string>
+    <string name="lyre_spotify_saved">আপনার YouTube Music লাইব্রেরিতে “%1$s” নামে সেভ হয়েছে।</string>
+    <string name="lyre_spotify_open">প্লেলিস্ট খুলুন</string>
+    <string name="lyre_spotify_another">আরেকটি আনুন</string>
+    <string name="lyre_spotify_check">এটি দেখে নিন</string>
+    <string name="lyre_spotify_missing">YouTube Music-এ পাওয়া যায়নি</string>
+    <string name="lyre_spotify_pick">সঠিক গানটি বেছে নিন</string>
+    <string name="lyre_spotify_leave_out">বাদ দিন</string>
+    <string name="lyre_spotify_not_link">এটি Spotify-এর কোনো প্লেলিস্ট বা অ্যালবামের লিংক নয়।</string>
+    <string name="lyre_spotify_nothing">Spotify এই তালিকা থেকে কোনো গান দেয়নি। প্লেলিস্টটি পাবলিক কি না দেখে নিন।</string>
+    <string name="lyre_spotify_help">Lyre তালিকাটি Spotify-এর পাবলিক পেজ থেকে পড়ে, প্রতিটি গান YouTube Music-এ খোঁজে এবং আপনার অ্যাকাউন্টে একটি প্রাইভেট প্লেলিস্ট হিসেবে সেভ করে। Spotify অ্যাকাউন্ট লাগে না।\n\n• শুধু প্রথম ১০০টি গান: Spotify-এর পাবলিক পেজ সেখানেই থামে।\n• শুধু পাবলিক প্লেলিস্ট ও অ্যালবাম; প্রাইভেট প্লেলিস্ট, পছন্দের গান বা পডকাস্ট নয়।\n• কোনো গান ভুল ভার্সনের সাথে মিলতে পারে, যেমন লাইভ রেকর্ডিং বা কভার। “এটি দেখে নিন” চিহ্নিত গানগুলো দেখুন, আর অন্যটি বেছে নিতে যেকোনো গানে ট্যাপ করুন।\n• যেসব গান YouTube Music-এ নেই, সেগুলো বাদ যায়।\n\nটিপ: বড় প্লেলিস্ট বা পুরো লাইব্রেরির জন্য YouTube Music অ্যাপের সেটিংসে তাদের নিজস্ব ইমপোর্ট অপশন আছে।</string>
 </resources>

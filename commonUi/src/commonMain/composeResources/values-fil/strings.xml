@@ -712,4 +712,25 @@
     <string name="lyre_lyrics_romanize">Lyrics sa mga letrang Latin</string>
     <string name="lyre_lyrics_romanize_hint">Ang mga linya sa ibang sulat, gaya ng Bangla o Japanese, ay ipinapakita rin sa mga letrang Latin</string>
     <string name="lyre_profile">Profile</string>
+    <string name="lyre_help">Tulong</string>
+    <string name="lyre_spotify_import">Mag-import mula sa Spotify</string>
+    <string name="lyre_spotify_intro">Mag-paste ng link sa isang pampublikong playlist o album sa Spotify. Hahanapin ng Lyre ang bawat kanta sa YouTube Music at ise-save ang mga ito bilang pribadong playlist sa iyong account.</string>
+    <string name="lyre_spotify_link">Link ng Spotify</string>
+    <string name="lyre_spotify_find">Hanapin ang mga kanta</string>
+    <string name="lyre_spotify_reading">Binabasa mula sa Spotify…</string>
+    <string name="lyre_spotify_matching">Hinahanap ang mga kanta sa YouTube Music: %1$d sa %2$d</string>
+    <string name="lyre_spotify_summary">Nahanap: %1$d · Tingnan: %2$d · Hindi nahanap: %3$d</string>
+    <string name="lyre_spotify_first_100">Ang unang 100 kanta lang ng isang playlist ang ibinibigay ng Spotify, kaya doon humihinto ang mas mahahaba.</string>
+    <string name="lyre_spotify_name">Pangalan ng playlist</string>
+    <string name="lyre_spotify_saving">Sine-save sa YouTube Music…</string>
+    <string name="lyre_spotify_saved">Na-save sa iyong library sa YouTube Music bilang “%1$s”.</string>
+    <string name="lyre_spotify_open">Buksan ang playlist</string>
+    <string name="lyre_spotify_another">Mag-import ng iba pa</string>
+    <string name="lyre_spotify_check">Tingnan ito</string>
+    <string name="lyre_spotify_missing">Hindi nahanap sa YouTube Music</string>
+    <string name="lyre_spotify_pick">Piliin ang tamang kanta</string>
+    <string name="lyre_spotify_leave_out">Huwag isama</string>
+    <string name="lyre_spotify_not_link">Hindi iyan link sa isang playlist o album sa Spotify.</string>
+    <string name="lyre_spotify_nothing">Walang ibinigay na kanta ang Spotify mula sa listahang ito. Tiyaking pampubliko ang playlist.</string>
+    <string name="lyre_spotify_help">Binabasa ng Lyre ang listahan mula sa pampublikong page ng Spotify, hinahanap ang bawat kanta sa YouTube Music at sine-save ang mga ito bilang pribadong playlist sa iyong account. Hindi kailangan ng Spotify account.\n\n• Ang unang 100 kanta lang: doon humihinto ang pampublikong page ng Spotify.\n• Mga pampublikong playlist at album lang; hindi kasama ang mga pribadong playlist, Liked Songs o podcast.\n• Maaaring tumugma ang kanta sa maling bersyon, tulad ng live recording o cover. Tingnan ang mga may markang “Tingnan ito”, at i-tap ang alinmang kanta para pumili ng iba.\n• Hindi isinasama ang mga kantang wala sa YouTube Music.\n\nTip: para sa mahahabang playlist o buong library, may sariling opsyon sa pag-import ang YouTube Music sa mga setting ng app nito.</string>
 </resources>

@@ -699,4 +699,25 @@
     <string name="lyre_lyrics_romanize">拉丁字母歌词</string>
     <string name="lyre_lyrics_romanize_hint">孟加拉语、日语等其他文字的歌词行也以拉丁字母显示</string>
     <string name="lyre_profile">个人资料</string>
+    <string name="lyre_help">帮助</string>
+    <string name="lyre_spotify_import">从 Spotify 导入</string>
+    <string name="lyre_spotify_intro">粘贴公开的 Spotify 歌单或专辑链接。Lyre 会在 YouTube Music 上找到每首歌，并在你的账号中保存为私享歌单。</string>
+    <string name="lyre_spotify_link">Spotify 链接</string>
+    <string name="lyre_spotify_find">查找歌曲</string>
+    <string name="lyre_spotify_reading">正在从 Spotify 读取…</string>
+    <string name="lyre_spotify_matching">正在 YouTube Music 上查找歌曲：%1$d / %2$d</string>
+    <string name="lyre_spotify_summary">已找到：%1$d · 待确认：%2$d · 未找到：%3$d</string>
+    <string name="lyre_spotify_first_100">Spotify 只提供歌单的前 100 首歌，所以更长的歌单会在那里截止。</string>
+    <string name="lyre_spotify_name">歌单名称</string>
+    <string name="lyre_spotify_saving">正在保存到 YouTube Music…</string>
+    <string name="lyre_spotify_saved">已保存到你的 YouTube Music 音乐库，名为“%1$s”。</string>
+    <string name="lyre_spotify_open">打开歌单</string>
+    <string name="lyre_spotify_another">导入其他歌单</string>
+    <string name="lyre_spotify_check">请确认这首</string>
+    <string name="lyre_spotify_missing">YouTube Music 上没有找到</string>
+    <string name="lyre_spotify_pick">选择正确的歌曲</string>
+    <string name="lyre_spotify_leave_out">不添加</string>
+    <string name="lyre_spotify_not_link">这不是 Spotify 歌单或专辑的链接。</string>
+    <string name="lyre_spotify_nothing">Spotify 没有提供这个列表中的任何歌曲。请确认歌单是公开的。</string>
+    <string name="lyre_spotify_help">Lyre 从 Spotify 的公开页面读取列表，在 YouTube Music 上找到每首歌，并在你的账号中保存为私享歌单。无需 Spotify 账号。\n\n• 只有前 100 首歌：Spotify 的公开页面到此为止。\n• 只支持公开歌单和专辑，不支持私人歌单、已点赞的歌曲或播客。\n• 歌曲可能匹配到错误的版本，比如现场录音或翻唱。请查看标有“请确认这首”的歌曲，点按任意歌曲即可换一首。\n• YouTube Music 上没有的歌曲不会添加。\n\n提示：如果歌单很长或要导入整个音乐库，可以使用 YouTube Music 应用设置中自带的导入功能。</string>
 </resources>

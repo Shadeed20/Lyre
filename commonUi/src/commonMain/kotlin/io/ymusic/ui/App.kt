@@ -314,6 +314,9 @@ private sealed interface AppLayer {
     // Lyre: a YouTube Music feed on its own page (Explore, New releases, Charts, the account library).
     class MusicFeed(val kind: MusicFeedKind, val session: FeedSession) : AppLayer
 
+    // Lyre: importing a Spotify playlist into YouTube Music.
+    class SpotifyImport(val state: SpotifyImportState) : AppLayer
+
     /** Download a playlist's videos — shares the playlist page's pager, so it owns nothing to close. */
     class PlaylistDownload(val session: PlaylistDownloadSession) : AppLayer
 
@@ -336,7 +339,7 @@ private val AppLayer.log: kmpcommon.log.Logger?
         is AppLayer.Channel -> session.log
         is AppLayer.Feed -> session.log
         is AppLayer.MusicBrowse -> session.log
-        is AppLayer.MusicFeed -> null
+        is AppLayer.MusicFeed, is AppLayer.SpotifyImport -> null
         is AppLayer.LibrarySearch, is AppLayer.Login, is AppLayer.Verify, is AppLayer.PlaylistDownload -> null
     }
 
@@ -615,6 +618,10 @@ private fun AppRoot(
         val openMusicFeed: (MusicFeedKind) -> Unit = { kind ->
             layers.add(AppLayer.MusicFeed(kind, musicFeedSession(graph, scope, kind, parentLog())))
         }
+        // Lyre: the Spotify import page; null where the shell reads no Spotify lists.
+        val openSpotifyImport: (() -> Unit)? = graph.spotify?.let { reader ->
+            { layers.add(AppLayer.SpotifyImport(SpotifyImportState(graph, reader, scope))) }
+        }
         // A playlist's download page, over its pager; null where there is no download service.
         val openPlaylistDownload: ((title: String, pager: Pager) -> Unit)? = graph.downloads?.let {
             { title, pager -> layers.add(AppLayer.PlaylistDownload(PlaylistDownloadSession(title, pager, graph.quickDownload.value))) }
@@ -630,6 +637,7 @@ private fun AppRoot(
                 is AppLayer.Feed -> top.session.close()
                 is AppLayer.MusicBrowse -> top.session.close()
                 is AppLayer.MusicFeed -> top.session.close()
+                is AppLayer.SpotifyImport -> top.state.close()
                 is AppLayer.LibrarySearch, is AppLayer.Login, is AppLayer.Verify, is AppLayer.PlaylistDownload -> Unit
             }
             if (top is AppLayer.Login) afterSignIn = null
@@ -1263,6 +1271,9 @@ private fun AppRoot(
                                                 onDeeplink = openDeeplink,
                                             )
                                         }
+                                        is AppLayer.SpotifyImport -> key(top) {
+                                            SpotifyImportScreen(top.state, onBack = popLayer, onOpenPlaylist = openDeeplink)
+                                        }
                                         is AppLayer.Login -> key(top) {
                                             YtLoginScreen(
                                                 graph,
@@ -1332,7 +1343,7 @@ private fun AppRoot(
                                                     onDeeplink = openDeeplink,
                                                 )
                                                 AppSection.Library -> Column(Modifier.fillMaxSize()) {
-                                                    LibraryShortcuts(graph.guest, onSection = { openSection(it) })
+                                                    LibraryShortcuts(graph.guest, onSection = { openSection(it) }, onImport = openSpotifyImport)
                                                     Box(Modifier.weight(1f).fillMaxWidth()) { LibraryScreen(graph, coordinator) }
                                                 }
                                                 AppSection.Profile -> ProfileScreen(
@@ -1348,6 +1359,7 @@ private fun AppRoot(
                                                     onSignOut = { accountController.signOut() },
                                                     onSwitchAccount = openSwitchAccount,
                                                     onSection = { openSection(it) },
+                                                    onImport = openSpotifyImport,
                                                     onOpen = openItem,
                                                     onDeeplink = openDeeplink,
                                                 )

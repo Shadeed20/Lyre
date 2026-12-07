@@ -738,4 +738,25 @@
     <string name="lyre_lyrics_romanize">Texty latinkou</string>
     <string name="lyre_lyrics_romanize_hint">Řádky v jiných písmech, například bengálštině nebo japonštině, se zobrazí i latinkou</string>
     <string name="lyre_profile">Profil</string>
+    <string name="lyre_help">Nápověda</string>
+    <string name="lyre_spotify_import">Importovat ze Spotify</string>
+    <string name="lyre_spotify_intro">Vložte odkaz na veřejný playlist nebo album na Spotify. Lyre najde každou skladbu na YouTube Music a uloží je jako soukromý playlist ve vašem účtu.</string>
+    <string name="lyre_spotify_link">Odkaz na Spotify</string>
+    <string name="lyre_spotify_find">Najít skladby</string>
+    <string name="lyre_spotify_reading">Načítání ze Spotify…</string>
+    <string name="lyre_spotify_matching">Hledání skladeb na YouTube Music: %1$d z %2$d</string>
+    <string name="lyre_spotify_summary">Nalezeno: %1$d · Zkontrolovat: %2$d · Nenalezeno: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify sdílí jen prvních 100 skladeb playlistu, delší playlist proto skončí tam.</string>
+    <string name="lyre_spotify_name">Název playlistu</string>
+    <string name="lyre_spotify_saving">Ukládání do YouTube Music…</string>
+    <string name="lyre_spotify_saved">Uloženo do vaší knihovny YouTube Music jako „%1$s“.</string>
+    <string name="lyre_spotify_open">Otevřít playlist</string>
+    <string name="lyre_spotify_another">Importovat další</string>
+    <string name="lyre_spotify_check">Zkontrolujte tuto</string>
+    <string name="lyre_spotify_missing">Na YouTube Music nenalezeno</string>
+    <string name="lyre_spotify_pick">Vyberte správnou skladbu</string>
+    <string name="lyre_spotify_leave_out">Vynechat</string>
+    <string name="lyre_spotify_not_link">Toto není odkaz na playlist nebo album na Spotify.</string>
+    <string name="lyre_spotify_nothing">Spotify z tohoto seznamu nesdílel žádné skladby. Zkontrolujte, že je playlist veřejný.</string>
+    <string name="lyre_spotify_help">Lyre načte seznam z veřejné stránky Spotify, najde každou skladbu na YouTube Music a uloží je jako soukromý playlist ve vašem účtu. Účet Spotify není potřeba.\n\n• Jen prvních 100 skladeb: veřejná stránka Spotify končí tam.\n• Jen veřejné playlisty a alba, ne soukromé playlisty, oblíbené skladby ani podcasty.\n• Skladba se může spárovat se špatnou verzí, třeba živým záznamem nebo coverem. Projděte ty označené „Zkontrolujte tuto“ a klepnutím na kteroukoli skladbu vyberte jinou.\n• Skladby, které na YouTube Music nejsou, se vynechají.\n\nTip: pro dlouhé playlisty nebo celou knihovnu má YouTube Music vlastní import v nastavení své aplikace.</string>
 </resources>

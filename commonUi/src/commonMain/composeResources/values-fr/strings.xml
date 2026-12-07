@@ -725,4 +725,25 @@
     <string name="lyre_lyrics_romanize">Paroles en alphabet latin</string>
     <string name="lyre_lyrics_romanize_hint">Les lignes dans d'autres écritures, comme le bengali ou le japonais, s'affichent aussi en alphabet latin</string>
     <string name="lyre_profile">Profil</string>
+    <string name="lyre_help">Aide</string>
+    <string name="lyre_spotify_import">Importer depuis Spotify</string>
+    <string name="lyre_spotify_intro">Collez le lien d'une playlist ou d'un album Spotify public. Lyre trouve chaque titre sur YouTube Music et les enregistre dans une playlist privée sur votre compte.</string>
+    <string name="lyre_spotify_link">Lien Spotify</string>
+    <string name="lyre_spotify_find">Trouver les titres</string>
+    <string name="lyre_spotify_reading">Lecture depuis Spotify…</string>
+    <string name="lyre_spotify_matching">Recherche des titres sur YouTube Music : %1$d sur %2$d</string>
+    <string name="lyre_spotify_summary">Trouvés : %1$d · À vérifier : %2$d · Introuvables : %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify ne partage que les 100 premiers titres d'une playlist ; une playlist plus longue s'arrête donc là.</string>
+    <string name="lyre_spotify_name">Nom de la playlist</string>
+    <string name="lyre_spotify_saving">Enregistrement dans YouTube Music…</string>
+    <string name="lyre_spotify_saved">Enregistrée dans votre bibliothèque YouTube Music sous le nom « %1$s ».</string>
+    <string name="lyre_spotify_open">Ouvrir la playlist</string>
+    <string name="lyre_spotify_another">En importer une autre</string>
+    <string name="lyre_spotify_check">À vérifier</string>
+    <string name="lyre_spotify_missing">Introuvable sur YouTube Music</string>
+    <string name="lyre_spotify_pick">Choisissez le bon titre</string>
+    <string name="lyre_spotify_leave_out">Ne pas inclure</string>
+    <string name="lyre_spotify_not_link">Ce n'est pas un lien vers une playlist ou un album Spotify.</string>
+    <string name="lyre_spotify_nothing">Spotify n'a partagé aucun titre de cette liste. Vérifiez que la playlist est publique.</string>
+    <string name="lyre_spotify_help">Lyre lit la liste sur la page publique de Spotify, trouve chaque titre sur YouTube Music et les enregistre dans une playlist privée sur votre compte. Aucun compte Spotify n'est nécessaire.\n\n• Seulement les 100 premiers titres : la page publique de Spotify s'arrête là.\n• Seulement les playlists et albums publics, pas les playlists privées, les titres likés ni les podcasts.\n• Un titre peut correspondre à la mauvaise version, comme un live ou une reprise. Regardez ceux marqués « À vérifier » et touchez n'importe quel titre pour en choisir un autre.\n• Les titres absents de YouTube Music sont laissés de côté.\n\nAstuce : pour les longues playlists ou toute une bibliothèque, YouTube Music propose sa propre option d'importation dans les paramètres de son appli.</string>
 </resources>

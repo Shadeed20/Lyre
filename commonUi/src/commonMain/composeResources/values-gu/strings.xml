@@ -712,4 +712,25 @@
     <string name="lyre_lyrics_romanize">લેટિન અક્ષરોમાં ગીતના શબ્દો</string>
     <string name="lyre_lyrics_romanize_hint">બાંગ્લા કે જાપાનીઝ જેવી બીજી લિપિની લીટીઓ લેટિન અક્ષરોમાં પણ બતાવે છે</string>
     <string name="lyre_profile">પ્રોફાઇલ</string>
+    <string name="lyre_help">મદદ</string>
+    <string name="lyre_spotify_import">Spotifyમાંથી ઇમ્પોર્ટ કરો</string>
+    <string name="lyre_spotify_intro">Spotifyની સાર્વજનિક પ્લેલિસ્ટ અથવા આલ્બમની લિંક પેસ્ટ કરો. Lyre દરેક ગીત YouTube Music પર શોધે છે અને તમારા એકાઉન્ટમાં ખાનગી પ્લેલિસ્ટ તરીકે સાચવે છે.</string>
+    <string name="lyre_spotify_link">Spotify લિંક</string>
+    <string name="lyre_spotify_find">ગીતો શોધો</string>
+    <string name="lyre_spotify_reading">Spotifyમાંથી વાંચી રહ્યાં છીએ…</string>
+    <string name="lyre_spotify_matching">YouTube Music પર ગીતો શોધી રહ્યાં છીએ: %2$dમાંથી %1$d</string>
+    <string name="lyre_spotify_summary">મળ્યાં: %1$d · તપાસો: %2$d · ન મળ્યાં: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify પ્લેલિસ્ટનાં ફક્ત પહેલાં 100 ગીતો જ આપે છે, તેથી લાંબી પ્લેલિસ્ટ ત્યાં જ અટકે છે.</string>
+    <string name="lyre_spotify_name">પ્લેલિસ્ટનું નામ</string>
+    <string name="lyre_spotify_saving">YouTube Musicમાં સાચવી રહ્યાં છીએ…</string>
+    <string name="lyre_spotify_saved">તમારી YouTube Music લાઇબ્રેરીમાં “%1$s” તરીકે સાચવ્યું.</string>
+    <string name="lyre_spotify_open">પ્લેલિસ્ટ ખોલો</string>
+    <string name="lyre_spotify_another">બીજું ઇમ્પોર્ટ કરો</string>
+    <string name="lyre_spotify_check">આ તપાસો</string>
+    <string name="lyre_spotify_missing">YouTube Music પર મળ્યું નથી</string>
+    <string name="lyre_spotify_pick">સાચું ગીત પસંદ કરો</string>
+    <string name="lyre_spotify_leave_out">બાકાત રાખો</string>
+    <string name="lyre_spotify_not_link">આ Spotify પ્લેલિસ્ટ કે આલ્બમની લિંક નથી.</string>
+    <string name="lyre_spotify_nothing">Spotifyએ આ સૂચિમાંથી કોઈ ગીત આપ્યું નથી. પ્લેલિસ્ટ સાર્વજનિક છે કે નહીં તે તપાસો.</string>
+    <string name="lyre_spotify_help">Lyre સૂચિ Spotifyના સાર્વજનિક પેજ પરથી વાંચે છે, દરેક ગીત YouTube Music પર શોધે છે અને તમારા એકાઉન્ટમાં ખાનગી પ્લેલિસ્ટ તરીકે સાચવે છે. Spotify એકાઉન્ટની જરૂર નથી.\n\n• ફક્ત પહેલાં 100 ગીતો: Spotifyનું સાર્વજનિક પેજ ત્યાં જ અટકે છે.\n• ફક્ત સાર્વજનિક પ્લેલિસ્ટ અને આલ્બમ; ખાનગી પ્લેલિસ્ટ, ગમતાં ગીતો કે પૉડકાસ્ટ નહીં.\n• કોઈ ગીત ખોટા વર્ઝન સાથે મેળ ખાઈ શકે, જેમ કે લાઇવ રેકોર્ડિંગ કે કવર. “આ તપાસો” ચિહ્નિત ગીતો જુઓ, અને બીજું પસંદ કરવા કોઈપણ ગીત પર ટૅપ કરો.\n• જે ગીતો YouTube Music પર નથી તે બાકાત રહે છે.\n\nટિપ: લાંબી પ્લેલિસ્ટ કે આખી લાઇબ્રેરી માટે YouTube Music ઍપનાં સેટિંગ્સમાં તેનો પોતાનો ઇમ્પોર્ટ વિકલ્પ છે.</string>
 </resources>

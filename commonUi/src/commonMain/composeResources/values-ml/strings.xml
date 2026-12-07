@@ -712,4 +712,25 @@
     <string name="lyre_lyrics_romanize">ലാറ്റിൻ അക്ഷരങ്ങളിൽ വരികൾ</string>
     <string name="lyre_lyrics_romanize_hint">ബംഗ്ലയോ ജാപ്പനീസോ പോലുള്ള മറ്റ് ലിപികളിലെ വരികൾ ലാറ്റിൻ അക്ഷരങ്ങളിലും കാണിക്കുന്നു</string>
     <string name="lyre_profile">പ്രൊഫൈൽ</string>
+    <string name="lyre_help">സഹായം</string>
+    <string name="lyre_spotify_import">Spotify-ൽ നിന്ന് ഇമ്പോർട്ട് ചെയ്യുക</string>
+    <string name="lyre_spotify_intro">ഒരു പൊതു Spotify പ്ലേലിസ്റ്റിന്റെയോ ആൽബത്തിന്റെയോ ലിങ്ക് ഒട്ടിക്കുക. Lyre ഓരോ പാട്ടും YouTube Music-ൽ കണ്ടെത്തി നിങ്ങളുടെ അക്കൗണ്ടിൽ ഒരു സ്വകാര്യ പ്ലേലിസ്റ്റായി സംരക്ഷിക്കും.</string>
+    <string name="lyre_spotify_link">Spotify ലിങ്ക്</string>
+    <string name="lyre_spotify_find">പാട്ടുകൾ കണ്ടെത്തുക</string>
+    <string name="lyre_spotify_reading">Spotify-ൽ നിന്ന് വായിക്കുന്നു…</string>
+    <string name="lyre_spotify_matching">YouTube Music-ൽ പാട്ടുകൾ തിരയുന്നു: %2$d-ൽ %1$d</string>
+    <string name="lyre_spotify_summary">കണ്ടെത്തി: %1$d · പരിശോധിക്കുക: %2$d · കണ്ടെത്തിയില്ല: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify ഒരു പ്ലേലിസ്റ്റിലെ ആദ്യ 100 പാട്ടുകൾ മാത്രമേ നൽകൂ, അതിനാൽ നീളമുള്ളവ അവിടെ നിൽക്കും.</string>
+    <string name="lyre_spotify_name">പ്ലേലിസ്റ്റിന്റെ പേര്</string>
+    <string name="lyre_spotify_saving">YouTube Music-ൽ സംരക്ഷിക്കുന്നു…</string>
+    <string name="lyre_spotify_saved">നിങ്ങളുടെ YouTube Music ലൈബ്രറിയിൽ “%1$s” എന്ന പേരിൽ സംരക്ഷിച്ചു.</string>
+    <string name="lyre_spotify_open">പ്ലേലിസ്റ്റ് തുറക്കുക</string>
+    <string name="lyre_spotify_another">മറ്റൊന്ന് ഇമ്പോർട്ട് ചെയ്യുക</string>
+    <string name="lyre_spotify_check">ഇത് പരിശോധിക്കുക</string>
+    <string name="lyre_spotify_missing">YouTube Music-ൽ കണ്ടെത്തിയില്ല</string>
+    <string name="lyre_spotify_pick">ശരിയായ പാട്ട് തിരഞ്ഞെടുക്കുക</string>
+    <string name="lyre_spotify_leave_out">ഒഴിവാക്കുക</string>
+    <string name="lyre_spotify_not_link">ഇത് ഒരു Spotify പ്ലേലിസ്റ്റിന്റെയോ ആൽബത്തിന്റെയോ ലിങ്ക് അല്ല.</string>
+    <string name="lyre_spotify_nothing">ഈ ലിസ്റ്റിൽ നിന്ന് Spotify ഒരു പാട്ടും നൽകിയില്ല. പ്ലേലിസ്റ്റ് പൊതുവാണോ എന്ന് പരിശോധിക്കുക.</string>
+    <string name="lyre_spotify_help">Lyre ലിസ്റ്റ് Spotify-യുടെ പൊതു പേജിൽ നിന്ന് വായിച്ച്, ഓരോ പാട്ടും YouTube Music-ൽ കണ്ടെത്തി, നിങ്ങളുടെ അക്കൗണ്ടിൽ ഒരു സ്വകാര്യ പ്ലേലിസ്റ്റായി സംരക്ഷിക്കുന്നു. Spotify അക്കൗണ്ട് ആവശ്യമില്ല.\n\n• ആദ്യ 100 പാട്ടുകൾ മാത്രം: Spotify-യുടെ പൊതു പേജ് അവിടെ നിൽക്കുന്നു.\n• പൊതു പ്ലേലിസ്റ്റുകളും ആൽബങ്ങളും മാത്രം; സ്വകാര്യ പ്ലേലിസ്റ്റുകൾ, ഇഷ്ടപ്പെട്ട പാട്ടുകൾ, പോഡ്‌കാസ്റ്റുകൾ എന്നിവയല്ല.\n• ഒരു പാട്ട് തെറ്റായ പതിപ്പുമായി പൊരുത്തപ്പെടാം, ഉദാ. ലൈവ് റെക്കോർഡിംഗ് അല്ലെങ്കിൽ കവർ. “ഇത് പരിശോധിക്കുക” എന്ന് അടയാളപ്പെടുത്തിയവ നോക്കുക, മറ്റൊന്ന് തിരഞ്ഞെടുക്കാൻ ഏതെങ്കിലും പാട്ടിൽ ടാപ്പ് ചെയ്യുക.\n• YouTube Music-ൽ ഇല്ലാത്ത പാട്ടുകൾ ഒഴിവാക്കപ്പെടും.\n\nനുറുങ്ങ്: നീളമുള്ള പ്ലേലിസ്റ്റുകൾക്കോ മുഴുവൻ ലൈബ്രറിക്കോ YouTube Music ആപ്പിന്റെ ക്രമീകരണങ്ങളിൽ അതിന്റേതായ ഇമ്പോർട്ട് ഓപ്ഷൻ ഉണ്ട്.</string>
 </resources>

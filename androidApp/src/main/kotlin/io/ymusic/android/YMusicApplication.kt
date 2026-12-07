@@ -771,6 +771,7 @@ class YMusicApplication : Application() {
             sponsorBlockApi = PublicSponsorBlockApi(shared.http.image, userAgent = "Lyre/${BuildConfig.VERSION_NAME}"),
             sponsorBlockStore = SqliteSponsorBlockStore(sponsorBlockAndroidDriver(this)),
             lyrics = lyricsService(shared.http.image),
+            spotify = io.ymusic.ui.spotify.SpotifyReader(shared.http.image, rootLogger),
             scanLibraryFolder = { onProgress -> scanPickedFolder(shared.mediaStore, onProgress) },
             libraryFolderPicker = { pickAndRegisterFolder(shared.mediaStore) },
             canWriteFolder = { uri ->

@@ -896,4 +896,25 @@
     <string name="lyre_lyrics_romanize">الكلمات بالحروف اللاتينية</string>
     <string name="lyre_lyrics_romanize_hint">تظهر الأسطر المكتوبة بخطوط أخرى، مثل البنغالية أو اليابانية، بالحروف اللاتينية أيضًا</string>
     <string name="lyre_profile">الملف الشخصي</string>
+    <string name="lyre_help">مساعدة</string>
+    <string name="lyre_spotify_import">استيراد من Spotify</string>
+    <string name="lyre_spotify_intro">الصق رابط قائمة تشغيل أو ألبوم عام على Spotify. يبحث Lyre عن كل أغنية في YouTube Music ويحفظها كقائمة تشغيل خاصة في حسابك.</string>
+    <string name="lyre_spotify_link">رابط Spotify</string>
+    <string name="lyre_spotify_find">البحث عن الأغاني</string>
+    <string name="lyre_spotify_reading">جارٍ القراءة من Spotify…</string>
+    <string name="lyre_spotify_matching">جارٍ البحث عن الأغاني في YouTube Music: %1$d من %2$d</string>
+    <string name="lyre_spotify_summary">تم العثور: %1$d · للتحقق: %2$d · غير موجودة: %3$d</string>
+    <string name="lyre_spotify_first_100">لا يشارك Spotify سوى أول 100 أغنية من قائمة التشغيل، لذا تتوقف القوائم الأطول عندها.</string>
+    <string name="lyre_spotify_name">اسم قائمة التشغيل</string>
+    <string name="lyre_spotify_saving">جارٍ الحفظ في YouTube Music…</string>
+    <string name="lyre_spotify_saved">تم الحفظ في مكتبتك على YouTube Music باسم “%1$s”.</string>
+    <string name="lyre_spotify_open">فتح قائمة التشغيل</string>
+    <string name="lyre_spotify_another">استيراد قائمة أخرى</string>
+    <string name="lyre_spotify_check">تحقّق من هذه</string>
+    <string name="lyre_spotify_missing">غير موجودة في YouTube Music</string>
+    <string name="lyre_spotify_pick">اختر الأغنية الصحيحة</string>
+    <string name="lyre_spotify_leave_out">استبعاد</string>
+    <string name="lyre_spotify_not_link">هذا ليس رابطًا لقائمة تشغيل أو ألبوم على Spotify.</string>
+    <string name="lyre_spotify_nothing">لم يشارك Spotify أي أغانٍ من هذه القائمة. تأكد من أن قائمة التشغيل عامة.</string>
+    <string name="lyre_spotify_help">يقرأ Lyre القائمة من صفحة Spotify العامة، ويبحث عن كل أغنية في YouTube Music ويحفظها كقائمة تشغيل خاصة في حسابك. لا تحتاج إلى حساب على Spotify.\n\n• أول 100 أغنية فقط: صفحة Spotify العامة تتوقف عندها.\n• قوائم التشغيل والألبومات العامة فقط، وليس القوائم الخاصة أو الأغاني التي أعجبتك أو البودكاست.\n• قد تطابق الأغنية نسخة خاطئة، مثل تسجيل مباشر أو أداء آخر. راجع الأغاني المعلَّمة بـ “تحقّق من هذه”، واضغط على أي أغنية لاختيار غيرها.\n• تُستبعد الأغاني غير الموجودة في YouTube Music.\n\nنصيحة: لقوائم التشغيل الطويلة أو مكتبة كاملة، لدى YouTube Music خيار استيراد خاص به في إعدادات تطبيقه.</string>
 </resources>

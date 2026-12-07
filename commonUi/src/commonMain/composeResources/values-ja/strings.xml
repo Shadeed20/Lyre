@@ -699,4 +699,25 @@
     <string name="lyre_lyrics_romanize">歌詞をローマ字で表示</string>
     <string name="lyre_lyrics_romanize_hint">ベンガル語や日本語など、ほかの文字の行をローマ字でも表示します</string>
     <string name="lyre_profile">プロフィール</string>
+    <string name="lyre_help">ヘルプ</string>
+    <string name="lyre_spotify_import">Spotify からインポート</string>
+    <string name="lyre_spotify_intro">Spotify の公開プレイリストかアルバムのリンクを貼り付けてください。Lyre が各曲を YouTube Music で探し、アカウントの非公開プレイリストとして保存します。</string>
+    <string name="lyre_spotify_link">Spotify のリンク</string>
+    <string name="lyre_spotify_find">曲を探す</string>
+    <string name="lyre_spotify_reading">Spotify から読み込んでいます…</string>
+    <string name="lyre_spotify_matching">YouTube Music で曲を探しています: %1$d / %2$d</string>
+    <string name="lyre_spotify_summary">見つかった曲: %1$d · 要確認: %2$d · 見つからない曲: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify が公開するのはプレイリストの最初の 100 曲だけのため、それより長いリストはそこで止まります。</string>
+    <string name="lyre_spotify_name">プレイリスト名</string>
+    <string name="lyre_spotify_saving">YouTube Music に保存しています…</string>
+    <string name="lyre_spotify_saved">YouTube Music のライブラリに「%1$s」として保存しました。</string>
+    <string name="lyre_spotify_open">プレイリストを開く</string>
+    <string name="lyre_spotify_another">別のリストをインポート</string>
+    <string name="lyre_spotify_check">確認してください</string>
+    <string name="lyre_spotify_missing">YouTube Music に見つかりません</string>
+    <string name="lyre_spotify_pick">正しい曲を選択</string>
+    <string name="lyre_spotify_leave_out">除外</string>
+    <string name="lyre_spotify_not_link">Spotify のプレイリストやアルバムのリンクではありません。</string>
+    <string name="lyre_spotify_nothing">このリストの曲は Spotify から取得できませんでした。プレイリストが公開されているか確認してください。</string>
+    <string name="lyre_spotify_help">Lyre は Spotify の公開ページからリストを読み込み、各曲を YouTube Music で探して、アカウントの非公開プレイリストとして保存します。Spotify のアカウントは不要です。\n\n• 最初の 100 曲のみ: Spotify の公開ページはそこまでしか表示しません。\n• 公開プレイリストとアルバムのみ。非公開プレイリスト、お気に入りの曲、ポッドキャストは対象外です。\n• ライブ音源やカバーなど、別のバージョンが選ばれることがあります。「確認してください」と表示された曲を見直し、曲をタップすると別の候補を選べます。\n• YouTube Music にない曲は除外されます。\n\nヒント: 長いプレイリストやライブラリ全体には、YouTube Music アプリの設定にある独自のインポート機能を使えます。</string>
 </resources>

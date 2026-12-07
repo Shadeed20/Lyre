@@ -712,4 +712,25 @@
     <string name="lyre_lyrics_romanize">ल्याटिन अक्षरमा शब्द</string>
     <string name="lyre_lyrics_romanize_hint">बङ्गाली वा जापानीजस्ता अरू लिपिका पङ्क्तिहरू ल्याटिन अक्षरमा पनि देखिन्छन्</string>
     <string name="lyre_profile">प्रोफाइल</string>
+    <string name="lyre_help">मद्दत</string>
+    <string name="lyre_spotify_import">Spotify बाट आयात गर्नुहोस्</string>
+    <string name="lyre_spotify_intro">Spotify को सार्वजनिक प्लेलिस्ट वा एल्बमको लिंक टाँस्नुहोस्। Lyre ले हरेक गीत YouTube Music मा भेट्टाउँछ र तपाईंको खातामा निजी प्लेलिस्टका रूपमा सेभ गर्छ।</string>
+    <string name="lyre_spotify_link">Spotify लिंक</string>
+    <string name="lyre_spotify_find">गीतहरू खोज्नुहोस्</string>
+    <string name="lyre_spotify_reading">Spotify बाट पढ्दै…</string>
+    <string name="lyre_spotify_matching">YouTube Music मा गीतहरू खोज्दै: %2$d मध्ये %1$d</string>
+    <string name="lyre_spotify_summary">भेटियो: %1$d · जाँच्नुहोस्: %2$d · भेटिएन: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify ले प्लेलिस्टका पहिला 100 गीत मात्र दिन्छ, त्यसैले लामो प्लेलिस्ट त्यहीँ रोकिन्छ।</string>
+    <string name="lyre_spotify_name">प्लेलिस्टको नाम</string>
+    <string name="lyre_spotify_saving">YouTube Music मा सेभ गर्दै…</string>
+    <string name="lyre_spotify_saved">तपाईंको YouTube Music लाइब्रेरीमा “%1$s” नामले सेभ भयो।</string>
+    <string name="lyre_spotify_open">प्लेलिस्ट खोल्नुहोस्</string>
+    <string name="lyre_spotify_another">अर्को आयात गर्नुहोस्</string>
+    <string name="lyre_spotify_check">यो जाँच्नुहोस्</string>
+    <string name="lyre_spotify_missing">YouTube Music मा भेटिएन</string>
+    <string name="lyre_spotify_pick">सही गीत छान्नुहोस्</string>
+    <string name="lyre_spotify_leave_out">हटाउनुहोस्</string>
+    <string name="lyre_spotify_not_link">यो Spotify प्लेलिस्ट वा एल्बमको लिंक होइन।</string>
+    <string name="lyre_spotify_nothing">Spotify ले यो सूचीबाट कुनै गीत दिएन। प्लेलिस्ट सार्वजनिक छ कि छैन जाँच्नुहोस्।</string>
+    <string name="lyre_spotify_help">Lyre ले सूची Spotify को सार्वजनिक पेजबाट पढ्छ, हरेक गीत YouTube Music मा भेट्टाउँछ र तपाईंको खातामा निजी प्लेलिस्टका रूपमा सेभ गर्छ। Spotify खाता चाहिँदैन।\n\n• पहिला 100 गीत मात्र: Spotify को सार्वजनिक पेज त्यहीँ रोकिन्छ।\n• सार्वजनिक प्लेलिस्ट र एल्बम मात्र; निजी प्लेलिस्ट, मन परेका गीत वा पोडकास्ट होइन।\n• कुनै गीत गलत संस्करणसँग मिल्न सक्छ, जस्तै लाइभ रेकर्डिङ वा कभर। “यो जाँच्नुहोस्” चिनो लागेका गीत हेर्नुहोस्, र अर्को छान्न कुनै पनि गीतमा ट्याप गर्नुहोस्।\n• YouTube Music मा नभएका गीत हटाइन्छन्।\n\nसुझाव: लामो प्लेलिस्ट वा पूरै लाइब्रेरीका लागि YouTube Music एपको सेटिङमा यसको आफ्नै आयात विकल्प छ।</string>
 </resources>

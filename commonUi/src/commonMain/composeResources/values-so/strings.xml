@@ -712,4 +712,25 @@
     <string name="lyre_lyrics_romanize">Erayada oo xarfo Laatiin ah</string>
     <string name="lyre_lyrics_romanize_hint">Sadarrada qoraallo kale ku qoran, sida Bangla ama Jabbaan, waxaa sidoo kale lagu muujiyaa xarfo Laatiin ah</string>
     <string name="lyre_profile">Astaanta</string>
+    <string name="lyre_help">Caawimaad</string>
+    <string name="lyre_spotify_import">Ka soo dhoofi Spotify</string>
+    <string name="lyre_spotify_intro">Ku dheji xiriirka liis-ciyaar ama album dadweyne oo Spotify ah. Lyre wuxuu hees kasta ka helaa YouTube Music oo u kaydiyaa liis-ciyaar gaar ah oo koontadaada ku jira.</string>
+    <string name="lyre_spotify_link">Xiriirka Spotify</string>
+    <string name="lyre_spotify_find">Raadi heesaha</string>
+    <string name="lyre_spotify_reading">Waxaa laga akhrinayaa Spotify…</string>
+    <string name="lyre_spotify_matching">Heesaha YouTube Music laga raadinayo: %1$d ka mid ah %2$d</string>
+    <string name="lyre_spotify_summary">La helay: %1$d · Hubi: %2$d · Lama helin: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify wuxuu bixiyaa kaliya 100-ka hees ee ugu horreeya liis-ciyaarta, sidaa darteed kuwa ka dheer halkaas ayay ku joogsadaan.</string>
+    <string name="lyre_spotify_name">Magaca liis-ciyaarta</string>
+    <string name="lyre_spotify_saving">Waxaa lagu kaydinayaa YouTube Music…</string>
+    <string name="lyre_spotify_saved">Waxaa lagu kaydiyay maktabaddaada YouTube Music iyadoo la yiraahdo “%1$s”.</string>
+    <string name="lyre_spotify_open">Fur liis-ciyaarta</string>
+    <string name="lyre_spotify_another">Soo dhoofi mid kale</string>
+    <string name="lyre_spotify_check">Hubi tan</string>
+    <string name="lyre_spotify_missing">Laguma helin YouTube Music</string>
+    <string name="lyre_spotify_pick">Dooro heesta saxda ah</string>
+    <string name="lyre_spotify_leave_out">Ka saar</string>
+    <string name="lyre_spotify_not_link">Taasi ma aha xiriir liis-ciyaar ama album Spotify ah.</string>
+    <string name="lyre_spotify_nothing">Spotify kama uusan bixin wax hees ah liiskan. Hubi in liis-ciyaartu tahay mid dadweyne.</string>
+    <string name="lyre_spotify_help">Lyre wuxuu liiska ka akhriyaa bogga dadweynaha ee Spotify, hees kasta wuxuu ka helaa YouTube Music, wuxuuna u kaydiyaa liis-ciyaar gaar ah oo koontadaada ku jira. Looma baahna koonto Spotify ah.\n\n• Kaliya 100-ka hees ee ugu horreeya: bogga dadweynaha ee Spotify halkaas ayuu ku joogsadaa.\n• Kaliya liis-ciyaarro iyo albumyo dadweyne; ma aha liis-ciyaarro gaar ah, heesaha aad jeceshahay ama podcast-yo.\n• Hees waxay la jaan qaadi kartaa nooc khaldan, sida duubis toos ah ama cover. Eeg kuwa lagu calaamadeeyay “Hubi tan”, oo taabo hees kasta si aad mid kale u doorato.\n• Heesaha aan ku jirin YouTube Music waa laga saaraa.\n\nTalo: liis-ciyaarro dhaadheer ama maktabad dhan, YouTube Music wuxuu leeyahay ikhtiyaar soo dhoofin u gaar ah oo ku jira dejinta app-kiisa.</string>
 </resources>

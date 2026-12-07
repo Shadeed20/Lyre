@@ -105,6 +105,8 @@ E20165 D a PO token re-mint ran before the player session's first mint left anyt
 E20190 - loading lyrics failed with an uncoded error (commonUi LyricsPane.kt rememberLyrics)
 E20191 - searching lyrics failed with an uncoded error (commonUi LyricsPane.kt LyricsSearchDialog)
 E20192 - liking a video from the player failed with an uncoded error (commonUi LikeButton.kt LikeAction)
+E20193 - reading a Spotify list for import failed, or every song search for it failed, with an uncoded error (commonUi SpotifyImport.kt SpotifyImportState.find)
+E20194 - saving a Spotify import as a YouTube Music playlist failed with an uncoded error (commonUi SpotifyImport.kt SpotifyImportState.save)
 E24242 - (example) dynamic-engine HostCommandTest fixture
 E29999 - (example) EngineErrorDecodeTest / HOST_PROTOCOLS.md fixture
 
