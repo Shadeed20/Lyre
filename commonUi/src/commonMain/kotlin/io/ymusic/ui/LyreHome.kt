@@ -34,6 +34,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.TextRange
 import androidx.compose.ui.text.input.TextFieldValue
+import io.ymusic.dynamicengine.yt.YtAccountInfo
 import io.ymusic.dynamicengine.yt.YtFeedItem
 import io.ymusic.dynamicengine.yt.YtFeedPage
 import io.ymusic.dynamicengine.yt.YtSection
@@ -63,8 +64,8 @@ import org.jetbrains.compose.resources.StringResource
 import org.jetbrains.compose.resources.getString
 import org.jetbrains.compose.resources.stringResource
 
-// Lyre's three-tab shell: Home (a YouTube Music home with your most played on top), Search (music first,
-// YouTube videos one chip away) and Library (shortcuts to your account's music over the files on the phone).
+// Lyre's four-tab shell: Home (a YouTube Music home with your most played on top), Search (music first,
+// YouTube videos one chip away), Library (the files on the phone) and Profile (sign-in, the account and its music).
 // YMusic's own screens stay intact and reachable; App.kt only routes to these.
 
 /** The section each bottom-bar tab shows. Home reuses YMusic's YT Music section, so its feed caches stay. */
@@ -194,25 +195,71 @@ internal fun MusicFeedScreen(
 internal const val LikedMusicLink = "$MusicBrowsePrefix?id=VLLM"
 
 /**
- * The row above the Library's files: the account's liked songs and library, then play history, downloads and
- * YMusic's YouTube feeds, which have no tab of their own in Lyre.
+ * The row above the Library's files: play history, downloads and YMusic's YouTube feeds, which have no tab of
+ * their own in Lyre. The account's music is on the Profile tab.
  */
 @Composable
-internal fun LibraryShortcuts(
-    guest: Boolean,
-    onLikedMusic: (title: String) -> Unit,
-    onOpenFeed: (MusicFeedKind) -> Unit,
-    onSection: (AppSection) -> Unit,
-) {
+internal fun LibraryShortcuts(guest: Boolean, onSection: (AppSection) -> Unit) {
     ChipRow {
         if (!guest) {
-            val liked = stringResource(Res.string.lyre_liked_music)
-            ShortcutChip(liked, Icons.Outlined.FavoriteBorder) { onLikedMusic(liked) }
-            ShortcutChip(stringResource(MusicFeedKind.Library.label), MusicFeedKind.Library.icon) { onOpenFeed(MusicFeedKind.Library) }
             ShortcutChip(stringResource(Res.string.section_play_again), Icons.Outlined.History) { onSection(AppSection.PlayAgain) }
         }
         ShortcutChip(stringResource(Res.string.settings_section_downloads), Icons.Outlined.FileDownload) { onSection(AppSection.Downloads) }
         ShortcutChip(stringResource(Res.string.section_discover), Icons.Outlined.OndemandVideo) { onSection(AppSection.Discover) }
+    }
+}
+
+/**
+ * The Profile tab. Signed out: the sign-in page. Signed in: the account card (switch account, sign out), shortcuts
+ * to liked songs, history and downloads, then the account's YouTube Music library with its own Playlists / Songs /
+ * Albums / Artists chips. The library's session lives in YMusic's YT Music cache, which a sign-in or out clears.
+ */
+@Composable
+internal fun ProfileScreen(
+    graph: AppGraph,
+    coordinator: PlaybackCoordinator,
+    sessions: MutableMap<YtMusicTab, FeedSession>,
+    epoch: Int,
+    scope: CoroutineScope,
+    signedIn: Boolean,
+    profileReady: Boolean,
+    account: YtAccountInfo?,
+    onLogin: () -> Unit,
+    onSignOut: () -> Unit,
+    onSwitchAccount: () -> Unit,
+    onSection: (AppSection) -> Unit,
+    onOpen: (YtFeedItem) -> Unit,
+    onDeeplink: (link: String, title: String?) -> Unit,
+) {
+    when {
+        !profileReady -> CenteredBox { PageLoadingIndicator() }
+        !signedIn -> LoginPreface(onLogin)
+        else -> {
+            val session = remember(epoch) {
+                sessions.getOrPut(YtMusicTab.Library) { musicFeedSession(graph, scope, MusicFeedKind.Library, graph.logger) }
+            }
+            FeedList(
+                session.pager,
+                coordinator,
+                emptyMessage = stringResource(Res.string.ytmusic_library_empty),
+                onOpen = onOpen,
+                listState = session.listState,
+                onDeeplink = onDeeplink,
+                topContent = {
+                    Column {
+                        account?.let { AccountCard(it, onSignOut, onSwitchAccount) }
+                        ChipRow {
+                            val liked = stringResource(Res.string.lyre_liked_music)
+                            ShortcutChip(liked, Icons.Outlined.FavoriteBorder) { onDeeplink(LikedMusicLink, liked) }
+                            ShortcutChip(stringResource(Res.string.section_play_again), Icons.Outlined.History) { onSection(AppSection.PlayAgain) }
+                            ShortcutChip(stringResource(Res.string.settings_section_downloads), Icons.Outlined.FileDownload) {
+                                onSection(AppSection.Downloads)
+                            }
+                        }
+                    }
+                },
+            )
+        }
     }
 }
 

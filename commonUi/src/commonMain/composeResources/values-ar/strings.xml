@@ -895,4 +895,5 @@
     <string name="lyre_lyrics_app_language">لغة التطبيق</string>
     <string name="lyre_lyrics_romanize">الكلمات بالحروف اللاتينية</string>
     <string name="lyre_lyrics_romanize_hint">تظهر الأسطر المكتوبة بخطوط أخرى، مثل البنغالية أو اليابانية، بالحروف اللاتينية أيضًا</string>
+    <string name="lyre_profile">الملف الشخصي</string>
 </resources>

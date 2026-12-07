@@ -159,7 +159,7 @@ private fun BoxScope.AccountAvatarFallback(name: String?) {
 }
 
 @Composable
-private fun AccountCard(account: YtAccountInfo, onSignOut: () -> Unit, onSwitchAccount: () -> Unit) {
+internal fun AccountCard(account: YtAccountInfo, onSignOut: () -> Unit, onSwitchAccount: () -> Unit) {
     Row(
         Modifier.fillMaxWidth().padding(start = 16.dp, end = 8.dp, top = 15.dp, bottom = 13.dp),
         verticalAlignment = Alignment.CenterVertically,

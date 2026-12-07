@@ -711,4 +711,5 @@
     <string name="lyre_lyrics_app_language">Uygulama dili</string>
     <string name="lyre_lyrics_romanize">Latin harfleriyle sözler</string>
     <string name="lyre_lyrics_romanize_hint">Bengalce veya Japonca gibi başka yazılardaki satırlar Latin harfleriyle de gösterilir</string>
+    <string name="lyre_profile">Profil</string>
 </resources>

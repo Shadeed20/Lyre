@@ -711,4 +711,5 @@
     <string name="lyre_lyrics_app_language">Γλώσσα εφαρμογής</string>
     <string name="lyre_lyrics_romanize">Στίχοι με λατινικούς χαρακτήρες</string>
     <string name="lyre_lyrics_romanize_hint">Οι στίχοι σε άλλες γραφές, όπως μπενγκάλι ή ιαπωνικά, εμφανίζονται και με λατινικούς χαρακτήρες</string>
+    <string name="lyre_profile">Προφίλ</string>
 </resources>

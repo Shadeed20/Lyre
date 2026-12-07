@@ -711,4 +711,5 @@
     <string name="lyre_lyrics_app_language">Lugha ya programu</string>
     <string name="lyre_lyrics_romanize">Mashairi kwa herufi za Kilatini</string>
     <string name="lyre_lyrics_romanize_hint">Mistari katika maandishi mengine, kama Kibangla au Kijapani, huonyeshwa pia kwa herufi za Kilatini</string>
+    <string name="lyre_profile">Wasifu</string>
 </resources>

@@ -724,4 +724,5 @@
     <string name="lyre_lyrics_app_language">Idioma de l'aplicació</string>
     <string name="lyre_lyrics_romanize">Lletra en caràcters llatins</string>
     <string name="lyre_lyrics_romanize_hint">Els versos en altres escriptures, com el bengalí o el japonès, també es mostren en caràcters llatins</string>
+    <string name="lyre_profile">Perfil</string>
 </resources>

@@ -698,4 +698,5 @@
     <string name="lyre_lyrics_app_language">ภาษาของแอป</string>
     <string name="lyre_lyrics_romanize">เนื้อเพลงเป็นอักษรละติน</string>
     <string name="lyre_lyrics_romanize_hint">บรรทัดที่เป็นอักษรอื่น เช่น บังกลาหรือญี่ปุ่น จะแสดงเป็นอักษรละตินด้วย</string>
+    <string name="lyre_profile">โปรไฟล์</string>
 </resources>

@@ -711,4 +711,5 @@
     <string name="lyre_lyrics_app_language">زبان برنامه</string>
     <string name="lyre_lyrics_romanize">متن آهنگ با حروف لاتین</string>
     <string name="lyre_lyrics_romanize_hint">خط‌هایی با خط‌های دیگر، مثل بنگالی یا ژاپنی، با حروف لاتین هم نشان داده می‌شوند</string>
+    <string name="lyre_profile">نمایه</string>
 </resources>

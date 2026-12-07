@@ -711,4 +711,5 @@
     <string name="lyre_lyrics_app_language">Programtaal</string>
     <string name="lyre_lyrics_romanize">Lirieke in Latynse letters</string>
     <string name="lyre_lyrics_romanize_hint">Reëls in ander skrifte, soos Bangla of Japannees, word ook in Latynse letters gewys</string>
+    <string name="lyre_profile">Profiel</string>
 </resources>
