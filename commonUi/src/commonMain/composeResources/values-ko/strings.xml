@@ -698,4 +698,5 @@
     <string name="lyre_lyrics_app_language">앱 언어</string>
     <string name="lyre_lyrics_romanize">로마자 가사</string>
     <string name="lyre_lyrics_romanize_hint">벵골어나 일본어 같은 다른 문자의 줄을 로마자로도 표시합니다</string>
+    <string name="lyre_profile">프로필</string>
 </resources>

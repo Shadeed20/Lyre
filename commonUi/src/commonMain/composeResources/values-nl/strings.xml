@@ -711,4 +711,5 @@
     <string name="lyre_lyrics_app_language">App-taal</string>
     <string name="lyre_lyrics_romanize">Songteksten in Latijnse letters</string>
     <string name="lyre_lyrics_romanize_hint">Regels in andere schriften, zoals Bengaals of Japans, worden ook in Latijnse letters getoond</string>
+    <string name="lyre_profile">Profiel</string>
 </resources>

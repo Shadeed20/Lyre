@@ -711,4 +711,5 @@
     <string name="lyre_lyrics_app_language">යෙදුමේ භාෂාව</string>
     <string name="lyre_lyrics_romanize">ලතින් අකුරින් ගී පද</string>
     <string name="lyre_lyrics_romanize_hint">බංග්ලා හෝ ජපන් වැනි වෙනත් අක්ෂරවල පේළි ලතින් අකුරින්ද පෙන්වයි</string>
+    <string name="lyre_profile">පැතිකඩ</string>
 </resources>

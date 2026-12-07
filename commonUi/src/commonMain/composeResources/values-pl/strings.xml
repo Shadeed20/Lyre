@@ -737,4 +737,5 @@
     <string name="lyre_lyrics_app_language">Język aplikacji</string>
     <string name="lyre_lyrics_romanize">Teksty alfabetem łacińskim</string>
     <string name="lyre_lyrics_romanize_hint">Wiersze w innych pismach, np. bengalskim lub japońskim, są też pokazywane alfabetem łacińskim</string>
+    <string name="lyre_profile">Profil</string>
 </resources>

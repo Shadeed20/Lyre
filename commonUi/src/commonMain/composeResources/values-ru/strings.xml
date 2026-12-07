@@ -737,4 +737,5 @@
     <string name="lyre_lyrics_app_language">Язык приложения</string>
     <string name="lyre_lyrics_romanize">Текст латиницей</string>
     <string name="lyre_lyrics_romanize_hint">Строки на других письменностях, например на бенгальском или японском, также показываются латиницей</string>
+    <string name="lyre_profile">Профиль</string>
 </resources>

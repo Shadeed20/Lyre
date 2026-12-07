@@ -56,11 +56,12 @@ internal fun AppLogo(size: Dp, modifier: Modifier = Modifier) {
 
 /** The sections the rail lists. */
 internal fun listedSections(showCatalogue: Boolean, guest: Boolean): List<AppSection> =
-    // Lyre: the three tabs lead, then YMusic's YouTube feeds and the rest.
-    (listOf(HomeSection, AppSection.Search, AppSection.Library) + AppSection.entries).distinct()
+    // Lyre: the four tabs lead, then YMusic's YouTube feeds and the rest. A guest launch cannot sign in: no Profile.
+    (listOf(HomeSection, AppSection.Search, AppSection.Library, AppSection.Profile) + AppSection.entries).distinct()
         .filter { it !in UpstreamSections }
         .filter { it != AppSection.Catalogue || showCatalogue }
         .filter { it != AppSection.PlayAgain || !guest }
+        .filter { it != AppSection.Profile || !guest }
 
 /** YMusic's own support channels: not where this build's users should be sent. */
 private val UpstreamSections = setOf(AppSection.Donate, AppSection.Telegram, AppSection.Feedback)

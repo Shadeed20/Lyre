@@ -819,4 +819,5 @@
     <string name="lyre_lyrics_app_language">Ngôn ngữ ứng dụng</string>
     <string name="lyre_lyrics_romanize">Lời bài hát bằng chữ Latinh</string>
     <string name="lyre_lyrics_romanize_hint">Các dòng viết bằng chữ khác, như tiếng Bangla hay tiếng Nhật, cũng hiển thị bằng chữ Latinh</string>
+    <string name="lyre_profile">Hồ sơ</string>
 </resources>

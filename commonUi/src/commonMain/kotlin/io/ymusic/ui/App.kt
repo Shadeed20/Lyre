@@ -30,6 +30,7 @@ import androidx.compose.material.icons.automirrored.outlined.Chat
 import androidx.compose.material.icons.automirrored.outlined.TrendingUp
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.StarBorder
+import androidx.compose.material.icons.outlined.AccountCircle
 import androidx.compose.material.icons.outlined.FavoriteBorder
 import androidx.compose.material.icons.outlined.FileDownload
 import androidx.compose.material.icons.outlined.History
@@ -133,6 +134,7 @@ import io.ymusic.ui.resources.link_open_failed
 import io.ymusic.ui.resources.link_queued_last
 import io.ymusic.ui.resources.link_queued_next
 import io.ymusic.ui.resources.link_unsupported
+import io.ymusic.ui.resources.lyre_profile
 import io.ymusic.ui.resources.search_videos
 import io.ymusic.ui.resources.section_catalogue
 import io.ymusic.ui.resources.section_discover
@@ -172,6 +174,7 @@ enum class AppSection(val key: String, val label: StringResource, val icon: Imag
     YtMusic("ytmusic", Res.string.ytmusic_tab_home, Icons.Outlined.Home, 0),
     Search("search", Res.string.cd_search, Icons.Default.Search, 0),
     Library("library", Res.string.section_library, Icons.Outlined.LibraryMusic, 0),
+    Profile("profile", Res.string.lyre_profile, Icons.Outlined.AccountCircle, 0),
     PlayAgain("play_again", Res.string.section_play_again, Icons.Outlined.History, 1),
     Downloads("downloads", Res.string.section_downloads, Icons.Outlined.FileDownload, 1),
     Settings("settings", Res.string.section_settings, Icons.Outlined.Settings, 1),
@@ -214,6 +217,9 @@ private val ResumableSections = setOf(AppSection.YtMusic, AppSection.Library)
 
 /** The sections whose app bar leads to Play again on a phone. */
 private val HistorySections = setOf(AppSection.Discover, AppSection.YtMusic, AppSection.Library)
+
+/** Lyre: the tabs whose top bar carries the Settings gear. */
+private val GearSections = setOf(HomeSection, AppSection.Library, AppSection.Profile)
 
 /** The section state a shell hands to [App]: starts on the last resumable section the user had open. */
 @Composable
@@ -701,6 +707,7 @@ private fun AppRoot(
             section == AppSection.Discover -> openSearch
             section == AppSection.YtMusic -> openSearchTab
             section == AppSection.Search -> openSearchTab
+            section == AppSection.Profile -> openSearchTab
             section == AppSection.Library && graph.mediaStore != null -> openLibrarySearch
             else -> null
         }
@@ -1048,6 +1055,8 @@ private fun AppRoot(
                                             }
                                         },
                                         modifier = Modifier.onSizeChanged { bottomBarHeightPx = it.height },
+                                        account = account.takeIf { signedIn },
+                                        guest = graph.guest,
                                     )
                                 }
                             }
@@ -1148,8 +1157,8 @@ private fun AppRoot(
                                                         null
                                                     },
                                                     onSearch = sectionSearch,
-                                                    // Lyre: Settings has no tab; the gear on Home and Library opens it.
-                                                    onSettings = if (!railWindow && (section == HomeSection || section == AppSection.Library)) {
+                                                    // Lyre: Settings has no tab; the gear on Home, Library and Profile opens it.
+                                                    onSettings = if (!railWindow && section in GearSections) {
                                                         { openSection(AppSection.Settings) }
                                                     } else {
                                                         null
@@ -1323,14 +1332,25 @@ private fun AppRoot(
                                                     onDeeplink = openDeeplink,
                                                 )
                                                 AppSection.Library -> Column(Modifier.fillMaxSize()) {
-                                                    LibraryShortcuts(
-                                                        graph.guest,
-                                                        onLikedMusic = { title -> if (signedIn) openDeeplink(LikedMusicLink, title) else openLogin() },
-                                                        onOpenFeed = openMusicFeed,
-                                                        onSection = { openSection(it) },
-                                                    )
+                                                    LibraryShortcuts(graph.guest, onSection = { openSection(it) })
                                                     Box(Modifier.weight(1f).fillMaxWidth()) { LibraryScreen(graph, coordinator) }
                                                 }
+                                                AppSection.Profile -> ProfileScreen(
+                                                    graph,
+                                                    coordinator,
+                                                    ytMusicSessions,
+                                                    localeEpoch + loginEpoch,
+                                                    scope,
+                                                    signedIn = signedIn,
+                                                    profileReady = profileReady,
+                                                    account = account,
+                                                    onLogin = openLogin,
+                                                    onSignOut = { accountController.signOut() },
+                                                    onSwitchAccount = openSwitchAccount,
+                                                    onSection = { openSection(it) },
+                                                    onOpen = openItem,
+                                                    onDeeplink = openDeeplink,
+                                                )
                                                 AppSection.PlayAgain -> PlayAgainScreen(graph, coordinator)
                                                 AppSection.Downloads -> DownloadsScreen(graph, coordinator)
                                                 AppSection.Settings -> SettingsScreen(

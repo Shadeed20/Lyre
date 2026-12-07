@@ -893,4 +893,5 @@
     <string name="lyre_lyrics_app_language">Мова застосунку</string>
     <string name="lyre_lyrics_romanize">Текст латиницею</string>
     <string name="lyre_lyrics_romanize_hint">Рядки іншими письменами, як-от бенгальською чи японською, також показуються латиницею</string>
+    <string name="lyre_profile">Профіль</string>
 </resources>

@@ -711,4 +711,5 @@
     <string name="lyre_lyrics_app_language">Wika ng app</string>
     <string name="lyre_lyrics_romanize">Lyrics sa mga letrang Latin</string>
     <string name="lyre_lyrics_romanize_hint">Ang mga linya sa ibang sulat, gaya ng Bangla o Japanese, ay ipinapakita rin sa mga letrang Latin</string>
+    <string name="lyre_profile">Profile</string>
 </resources>

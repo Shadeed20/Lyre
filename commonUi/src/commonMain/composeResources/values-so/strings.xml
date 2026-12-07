@@ -711,4 +711,5 @@
     <string name="lyre_lyrics_app_language">Luqadda abka</string>
     <string name="lyre_lyrics_romanize">Erayada oo xarfo Laatiin ah</string>
     <string name="lyre_lyrics_romanize_hint">Sadarrada qoraallo kale ku qoran, sida Bangla ama Jabbaan, waxaa sidoo kale lagu muujiyaa xarfo Laatiin ah</string>
+    <string name="lyre_profile">Astaanta</string>
 </resources>

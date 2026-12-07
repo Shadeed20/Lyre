@@ -711,4 +711,5 @@
     <string name="lyre_lyrics_app_language">App-Sprache</string>
     <string name="lyre_lyrics_romanize">Songtexte in lateinischer Schrift</string>
     <string name="lyre_lyrics_romanize_hint">Zeilen in anderen Schriften, etwa Bengalisch oder Japanisch, erscheinen auch in lateinischer Schrift</string>
+    <string name="lyre_profile">Profil</string>
 </resources>

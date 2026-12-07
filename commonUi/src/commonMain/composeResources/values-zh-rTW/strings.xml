@@ -698,4 +698,5 @@
     <string name="lyre_lyrics_app_language">應用程式語言</string>
     <string name="lyre_lyrics_romanize">拉丁字母歌詞</string>
     <string name="lyre_lyrics_romanize_hint">孟加拉文、日文等其他文字的歌詞行也會以拉丁字母顯示</string>
+    <string name="lyre_profile">個人檔案</string>
 </resources>

@@ -724,4 +724,5 @@
     <string name="lyre_lyrics_app_language">Limba aplicației</string>
     <string name="lyre_lyrics_romanize">Versuri cu litere latine</string>
     <string name="lyre_lyrics_romanize_hint">Versurile în alte scrieri, cum ar fi bengaleza sau japoneza, apar și cu litere latine</string>
+    <string name="lyre_profile">Profil</string>
 </resources>

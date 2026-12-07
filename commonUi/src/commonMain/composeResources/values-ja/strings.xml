@@ -698,4 +698,5 @@
     <string name="lyre_lyrics_app_language">アプリの言語</string>
     <string name="lyre_lyrics_romanize">歌詞をローマ字で表示</string>
     <string name="lyre_lyrics_romanize_hint">ベンガル語や日本語など、ほかの文字の行をローマ字でも表示します</string>
+    <string name="lyre_profile">プロフィール</string>
 </resources>

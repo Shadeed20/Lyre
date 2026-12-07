@@ -711,4 +711,5 @@
     <string name="lyre_lyrics_app_language">एपको भाषा</string>
     <string name="lyre_lyrics_romanize">ल्याटिन अक्षरमा शब्द</string>
     <string name="lyre_lyrics_romanize_hint">बङ्गाली वा जापानीजस्ता अरू लिपिका पङ्क्तिहरू ल्याटिन अक्षरमा पनि देखिन्छन्</string>
+    <string name="lyre_profile">प्रोफाइल</string>
 </resources>

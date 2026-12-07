@@ -698,4 +698,5 @@
     <string name="lyre_lyrics_app_language">Bahasa apl</string>
     <string name="lyre_lyrics_romanize">Lirik dalam huruf Latin</string>
     <string name="lyre_lyrics_romanize_hint">Baris dalam tulisan lain, seperti Bangla atau Jepun, turut ditunjukkan dalam huruf Latin</string>
+    <string name="lyre_profile">Profil</string>
 </resources>

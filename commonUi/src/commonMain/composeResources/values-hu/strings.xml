@@ -711,4 +711,5 @@
     <string name="lyre_lyrics_app_language">Az alkalmazás nyelve</string>
     <string name="lyre_lyrics_romanize">Dalszöveg latin betűkkel</string>
     <string name="lyre_lyrics_romanize_hint">A más írású sorok, például bengáli vagy japán, latin betűkkel is megjelennek</string>
+    <string name="lyre_profile">Profil</string>
 </resources>

@@ -711,4 +711,5 @@
     <string name="lyre_lyrics_app_language">ॲपची भाषा</string>
     <string name="lyre_lyrics_romanize">लॅटिन अक्षरांत बोल</string>
     <string name="lyre_lyrics_romanize_hint">बांग्ला किंवा जपानीसारख्या इतर लिपींतील ओळी लॅटिन अक्षरांतही दिसतात</string>
+    <string name="lyre_profile">प्रोफाइल</string>
 </resources>

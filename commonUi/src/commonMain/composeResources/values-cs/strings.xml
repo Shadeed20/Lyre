@@ -737,4 +737,5 @@
     <string name="lyre_lyrics_app_language">Jazyk aplikace</string>
     <string name="lyre_lyrics_romanize">Texty latinkou</string>
     <string name="lyre_lyrics_romanize_hint">Řádky v jiných písmech, například bengálštině nebo japonštině, se zobrazí i latinkou</string>
+    <string name="lyre_profile">Profil</string>
 </resources>

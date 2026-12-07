@@ -724,4 +724,5 @@
     <string name="lyre_lyrics_app_language">Језик апликације</string>
     <string name="lyre_lyrics_romanize">Текст латиничним словима</string>
     <string name="lyre_lyrics_romanize_hint">Редови на другим писмима, као што су бенгалски или јапански, приказују се и латиничним словима</string>
+    <string name="lyre_profile">Профил</string>
 </resources>

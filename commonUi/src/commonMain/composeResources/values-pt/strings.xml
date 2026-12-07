@@ -724,4 +724,5 @@
     <string name="lyre_lyrics_app_language">Idioma do app</string>
     <string name="lyre_lyrics_romanize">Letras em alfabeto latino</string>
     <string name="lyre_lyrics_romanize_hint">Linhas em outras escritas, como bengali ou japonês, também aparecem em alfabeto latino</string>
+    <string name="lyre_profile">Perfil</string>
 </resources>

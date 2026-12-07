@@ -711,4 +711,5 @@
     <string name="lyre_lyrics_app_language">ആപ്പ് ഭാഷ</string>
     <string name="lyre_lyrics_romanize">ലാറ്റിൻ അക്ഷരങ്ങളിൽ വരികൾ</string>
     <string name="lyre_lyrics_romanize_hint">ബംഗ്ലയോ ജാപ്പനീസോ പോലുള്ള മറ്റ് ലിപികളിലെ വരികൾ ലാറ്റിൻ അക്ഷരങ്ങളിലും കാണിക്കുന്നു</string>
+    <string name="lyre_profile">പ്രൊഫൈൽ</string>
 </resources>

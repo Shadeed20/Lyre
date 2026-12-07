@@ -711,4 +711,5 @@
     <string name="lyre_lyrics_app_language">অ্যাপের ভাষা</string>
     <string name="lyre_lyrics_romanize">ল্যাটিন অক্ষরে গানের কথা</string>
     <string name="lyre_lyrics_romanize_hint">বাংলা বা জাপানির মতো অন্য লিপির লাইনগুলো ল্যাটিন অক্ষরেও দেখায়</string>
+    <string name="lyre_profile">প্রোফাইল</string>
 </resources>

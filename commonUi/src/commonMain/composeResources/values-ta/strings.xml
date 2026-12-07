@@ -711,4 +711,5 @@
     <string name="lyre_lyrics_app_language">ஆப்ஸ் மொழி</string>
     <string name="lyre_lyrics_romanize">லத்தீன் எழுத்துகளில் வரிகள்</string>
     <string name="lyre_lyrics_romanize_hint">வங்காளம் அல்லது ஜப்பானியம் போன்ற பிற எழுத்துமுறை வரிகளும் லத்தீன் எழுத்துகளில் காட்டப்படும்</string>
+    <string name="lyre_profile">சுயவிவரம்</string>
 </resources>
