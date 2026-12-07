@@ -48,8 +48,8 @@ import io.ymusic.ui.resources.lyre_liked_music
 import io.ymusic.ui.resources.lyre_youtube
 import io.ymusic.ui.resources.section_discover
 import io.ymusic.ui.resources.section_play_again
+import io.ymusic.ui.resources.section_yt_music
 import io.ymusic.ui.resources.settings_section_downloads
-import io.ymusic.ui.resources.tab_music
 import io.ymusic.ui.resources.ytmusic_explore_empty
 import io.ymusic.ui.resources.ytmusic_home_empty
 import io.ymusic.ui.resources.ytmusic_library_empty
@@ -298,7 +298,7 @@ internal fun SearchTab(
                 onDeeplink = onDeeplink,
                 header = {
                     ChipRow {
-                        FilterChip(state.videos.not(), onClick = { state.show(videos = false) }, label = { Text(stringResource(Res.string.tab_music)) })
+                        FilterChip(state.videos.not(), onClick = { state.show(videos = false) }, label = { Text(stringResource(Res.string.section_yt_music)) })
                         FilterChip(state.videos, onClick = { state.show(videos = true) }, label = { Text(stringResource(Res.string.lyre_youtube)) })
                     }
                 },
