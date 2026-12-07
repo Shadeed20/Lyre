@@ -705,4 +705,10 @@
     <string name="settings_fork_credit">Toleo lililotokana na %1$s, linasasishwa na %2$s</string>
     <string name="lyre_liked_music">Muziki uliopendwa</string>
     <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">Tafsiri mashairi</string>
+    <string name="lyre_lyrics_translate_hint">Huonyesha tafsiri chini ya kila mstari, kutoka Google Tafsiri</string>
+    <string name="lyre_lyrics_translate_to">Tafsiri kwa</string>
+    <string name="lyre_lyrics_app_language">Lugha ya programu</string>
+    <string name="lyre_lyrics_romanize">Mashairi kwa herufi za Kilatini</string>
+    <string name="lyre_lyrics_romanize_hint">Mistari katika maandishi mengine, kama Kibangla au Kijapani, huonyeshwa pia kwa herufi za Kilatini</string>
 </resources>

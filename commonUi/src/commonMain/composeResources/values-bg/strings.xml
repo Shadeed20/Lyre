@@ -705,4 +705,10 @@
     <string name="settings_fork_credit">Разклонение на %1$s, обновявано от %2$s</string>
     <string name="lyre_liked_music">Харесана музика</string>
     <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">Превод на текста</string>
+    <string name="lyre_lyrics_translate_hint">Показва превод под всеки ред от Google Преводач</string>
+    <string name="lyre_lyrics_translate_to">Превод на</string>
+    <string name="lyre_lyrics_app_language">Езика на приложението</string>
+    <string name="lyre_lyrics_romanize">Текст с латински букви</string>
+    <string name="lyre_lyrics_romanize_hint">Редовете на други писмености, като бенгалски или японски, се показват и с латински букви</string>
 </resources>

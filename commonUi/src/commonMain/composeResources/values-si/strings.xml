@@ -705,4 +705,10 @@
     <string name="settings_fork_credit">%1$s හි ෆෝක් එකක්, %2$s විසින් යාවත්කාලීන කරන ලදී</string>
     <string name="lyre_liked_music">කැමති සංගීතය</string>
     <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">ගී පද පරිවර්තනය කරන්න</string>
+    <string name="lyre_lyrics_translate_hint">සෑම පේළියක් යටින්ම Google Translate වෙතින් පරිවර්තනයක් පෙන්වයි</string>
+    <string name="lyre_lyrics_translate_to">මෙම භාෂාවට පරිවර්තනය කරන්න</string>
+    <string name="lyre_lyrics_app_language">යෙදුමේ භාෂාව</string>
+    <string name="lyre_lyrics_romanize">ලතින් අකුරින් ගී පද</string>
+    <string name="lyre_lyrics_romanize_hint">බංග්ලා හෝ ජපන් වැනි වෙනත් අක්ෂරවල පේළි ලතින් අකුරින්ද පෙන්වයි</string>
 </resources>

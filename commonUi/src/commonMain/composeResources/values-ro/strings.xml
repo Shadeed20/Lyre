@@ -718,4 +718,10 @@
     <string name="settings_fork_credit">Un fork al %1$s, actualizat de %2$s</string>
     <string name="lyre_liked_music">Muzică apreciată</string>
     <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">Tradu versurile</string>
+    <string name="lyre_lyrics_translate_hint">Afișează o traducere sub fiecare vers, de la Google Traducere</string>
+    <string name="lyre_lyrics_translate_to">Tradu în</string>
+    <string name="lyre_lyrics_app_language">Limba aplicației</string>
+    <string name="lyre_lyrics_romanize">Versuri cu litere latine</string>
+    <string name="lyre_lyrics_romanize_hint">Versurile în alte scrieri, cum ar fi bengaleza sau japoneza, apar și cu litere latine</string>
 </resources>

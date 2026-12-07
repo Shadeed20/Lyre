@@ -692,4 +692,10 @@
     <string name="settings_fork_credit">%1$s 的分支版本,由 %2$s 更新</string>
     <string name="lyre_liked_music">喜欢的音乐</string>
     <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">翻译歌词</string>
+    <string name="lyre_lyrics_translate_hint">在每行下方显示来自 Google 翻译的译文</string>
+    <string name="lyre_lyrics_translate_to">翻译为</string>
+    <string name="lyre_lyrics_app_language">应用语言</string>
+    <string name="lyre_lyrics_romanize">拉丁字母歌词</string>
+    <string name="lyre_lyrics_romanize_hint">孟加拉语、日语等其他文字的歌词行也以拉丁字母显示</string>
 </resources>

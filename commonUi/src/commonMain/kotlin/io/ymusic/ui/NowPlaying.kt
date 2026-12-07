@@ -794,7 +794,7 @@ private fun PortraitNowPlaying(
                 NowPlayingPanel.Queue -> QueuePanel(coordinator, queue, Modifier.weight(1f))
                 NowPlayingPanel.Lyrics -> {
                     val textSize = if (audioOnly) LyricsTextSize.Large else LyricsTextSize.Medium
-                    graph.lyrics?.let { LyricsPane(it, player, Modifier.weight(1f).padding(top = DesignSpacing.Space8), textSize) }
+                    graph.lyrics?.let { LyricsPane(it, player, graph.settings, Modifier.weight(1f).padding(top = DesignSpacing.Space8), textSize) }
                     SeekBar(player, progress, moving = status.showsPause())
                     ExpressiveTransport(player, status.showsPause(), music = audioOnly, small = true)
                 }
@@ -978,7 +978,7 @@ private fun LandscapeNowPlaying(
                 var panel by graph.nowPlayingPanel
                 val lyrics = graph.lyrics
                 if (panel == NowPlayingPanel.Lyrics && lyrics != null) {
-                    LyricsPane(lyrics, player, Modifier.weight(1f), LyricsTextSize.Medium)
+                    LyricsPane(lyrics, player, graph.settings, Modifier.weight(1f), LyricsTextSize.Medium)
                 } else {
                     QueuePanel(coordinator, queue, Modifier.weight(1f), large = largeRows)
                 }

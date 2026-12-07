@@ -217,6 +217,15 @@ object AppSettings {
      */
     val sponsorBlockEnabled = BoolSetting("playback.sponsorBlock", true)
 
+    /** Lyre: a translation under each lyrics line, from Google Translate. */
+    val lyricsTranslate = BoolSetting("lyrics.translate", false)
+
+    /** Lyre: the language lyrics are translated into, as a tag; empty = the app's language. */
+    val lyricsTranslateTo = StringSetting("lyrics.translateTo", "")
+
+    /** Lyre: lines in another script also shown in Latin letters. */
+    val lyricsRomanize = BoolSetting("lyrics.romanize", true)
+
     /**
      * YouTube's Stable volume: playback applies the loudness gain (streams, and files whose measured gain
      * was stored) and picks YouTube's dynamic-range-compressed track. Downloads and scans store the gain

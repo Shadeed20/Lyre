@@ -889,4 +889,10 @@
     <string name="data_dir_unusable">لا يمكن لـ YMusic فتح مجلد البيانات الخاص به، %1$s. تأكد من أنه مجلد يمكنك الكتابة فيه، ثم افتح YMusic مرة أخرى. (%2$s)</string>
     <string name="lyre_liked_music">الموسيقى التي أعجبتك</string>
     <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">ترجمة كلمات الأغاني</string>
+    <string name="lyre_lyrics_translate_hint">يعرض ترجمة تحت كل سطر من خدمة الترجمة من Google</string>
+    <string name="lyre_lyrics_translate_to">الترجمة إلى</string>
+    <string name="lyre_lyrics_app_language">لغة التطبيق</string>
+    <string name="lyre_lyrics_romanize">الكلمات بالحروف اللاتينية</string>
+    <string name="lyre_lyrics_romanize_hint">تظهر الأسطر المكتوبة بخطوط أخرى، مثل البنغالية أو اليابانية، بالحروف اللاتينية أيضًا</string>
 </resources>

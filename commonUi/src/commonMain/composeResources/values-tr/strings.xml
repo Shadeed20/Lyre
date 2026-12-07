@@ -705,4 +705,10 @@
     <string name="settings_fork_credit">Bir %1$s çatalı, güncelleyen: %2$s</string>
     <string name="lyre_liked_music">Beğenilen müzikler</string>
     <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">Şarkı sözlerini çevir</string>
+    <string name="lyre_lyrics_translate_hint">Her satırın altında Google Çeviri'den bir çeviri gösterir</string>
+    <string name="lyre_lyrics_translate_to">Şu dile çevir</string>
+    <string name="lyre_lyrics_app_language">Uygulama dili</string>
+    <string name="lyre_lyrics_romanize">Latin harfleriyle sözler</string>
+    <string name="lyre_lyrics_romanize_hint">Bengalce veya Japonca gibi başka yazılardaki satırlar Latin harfleriyle de gösterilir</string>
 </resources>

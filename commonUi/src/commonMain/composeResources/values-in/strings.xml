@@ -692,4 +692,10 @@
     <string name="settings_fork_credit">Fork dari %1$s, diperbarui oleh %2$s</string>
     <string name="lyre_liked_music">Musik yang disukai</string>
     <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">Terjemahkan lirik</string>
+    <string name="lyre_lyrics_translate_hint">Menampilkan terjemahan di bawah setiap baris, dari Google Terjemahan</string>
+    <string name="lyre_lyrics_translate_to">Terjemahkan ke</string>
+    <string name="lyre_lyrics_app_language">Bahasa aplikasi</string>
+    <string name="lyre_lyrics_romanize">Lirik dalam huruf Latin</string>
+    <string name="lyre_lyrics_romanize_hint">Baris dalam aksara lain, seperti Bangla atau Jepang, juga ditampilkan dalam huruf Latin</string>
 </resources>

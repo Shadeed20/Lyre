@@ -718,4 +718,10 @@
     <string name="settings_fork_credit">Um fork do %1$s, atualizado por %2$s</string>
     <string name="lyre_liked_music">Músicas curtidas</string>
     <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">Traduzir letras</string>
+    <string name="lyre_lyrics_translate_hint">Mostra uma tradução abaixo de cada linha, do Google Tradutor</string>
+    <string name="lyre_lyrics_translate_to">Traduzir para</string>
+    <string name="lyre_lyrics_app_language">Idioma do app</string>
+    <string name="lyre_lyrics_romanize">Letras em alfabeto latino</string>
+    <string name="lyre_lyrics_romanize_hint">Linhas em outras escritas, como bengali ou japonês, também aparecem em alfabeto latino</string>
 </resources>

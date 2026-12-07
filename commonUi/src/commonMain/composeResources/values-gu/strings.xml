@@ -705,4 +705,10 @@
     <string name="settings_fork_credit">%1$s નો ફોર્ક, %2$s દ્વારા અપડેટ કરેલ</string>
     <string name="lyre_liked_music">પસંદ કરેલું સંગીત</string>
     <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">ગીતના શબ્દોનો અનુવાદ કરો</string>
+    <string name="lyre_lyrics_translate_hint">દરેક લીટી નીચે Google Translateમાંથી અનુવાદ બતાવે છે</string>
+    <string name="lyre_lyrics_translate_to">આ ભાષામાં અનુવાદ કરો</string>
+    <string name="lyre_lyrics_app_language">ઍપની ભાષા</string>
+    <string name="lyre_lyrics_romanize">લેટિન અક્ષરોમાં ગીતના શબ્દો</string>
+    <string name="lyre_lyrics_romanize_hint">બાંગ્લા કે જાપાનીઝ જેવી બીજી લિપિની લીટીઓ લેટિન અક્ષરોમાં પણ બતાવે છે</string>
 </resources>

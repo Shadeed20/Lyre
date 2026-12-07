@@ -705,4 +705,10 @@
     <string name="settings_fork_credit">Ein Fork von %1$s, aktualisiert von %2$s</string>
     <string name="lyre_liked_music">Positiv bewertete Musik</string>
     <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">Songtexte übersetzen</string>
+    <string name="lyre_lyrics_translate_hint">Zeigt unter jeder Zeile eine Übersetzung von Google Übersetzer</string>
+    <string name="lyre_lyrics_translate_to">Übersetzen in</string>
+    <string name="lyre_lyrics_app_language">App-Sprache</string>
+    <string name="lyre_lyrics_romanize">Songtexte in lateinischer Schrift</string>
+    <string name="lyre_lyrics_romanize_hint">Zeilen in anderen Schriften, etwa Bengalisch oder Japanisch, erscheinen auch in lateinischer Schrift</string>
 </resources>

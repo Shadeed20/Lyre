@@ -705,4 +705,10 @@
     <string name="settings_fork_credit">%1$s ನ ಫೋರ್ಕ್, %2$s ಅವರಿಂದ ನವೀಕರಿಸಲಾಗಿದೆ</string>
     <string name="lyre_liked_music">ಇಷ್ಟಪಟ್ಟ ಸಂಗೀತ</string>
     <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">ಹಾಡಿನ ಸಾಹಿತ್ಯ ಅನುವಾದಿಸಿ</string>
+    <string name="lyre_lyrics_translate_hint">ಪ್ರತಿ ಸಾಲಿನ ಕೆಳಗೆ Google Translate ನಿಂದ ಅನುವಾದ ತೋರಿಸುತ್ತದೆ</string>
+    <string name="lyre_lyrics_translate_to">ಈ ಭಾಷೆಗೆ ಅನುವಾದಿಸಿ</string>
+    <string name="lyre_lyrics_app_language">ಆ್ಯಪ್ ಭಾಷೆ</string>
+    <string name="lyre_lyrics_romanize">ಲ್ಯಾಟಿನ್ ಅಕ್ಷರಗಳಲ್ಲಿ ಸಾಹಿತ್ಯ</string>
+    <string name="lyre_lyrics_romanize_hint">ಬಾಂಗ್ಲಾ ಅಥವಾ ಜಪಾನೀಸ್‌ನಂತಹ ಇತರ ಲಿಪಿಗಳ ಸಾಲುಗಳನ್ನು ಲ್ಯಾಟಿನ್ ಅಕ್ಷರಗಳಲ್ಲೂ ತೋರಿಸುತ್ತದೆ</string>
 </resources>

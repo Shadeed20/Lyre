@@ -718,4 +718,10 @@
     <string name="settings_fork_credit">פיצול של %1$s, מתעדכן על ידי %2$s</string>
     <string name="lyre_liked_music">מוזיקה שאהבתי</string>
     <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">תרגום מילות השיר</string>
+    <string name="lyre_lyrics_translate_hint">מציג תרגום מתחת לכל שורה, מ-Google Translate</string>
+    <string name="lyre_lyrics_translate_to">תרגום ל</string>
+    <string name="lyre_lyrics_app_language">שפת האפליקציה</string>
+    <string name="lyre_lyrics_romanize">מילים באותיות לטיניות</string>
+    <string name="lyre_lyrics_romanize_hint">שורות בכתבים אחרים, כמו בנגלית או יפנית, מוצגות גם באותיות לטיניות</string>
 </resources>

@@ -705,4 +705,10 @@
     <string name="settings_fork_credit">A(z) %1$s elágazása, frissíti: %2$s</string>
     <string name="lyre_liked_music">Kedvelt zenék</string>
     <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">Dalszöveg fordítása</string>
+    <string name="lyre_lyrics_translate_hint">Minden sor alatt fordítást mutat a Google Fordítóból</string>
+    <string name="lyre_lyrics_translate_to">Fordítás erre:</string>
+    <string name="lyre_lyrics_app_language">Az alkalmazás nyelve</string>
+    <string name="lyre_lyrics_romanize">Dalszöveg latin betűkkel</string>
+    <string name="lyre_lyrics_romanize_hint">A más írású sorok, például bengáli vagy japán, latin betűkkel is megjelennek</string>
 </resources>

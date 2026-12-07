@@ -705,4 +705,10 @@
     <string name="settings_fork_credit">Ένα fork του %1$s, ενημερώνεται από: %2$s</string>
     <string name="lyre_liked_music">Μουσική που σας αρέσει</string>
     <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">Μετάφραση στίχων</string>
+    <string name="lyre_lyrics_translate_hint">Εμφανίζει μετάφραση κάτω από κάθε στίχο, από τη Μετάφραση Google</string>
+    <string name="lyre_lyrics_translate_to">Μετάφραση σε</string>
+    <string name="lyre_lyrics_app_language">Γλώσσα εφαρμογής</string>
+    <string name="lyre_lyrics_romanize">Στίχοι με λατινικούς χαρακτήρες</string>
+    <string name="lyre_lyrics_romanize_hint">Οι στίχοι σε άλλες γραφές, όπως μπενγκάλι ή ιαπωνικά, εμφανίζονται και με λατινικούς χαρακτήρες</string>
 </resources>

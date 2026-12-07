@@ -50,6 +50,13 @@ import io.ymusic.settings.put
 import io.ymusic.ui.resources.Res
 import io.ymusic.ui.resources.app_name
 import io.ymusic.ui.resources.dialog_cancel
+import io.ymusic.ui.resources.lyre_lyrics_app_language
+import io.ymusic.ui.resources.lyre_lyrics_romanize
+import io.ymusic.ui.resources.lyre_lyrics_romanize_hint
+import io.ymusic.ui.resources.lyre_lyrics_translate
+import io.ymusic.ui.resources.lyre_lyrics_translate_hint
+import io.ymusic.ui.resources.lyre_lyrics_translate_to
+import io.ymusic.ui.resources.lyrics
 import io.ymusic.ui.resources.settings_audio_focus
 import io.ymusic.ui.resources.settings_audio_focus_apps
 import io.ymusic.ui.resources.settings_audio_focus_calls
@@ -202,6 +209,14 @@ fun SettingsScreen(
             )
             ToggleRow(graph, AppSettings.stableVolume, Res.string.settings_stable_volume, Res.string.settings_stable_volume_hint)
             PlayerCacheRow(graph)
+        }
+        // Lyre: translation and Latin letters under the lyrics.
+        if (graph.lyrics?.translator != null) {
+            SettingsSection(Res.string.lyrics) {
+                ToggleRow(graph, AppSettings.lyricsTranslate, Res.string.lyre_lyrics_translate, Res.string.lyre_lyrics_translate_hint)
+                LyricsTranslateToRow(graph)
+                ToggleRow(graph, AppSettings.lyricsRomanize, Res.string.lyre_lyrics_romanize, Res.string.lyre_lyrics_romanize_hint)
+            }
         }
         if (graph.downloads != null) {
             SettingsSection(Res.string.settings_section_downloads) { DownloadSettingsRows(graph) }
@@ -667,6 +682,47 @@ private fun LanguageRow(current: String, onSelect: (String) -> Unit) {
             current = current,
             loading = false,
             onSelect = { tag -> onSelect(tag); open = false },
+            onDismiss = { open = false },
+        )
+    }
+}
+
+/** Lyre: the language lyrics are translated into; "App language" follows the language picked above. */
+@Composable
+private fun LyricsTranslateToRow(graph: AppGraph) {
+    val scope = rememberCoroutineScope()
+    val chosen by remember(graph) { graph.settings.flow(AppSettings.lyricsTranslateTo) }.collectAsStateWithLifecycle()
+    val appLanguage = stringResource(Res.string.lyre_lyrics_app_language)
+    var open by remember { mutableStateOf(false) }
+    Row(
+        Modifier
+            .fillMaxWidth()
+            .clickable { open = true }
+            .padding(horizontal = DesignSpacing.SettingsRowHorizontal, vertical = DesignSpacing.SettingsRowVertical),
+        horizontalArrangement = Arrangement.spacedBy(16.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Text(
+            stringResource(Res.string.lyre_lyrics_translate_to),
+            style = TextStyle(fontSize = 16.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
+            modifier = Modifier.weight(1f),
+        )
+        Text(
+            UiLanguages.firstOrNull { it.tag == chosen }?.nativeName ?: appLanguage,
+            style = TextStyle(fontSize = 13.sp, color = DesignColors.InkSecondary),
+        )
+    }
+    if (open) {
+        val entries = remember(appLanguage) { listOf(YtLocaleOption("", appLanguage)) + UiLanguages.map { YtLocaleOption(it.tag, it.nativeName) } }
+        LocalePickerDialog(
+            title = stringResource(Res.string.lyre_lyrics_translate_to),
+            entries = entries,
+            current = chosen,
+            loading = false,
+            onSelect = { tag ->
+                open = false
+                scope.launch { graph.settings.put(AppSettings.lyricsTranslateTo, tag) }
+            },
             onDismiss = { open = false },
         )
     }

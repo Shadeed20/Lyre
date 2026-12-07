@@ -705,4 +705,10 @@
     <string name="settings_fork_credit">Laan ka mid ah %1$s, waxaa cusbooneysiiya %2$s</string>
     <string name="lyre_liked_music">Muusigga aad jeceshahay</string>
     <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">Turjun erayada heesta</string>
+    <string name="lyre_lyrics_translate_hint">Waxay muujisaa turjumaad ka hoosaysa sadar kasta, oo ka timid Google Translate</string>
+    <string name="lyre_lyrics_translate_to">U turjun</string>
+    <string name="lyre_lyrics_app_language">Luqadda abka</string>
+    <string name="lyre_lyrics_romanize">Erayada oo xarfo Laatiin ah</string>
+    <string name="lyre_lyrics_romanize_hint">Sadarrada qoraallo kale ku qoran, sida Bangla ama Jabbaan, waxaa sidoo kale lagu muujiyaa xarfo Laatiin ah</string>
 </resources>

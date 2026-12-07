@@ -692,4 +692,10 @@
     <string name="settings_fork_credit">%1$s のフォーク(更新:%2$s)</string>
     <string name="lyre_liked_music">高く評価した曲</string>
     <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">歌詞を翻訳</string>
+    <string name="lyre_lyrics_translate_hint">各行の下に Google 翻訳による訳を表示します</string>
+    <string name="lyre_lyrics_translate_to">翻訳先の言語</string>
+    <string name="lyre_lyrics_app_language">アプリの言語</string>
+    <string name="lyre_lyrics_romanize">歌詞をローマ字で表示</string>
+    <string name="lyre_lyrics_romanize_hint">ベンガル語や日本語など、ほかの文字の行をローマ字でも表示します</string>
 </resources>

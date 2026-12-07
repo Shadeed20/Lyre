@@ -718,4 +718,10 @@
     <string name="settings_fork_credit">Una bifurcació de %1$s, actualitzada per %2$s</string>
     <string name="lyre_liked_music">Música que t'agrada</string>
     <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">Tradueix la lletra</string>
+    <string name="lyre_lyrics_translate_hint">Mostra una traducció sota cada vers, de Google Translate</string>
+    <string name="lyre_lyrics_translate_to">Tradueix al</string>
+    <string name="lyre_lyrics_app_language">Idioma de l'aplicació</string>
+    <string name="lyre_lyrics_romanize">Lletra en caràcters llatins</string>
+    <string name="lyre_lyrics_romanize_hint">Els versos en altres escriptures, com el bengalí o el japonès, també es mostren en caràcters llatins</string>
 </resources>

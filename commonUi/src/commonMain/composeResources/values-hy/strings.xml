@@ -705,4 +705,10 @@
     <string name="settings_fork_credit">%1$s-ի ճյուղավորում, թարմացնում է %2$s</string>
     <string name="lyre_liked_music">Հավանած երաժշտություն</string>
     <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">Թարգմանել երգի բառերը</string>
+    <string name="lyre_lyrics_translate_hint">Յուրաքանչյուր տողի տակ ցույց է տալիս թարգմանություն Google Translate-ից</string>
+    <string name="lyre_lyrics_translate_to">Թարգմանել</string>
+    <string name="lyre_lyrics_app_language">Հավելվածի լեզուն</string>
+    <string name="lyre_lyrics_romanize">Բառերը լատինատառ</string>
+    <string name="lyre_lyrics_romanize_hint">Այլ գրերով տողերը, օրինակ՝ բենգալերեն կամ ճապոներեն, ցույց են տրվում նաև լատինատառ</string>
 </resources>

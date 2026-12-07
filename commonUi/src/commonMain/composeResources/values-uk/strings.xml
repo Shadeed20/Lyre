@@ -887,4 +887,10 @@
     <string name="data_dir_unusable">YMusic не вдається відкрити свою папку з даними %1$s. Переконайтеся, що це папка, у яку можна записувати, і знову відкрийте YMusic. (%2$s)</string>
     <string name="lyre_liked_music">Улюблена музика</string>
     <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">Перекладати тексти пісень</string>
+    <string name="lyre_lyrics_translate_hint">Показує переклад під кожним рядком з Google Перекладача</string>
+    <string name="lyre_lyrics_translate_to">Мова перекладу</string>
+    <string name="lyre_lyrics_app_language">Мова застосунку</string>
+    <string name="lyre_lyrics_romanize">Текст латиницею</string>
+    <string name="lyre_lyrics_romanize_hint">Рядки іншими письменами, як-от бенгальською чи японською, також показуються латиницею</string>
 </resources>

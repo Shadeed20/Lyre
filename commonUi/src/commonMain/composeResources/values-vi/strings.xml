@@ -813,4 +813,10 @@
     <string name="data_dir_unusable">YMusic không thể mở thư mục dữ liệu của ứng dụng, %1$s. Hãy đảm bảo đó là thư mục bạn có thể ghi vào, rồi mở lại YMusic. (%2$s)</string>
     <string name="lyre_liked_music">Nhạc đã thích</string>
     <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">Dịch lời bài hát</string>
+    <string name="lyre_lyrics_translate_hint">Hiển thị bản dịch bên dưới mỗi dòng, từ Google Dịch</string>
+    <string name="lyre_lyrics_translate_to">Dịch sang</string>
+    <string name="lyre_lyrics_app_language">Ngôn ngữ ứng dụng</string>
+    <string name="lyre_lyrics_romanize">Lời bài hát bằng chữ Latinh</string>
+    <string name="lyre_lyrics_romanize_hint">Các dòng viết bằng chữ khác, như tiếng Bangla hay tiếng Nhật, cũng hiển thị bằng chữ Latinh</string>
 </resources>

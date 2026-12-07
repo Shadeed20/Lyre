@@ -705,4 +705,10 @@
     <string name="settings_fork_credit">انشعابی از %1$s، به‌روزرسانی توسط %2$s</string>
     <string name="lyre_liked_music">موسیقی‌های پسندیده</string>
     <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">ترجمهٔ متن آهنگ</string>
+    <string name="lyre_lyrics_translate_hint">ترجمه‌ای از Google Translate زیر هر خط نشان می‌دهد</string>
+    <string name="lyre_lyrics_translate_to">ترجمه به</string>
+    <string name="lyre_lyrics_app_language">زبان برنامه</string>
+    <string name="lyre_lyrics_romanize">متن آهنگ با حروف لاتین</string>
+    <string name="lyre_lyrics_romanize_hint">خط‌هایی با خط‌های دیگر، مثل بنگالی یا ژاپنی، با حروف لاتین هم نشان داده می‌شوند</string>
 </resources>

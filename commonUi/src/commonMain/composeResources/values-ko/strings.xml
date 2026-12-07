@@ -692,4 +692,10 @@
     <string name="settings_fork_credit">%1$s의 포크, %2$s 업데이트</string>
     <string name="lyre_liked_music">좋아요 표시한 음악</string>
     <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">가사 번역</string>
+    <string name="lyre_lyrics_translate_hint">각 줄 아래에 Google 번역의 번역을 표시합니다</string>
+    <string name="lyre_lyrics_translate_to">번역할 언어</string>
+    <string name="lyre_lyrics_app_language">앱 언어</string>
+    <string name="lyre_lyrics_romanize">로마자 가사</string>
+    <string name="lyre_lyrics_romanize_hint">벵골어나 일본어 같은 다른 문자의 줄을 로마자로도 표시합니다</string>
 </resources>
