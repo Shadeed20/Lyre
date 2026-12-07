@@ -716,4 +716,6 @@
     <string name="downloads_cancel_selected_keep">Manter</string>
     <string name="data_dir_unusable">O YMusic não consegue abrir sua pasta de dados, %1$s. Verifique se é uma pasta na qual você pode gravar e abra o YMusic novamente. (%2$s)</string>
     <string name="settings_fork_credit">Um fork do %1$s, atualizado por %2$s</string>
+    <string name="lyre_liked_music">Músicas curtidas</string>
+    <string name="lyre_youtube">YouTube</string>
 </resources>

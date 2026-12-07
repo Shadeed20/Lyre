@@ -56,7 +56,7 @@ class RecommendedScreenTest {
             runComposeUiTest {
                 val player = StubPlayer()
                 val graph = AppGraph(settings = InMemorySettingsStore(), engines = engines, player = player, playerSurface = {})
-                setContent { App(graph) }
+                setContent { App(graph, androidx.compose.runtime.remember { androidx.compose.runtime.mutableStateOf(AppSection.Discover) }) }
 
                 onNodeWithActionLabel("Recommended").performClick()
 
@@ -67,7 +67,7 @@ class RecommendedScreenTest {
                 runBlocking { player.watchNextReports.emit(WatchNextSeen("yuuWdm5tBD0", watchNextContents)) }
 
                 // Leaving the tab and coming back rebuilds the feed from the harvest.
-                onNodeWithActionLabel("Home").performClick()
+                onDiscoverTab("Home").performClick()
                 onNodeWithActionLabel("Recommended").performClick()
                 waitUntilAtLeastOneExists(hasText("A related song", substring = true), 20_000)
             }

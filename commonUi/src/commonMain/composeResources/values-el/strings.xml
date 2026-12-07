@@ -703,4 +703,6 @@
     <string name="downloads_cancel_selected_keep">Διατήρηση</string>
     <string name="data_dir_unusable">Το YMusic δεν μπορεί να ανοίξει τον φάκελο δεδομένων του, %1$s. Βεβαιωθείτε ότι είναι φάκελος στον οποίο μπορείτε να γράψετε και ανοίξτε ξανά το YMusic. (%2$s)</string>
     <string name="settings_fork_credit">Ένα fork του %1$s, ενημερώνεται από: %2$s</string>
+    <string name="lyre_liked_music">Μουσική που σας αρέσει</string>
+    <string name="lyre_youtube">YouTube</string>
 </resources>

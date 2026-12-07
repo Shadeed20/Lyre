@@ -2,16 +2,12 @@ package io.ymusic.ui
 
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Explore
-import androidx.compose.material.icons.filled.FileDownload
+import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.LibraryMusic
-import androidx.compose.material.icons.filled.PlayCircle
-import androidx.compose.material.icons.filled.Settings
-import androidx.compose.material.icons.outlined.Explore
-import androidx.compose.material.icons.outlined.FileDownload
+import androidx.compose.material.icons.filled.Search
+import androidx.compose.material.icons.outlined.Home
 import androidx.compose.material.icons.outlined.LibraryMusic
-import androidx.compose.material.icons.outlined.PlayCircle
-import androidx.compose.material.icons.outlined.Settings
+import androidx.compose.material.icons.outlined.Search
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -24,11 +20,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.style.TextOverflow
 import io.ymusic.ui.resources.Res
-import io.ymusic.ui.resources.section_discover
+import io.ymusic.ui.resources.cd_search
 import io.ymusic.ui.resources.section_library
-import io.ymusic.ui.resources.section_settings
-import io.ymusic.ui.resources.section_yt_music
-import io.ymusic.ui.resources.settings_section_downloads
+import io.ymusic.ui.resources.ytmusic_tab_home
 import org.jetbrains.compose.resources.StringResource
 import org.jetbrains.compose.resources.stringResource
 
@@ -39,11 +33,9 @@ internal enum class BottomDestination(
     val icon: ImageVector,
     val selectedIcon: ImageVector,
 ) {
-    Discover(AppSection.Discover, Res.string.section_discover, Icons.Outlined.Explore, Icons.Filled.Explore),
-    YtMusic(AppSection.YtMusic, Res.string.section_yt_music, Icons.Outlined.PlayCircle, Icons.Filled.PlayCircle),
+    Home(HomeSection, Res.string.ytmusic_tab_home, Icons.Outlined.Home, Icons.Filled.Home),
+    Search(AppSection.Search, Res.string.cd_search, Icons.Outlined.Search, Icons.Filled.Search),
     Library(AppSection.Library, Res.string.section_library, Icons.Outlined.LibraryMusic, Icons.Filled.LibraryMusic),
-    Downloads(AppSection.Downloads, Res.string.settings_section_downloads, Icons.Outlined.FileDownload, Icons.Filled.FileDownload),
-    Settings(AppSection.Settings, Res.string.section_settings, Icons.Outlined.Settings, Icons.Filled.Settings),
 }
 
 /** Phone navigation. [onSelect] also fires for the current section (back to its root). */

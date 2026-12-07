@@ -716,4 +716,6 @@
     <string name="downloads_cancel_selected_keep">Mantieni</string>
     <string name="data_dir_unusable">YMusic non riesce ad aprire la sua cartella dei dati, %1$s. Assicurati che sia una cartella in cui puoi scrivere, poi riapri YMusic. (%2$s)</string>
     <string name="settings_fork_credit">Un fork di %1$s, aggiornato da %2$s</string>
+    <string name="lyre_liked_music">Musica che ti piace</string>
+    <string name="lyre_youtube">YouTube</string>
 </resources>

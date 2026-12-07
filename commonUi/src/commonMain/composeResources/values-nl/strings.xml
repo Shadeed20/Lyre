@@ -703,4 +703,6 @@
     <string name="downloads_cancel_selected_keep">Behouden</string>
     <string name="data_dir_unusable">YMusic kan zijn gegevensmap, %1$s, niet openen. Zorg dat het een map is waarin je kunt schrijven en open YMusic daarna opnieuw. (%2$s)</string>
     <string name="settings_fork_credit">Een fork van %1$s, bijgewerkt door %2$s</string>
+    <string name="lyre_liked_music">Leuk gevonden muziek</string>
+    <string name="lyre_youtube">YouTube</string>
 </resources>

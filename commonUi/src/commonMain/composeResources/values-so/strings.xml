@@ -703,4 +703,6 @@
     <string name="downloads_cancel_selected_keep">Hay</string>
     <string name="data_dir_unusable">YMusic ma furi karto galkadeeda xogta, %1$s. Hubi inay tahay gal aad wax ku qori karto, kadibna mar kale fur YMusic. (%2$s)</string>
     <string name="settings_fork_credit">Laan ka mid ah %1$s, waxaa cusbooneysiiya %2$s</string>
+    <string name="lyre_liked_music">Muusigga aad jeceshahay</string>
+    <string name="lyre_youtube">YouTube</string>
 </resources>

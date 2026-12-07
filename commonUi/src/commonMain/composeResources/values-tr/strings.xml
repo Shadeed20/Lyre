@@ -703,4 +703,6 @@
     <string name="downloads_cancel_selected_keep">Koru</string>
     <string name="data_dir_unusable">YMusic veri klasörünü (%1$s) açamıyor. Bunun yazabildiğiniz bir klasör olduğundan emin olun, ardından YMusic'i yeniden açın. (%2$s)</string>
     <string name="settings_fork_credit">Bir %1$s çatalı, güncelleyen: %2$s</string>
+    <string name="lyre_liked_music">Beğenilen müzikler</string>
+    <string name="lyre_youtube">YouTube</string>
 </resources>

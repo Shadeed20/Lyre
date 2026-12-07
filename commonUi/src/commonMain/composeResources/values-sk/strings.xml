@@ -729,4 +729,6 @@
     <string name="downloads_cancel_selected_keep">Ponechať</string>
     <string name="data_dir_unusable">YMusic nemôže otvoriť svoj priečinok s údajmi, %1$s. Uistite sa, že je to priečinok, do ktorého môžete zapisovať, a potom YMusic otvorte znova. (%2$s)</string>
     <string name="settings_fork_credit">Fork aplikácie %1$s, aktualizuje %2$s</string>
+    <string name="lyre_liked_music">Obľúbená hudba</string>
+    <string name="lyre_youtube">YouTube</string>
 </resources>

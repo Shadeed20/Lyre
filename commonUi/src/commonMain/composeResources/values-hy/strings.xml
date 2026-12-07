@@ -703,4 +703,6 @@
     <string name="downloads_cancel_selected_keep">Պահել</string>
     <string name="data_dir_unusable">YMusic-ը չի կարող բացել իր տվյալների պանակը՝ %1$s։ Համոզվեք, որ այն պանակ է, որտեղ կարող եք գրել, ապա նորից բացեք YMusic-ը։ (%2$s)</string>
     <string name="settings_fork_credit">%1$s-ի ճյուղավորում, թարմացնում է %2$s</string>
+    <string name="lyre_liked_music">Հավանած երաժշտություն</string>
+    <string name="lyre_youtube">YouTube</string>
 </resources>

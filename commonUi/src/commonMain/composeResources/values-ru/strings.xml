@@ -729,4 +729,6 @@
     <string name="downloads_cancel_selected_keep">Оставить</string>
     <string name="data_dir_unusable">YMusic не удаётся открыть папку с данными %1$s. Убедитесь, что это папка, в которую можно записывать, и снова откройте YMusic. (%2$s)</string>
     <string name="settings_fork_credit">Форк %1$s, обновляет %2$s</string>
+    <string name="lyre_liked_music">Понравившаяся музыка</string>
+    <string name="lyre_youtube">YouTube</string>
 </resources>

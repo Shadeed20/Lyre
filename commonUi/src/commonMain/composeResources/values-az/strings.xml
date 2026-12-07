@@ -703,4 +703,6 @@
     <string name="downloads_cancel_selected_keep">Saxla</string>
     <string name="data_dir_unusable">YMusic məlumat qovluğunu (%1$s) aça bilmir. Bunun yaza biləcəyiniz qovluq olduğuna əmin olun, sonra YMusic-i yenidən açın. (%2$s)</string>
     <string name="settings_fork_credit">%1$s tətbiqinin forku, yeniləyən: %2$s</string>
+    <string name="lyre_liked_music">Bəyənilən musiqi</string>
+    <string name="lyre_youtube">YouTube</string>
 </resources>

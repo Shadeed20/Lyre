@@ -703,4 +703,6 @@
     <string name="downloads_cancel_selected_keep">ठेवा</string>
     <string name="data_dir_unusable">YMusic त्याचे डेटा फोल्डर, %1$s, उघडू शकत नाही. हे असे फोल्डर आहे ज्यात तुम्ही लिहू शकता याची खात्री करा, नंतर YMusic पुन्हा उघडा. (%2$s)</string>
     <string name="settings_fork_credit">%1$s चा फोर्क, %2$s यांनी अपडेट केलेला</string>
+    <string name="lyre_liked_music">आवडलेले संगीत</string>
+    <string name="lyre_youtube">YouTube</string>
 </resources>

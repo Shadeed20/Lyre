@@ -716,4 +716,6 @@
     <string name="downloads_cancel_selected_keep">להשאיר</string>
     <string name="data_dir_unusable">YMusic לא יכולה לפתוח את תיקיית הנתונים שלה, %1$s. ודא שזו תיקייה שאפשר לכתוב בה, ואז פתח שוב את YMusic. (%2$s)</string>
     <string name="settings_fork_credit">פיצול של %1$s, מתעדכן על ידי %2$s</string>
+    <string name="lyre_liked_music">מוזיקה שאהבתי</string>
+    <string name="lyre_youtube">YouTube</string>
 </resources>

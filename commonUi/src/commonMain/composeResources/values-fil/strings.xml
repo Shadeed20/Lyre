@@ -703,4 +703,6 @@
     <string name="downloads_cancel_selected_keep">Panatilihin</string>
     <string name="data_dir_unusable">Hindi mabuksan ng YMusic ang data folder nito, %1$s. Tiyaking folder ito na kaya mong sulatan, pagkatapos ay buksan muli ang YMusic. (%2$s)</string>
     <string name="settings_fork_credit">Isang fork ng %1$s, ina-update ni %2$s</string>
+    <string name="lyre_liked_music">Mga nagustuhang musika</string>
+    <string name="lyre_youtube">YouTube</string>
 </resources>

@@ -716,4 +716,6 @@
     <string name="downloads_cancel_selected_keep">Mantén</string>
     <string name="data_dir_unusable">YMusic no pot obrir la seva carpeta de dades, %1$s. Comprova que sigui una carpeta on puguis escriure i torna a obrir YMusic. (%2$s)</string>
     <string name="settings_fork_credit">Una bifurcació de %1$s, actualitzada per %2$s</string>
+    <string name="lyre_liked_music">Música que t'agrada</string>
+    <string name="lyre_youtube">YouTube</string>
 </resources>

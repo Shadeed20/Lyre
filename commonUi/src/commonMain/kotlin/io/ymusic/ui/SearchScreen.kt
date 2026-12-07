@@ -173,6 +173,8 @@ fun SearchScreen(
     onOpen: ((io.ymusic.dynamicengine.yt.YtFeedItem) -> Unit)? = null,
     session: SearchSession? = null,
     onDeeplink: ((link: String, title: String?) -> Unit)? = null,
+    // Lyre: shown under the search box and over the results (the Search tab's Music / YouTube chips).
+    header: (@Composable () -> Unit)? = null,
 ) {
     val scope = rememberCoroutineScope()
     val s = session ?: remember { SearchSession.youtube(graph, scope) }
@@ -296,6 +298,7 @@ fun SearchScreen(
                     },
                 ),
             )
+            header?.invoke()
             when {
                 s.field.text.isBlank() && history.isEmpty() -> CenteredBox {
                     Text(stringResource(Res.string.search_type_to_search), color = MaterialTheme.colorScheme.onSurfaceVariant)
@@ -332,6 +335,7 @@ fun SearchScreen(
                 onFilter = { filterOpen = true },
                 onSearch = { s.editing = true },
             )
+            header?.invoke()
             FeedList(
                 s.pager,
                 coordinator,

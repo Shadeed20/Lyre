@@ -56,7 +56,8 @@ internal fun AppLogo(size: Dp, modifier: Modifier = Modifier) {
 
 /** The sections the rail lists. */
 internal fun listedSections(showCatalogue: Boolean, guest: Boolean): List<AppSection> =
-    AppSection.entries
+    // Lyre: the three tabs lead, then YMusic's YouTube feeds and the rest.
+    (listOf(HomeSection, AppSection.Search, AppSection.Library) + AppSection.entries).distinct()
         .filter { it !in UpstreamSections }
         .filter { it != AppSection.Catalogue || showCatalogue }
         .filter { it != AppSection.PlayAgain || !guest }

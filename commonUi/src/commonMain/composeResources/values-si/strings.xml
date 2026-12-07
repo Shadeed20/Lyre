@@ -703,4 +703,6 @@
     <string name="downloads_cancel_selected_keep">තබා ගන්න</string>
     <string name="data_dir_unusable">YMusic හට එහි දත්ත ෆෝල්ඩරය, %1$s, විවෘත කළ නොහැක. එය ඔබට ලිවිය හැකි ෆෝල්ඩරයක් බව තහවුරු කර, පසුව YMusic නැවත විවෘත කරන්න. (%2$s)</string>
     <string name="settings_fork_credit">%1$s හි ෆෝක් එකක්, %2$s විසින් යාවත්කාලීන කරන ලදී</string>
+    <string name="lyre_liked_music">කැමති සංගීතය</string>
+    <string name="lyre_youtube">YouTube</string>
 </resources>

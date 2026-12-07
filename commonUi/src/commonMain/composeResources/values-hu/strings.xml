@@ -703,4 +703,6 @@
     <string name="downloads_cancel_selected_keep">Megtartás</string>
     <string name="data_dir_unusable">A YMusic nem tudja megnyitni az adatmappáját (%1$s). Győződj meg róla, hogy olyan mappa, amelybe írhatsz, majd nyisd meg újra a YMusicot. (%2$s)</string>
     <string name="settings_fork_credit">A(z) %1$s elágazása, frissíti: %2$s</string>
+    <string name="lyre_liked_music">Kedvelt zenék</string>
+    <string name="lyre_youtube">YouTube</string>
 </resources>

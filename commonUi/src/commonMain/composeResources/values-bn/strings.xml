@@ -703,4 +703,6 @@
     <string name="downloads_cancel_selected_keep">রাখুন</string>
     <string name="data_dir_unusable">YMusic তার ডেটা ফোল্ডার, %1$s, খুলতে পারছে না। নিশ্চিত করুন যে এটি এমন একটি ফোল্ডার যেখানে আপনি লিখতে পারেন, তারপর আবার YMusic খুলুন। (%2$s)</string>
     <string name="settings_fork_credit">%1$s-এর একটি ফর্ক, হালনাগাদ করেছেন %2$s</string>
+    <string name="lyre_liked_music">পছন্দের গান</string>
+    <string name="lyre_youtube">YouTube</string>
 </resources>

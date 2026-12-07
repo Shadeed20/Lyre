@@ -716,4 +716,6 @@
     <string name="downloads_cancel_selected_keep">Conserver</string>
     <string name="data_dir_unusable">YMusic ne peut pas ouvrir son dossier de données, %1$s. Vérifiez qu'il s'agit d'un dossier dans lequel vous pouvez écrire, puis rouvrez YMusic. (%2$s)</string>
     <string name="settings_fork_credit">Un fork de %1$s, mis à jour par %2$s</string>
+    <string name="lyre_liked_music">Musique aimée</string>
+    <string name="lyre_youtube">YouTube</string>
 </resources>

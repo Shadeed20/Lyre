@@ -716,4 +716,6 @@
     <string name="downloads_cancel_selected_keep">Zadrži</string>
     <string name="data_dir_unusable">YMusic ne može otvoriti svoju mapu s podacima, %1$s. Provjerite je li to mapa u koju možete pisati, a zatim ponovno otvorite YMusic. (%2$s)</string>
     <string name="settings_fork_credit">Fork aplikacije %1$s, ažurira %2$s</string>
+    <string name="lyre_liked_music">Glazba koja mi se sviđa</string>
+    <string name="lyre_youtube">YouTube</string>
 </resources>

@@ -55,6 +55,7 @@ import androidx.compose.material.icons.filled.Mic
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.outlined.FilterAlt
 import androidx.compose.material.icons.outlined.History
+import androidx.compose.material.icons.outlined.Settings
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -126,6 +127,7 @@ import io.ymusic.ui.resources.cd_search
 import io.ymusic.ui.resources.cd_voice_search
 import io.ymusic.ui.resources.search_youtube
 import io.ymusic.ui.resources.section_play_again
+import io.ymusic.ui.resources.section_settings
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.stringResource
@@ -418,6 +420,7 @@ internal fun DesignAppBar(
     onBack: (() -> Unit)? = null,
     onHistory: (() -> Unit)? = null,
     inlineContent: (@Composable () -> Unit)? = null,
+    onSettings: (() -> Unit)? = null,
 ) {
     AppBarRow {
         if (onBack != null) {
@@ -436,6 +439,9 @@ internal fun DesignAppBar(
         }
         if (onSearch != null) {
             ActionIcon(Icons.Default.Search, stringResource(Res.string.cd_search), onClick = onSearch)
+        }
+        if (onSettings != null) {
+            ActionIcon(Icons.Outlined.Settings, stringResource(Res.string.section_settings), onClick = onSettings)
         }
     }
 }
