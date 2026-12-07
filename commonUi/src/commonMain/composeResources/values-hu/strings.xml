@@ -712,4 +712,25 @@
     <string name="lyre_lyrics_romanize">Dalszöveg latin betűkkel</string>
     <string name="lyre_lyrics_romanize_hint">A más írású sorok, például bengáli vagy japán, latin betűkkel is megjelennek</string>
     <string name="lyre_profile">Profil</string>
+    <string name="lyre_help">Súgó</string>
+    <string name="lyre_spotify_import">Importálás Spotifyról</string>
+    <string name="lyre_spotify_intro">Illessz be egy nyilvános Spotify-lejátszási lista vagy album linkjét. A Lyre minden dalt megkeres a YouTube Musicon, és privát lejátszási listaként menti őket a fiókodba.</string>
+    <string name="lyre_spotify_link">Spotify-link</string>
+    <string name="lyre_spotify_find">Dalok keresése</string>
+    <string name="lyre_spotify_reading">Olvasás a Spotifyról…</string>
+    <string name="lyre_spotify_matching">Dalok keresése a YouTube Musicon: %1$d / %2$d</string>
+    <string name="lyre_spotify_summary">Megvan: %1$d · Ellenőrizd: %2$d · Nincs meg: %3$d</string>
+    <string name="lyre_spotify_first_100">A Spotify csak egy lista első 100 dalát adja ki, így a hosszabbak ott véget érnek.</string>
+    <string name="lyre_spotify_name">Lejátszási lista neve</string>
+    <string name="lyre_spotify_saving">Mentés a YouTube Musicba…</string>
+    <string name="lyre_spotify_saved">Mentve a YouTube Music-könyvtáradba „%1$s” néven.</string>
+    <string name="lyre_spotify_open">Lista megnyitása</string>
+    <string name="lyre_spotify_another">Másik importálása</string>
+    <string name="lyre_spotify_check">Ellenőrizd ezt</string>
+    <string name="lyre_spotify_missing">Nincs meg a YouTube Musicon</string>
+    <string name="lyre_spotify_pick">Válaszd ki a jó dalt</string>
+    <string name="lyre_spotify_leave_out">Kihagyás</string>
+    <string name="lyre_spotify_not_link">Ez nem egy Spotify-lejátszási lista vagy album linkje.</string>
+    <string name="lyre_spotify_nothing">A Spotify egyetlen dalt sem adott ki erről a listáról. Ellenőrizd, hogy a lista nyilvános-e.</string>
+    <string name="lyre_spotify_help">A Lyre a Spotify nyilvános oldaláról olvassa be a listát, minden dalt megkeres a YouTube Musicon, és privát lejátszási listaként menti őket a fiókodba. Nem kell Spotify-fiók.\n\n• Csak az első 100 dal: a Spotify nyilvános oldala ott véget ér.\n• Csak nyilvános listák és albumok; privát listák, kedvelt dalok és podcastok nem.\n• Egy dal rossz változattal is párosulhat, például koncertfelvétellel vagy feldolgozással. Nézd át az „Ellenőrizd ezt” jelölésűeket, és koppints bármelyik dalra, hogy mást válassz.\n• A YouTube Musicon nem található dalok kimaradnak.\n\nTipp: hosszú listákhoz vagy egy teljes könyvtárhoz a YouTube Music saját importálási lehetőséget kínál az alkalmazása beállításaiban.</string>
 </resources>

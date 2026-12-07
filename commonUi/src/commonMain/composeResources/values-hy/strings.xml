@@ -712,4 +712,25 @@
     <string name="lyre_lyrics_romanize">Բառերը լատինատառ</string>
     <string name="lyre_lyrics_romanize_hint">Այլ գրերով տողերը, օրինակ՝ բենգալերեն կամ ճապոներեն, ցույց են տրվում նաև լատինատառ</string>
     <string name="lyre_profile">Պրոֆիլ</string>
+    <string name="lyre_help">Օգնություն</string>
+    <string name="lyre_spotify_import">Ներմուծել Spotify-ից</string>
+    <string name="lyre_spotify_intro">Տեղադրեք Spotify-ի հրապարակային երգացանկի կամ ալբոմի հղումը։ Lyre-ը գտնում է յուրաքանչյուր երգ YouTube Music-ում և պահում դրանք ձեր հաշվում որպես անձնական երգացանկ։</string>
+    <string name="lyre_spotify_link">Spotify-ի հղում</string>
+    <string name="lyre_spotify_find">Գտնել երգերը</string>
+    <string name="lyre_spotify_reading">Կարդացվում է Spotify-ից…</string>
+    <string name="lyre_spotify_matching">Երգերի որոնում YouTube Music-ում՝ %1$d / %2$d</string>
+    <string name="lyre_spotify_summary">Գտնվել է՝ %1$d · Ստուգել՝ %2$d · Չի գտնվել՝ %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify-ը տրամադրում է երգացանկի միայն առաջին 100 երգը, ուստի ավելի երկարը կանգ է առնում այնտեղ։</string>
+    <string name="lyre_spotify_name">Երգացանկի անունը</string>
+    <string name="lyre_spotify_saving">Պահվում է YouTube Music-ում…</string>
+    <string name="lyre_spotify_saved">Պահվեց ձեր YouTube Music գրադարանում «%1$s» անունով։</string>
+    <string name="lyre_spotify_open">Բացել երգացանկը</string>
+    <string name="lyre_spotify_another">Ներմուծել ևս մեկը</string>
+    <string name="lyre_spotify_check">Ստուգեք սա</string>
+    <string name="lyre_spotify_missing">Չի գտնվել YouTube Music-ում</string>
+    <string name="lyre_spotify_pick">Ընտրեք ճիշտ երգը</string>
+    <string name="lyre_spotify_leave_out">Բաց թողնել</string>
+    <string name="lyre_spotify_not_link">Սա Spotify-ի երգացանկի կամ ալբոմի հղում չէ։</string>
+    <string name="lyre_spotify_nothing">Spotify-ը այս ցանկից ոչ մի երգ չտրամադրեց։ Ստուգեք, որ երգացանկը հրապարակային է։</string>
+    <string name="lyre_spotify_help">Lyre-ը կարդում է ցանկը Spotify-ի հրապարակային էջից, գտնում յուրաքանչյուր երգ YouTube Music-ում և պահում դրանք ձեր հաշվում որպես անձնական երգացանկ։ Spotify-ի հաշիվ պետք չէ։\n\n• Միայն առաջին 100 երգը․ Spotify-ի հրապարակային էջն այնտեղ է ավարտվում։\n• Միայն հրապարակային երգացանկեր և ալբոմներ, ոչ անձնական երգացանկեր, հավանած երգեր կամ փոդքասթներ։\n• Երգը կարող է համընկնել սխալ տարբերակի հետ, օրինակ՝ կենդանի ձայնագրության կամ քավերի։ Նայեք «Ստուգեք սա» նշվածները և հպեք ցանկացած երգի՝ մեկ այլ ընտրելու համար։\n• YouTube Music-ում չեղած երգերը բաց են թողնվում։\n\nԽորհուրդ․ երկար երգացանկերի կամ ամբողջ գրադարանի համար YouTube Music-ն իր հավելվածի կարգավորումներում ունի ներմուծման սեփական տարբերակ։</string>
 </resources>

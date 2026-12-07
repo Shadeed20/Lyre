@@ -699,4 +699,25 @@
     <string name="lyre_lyrics_romanize">Lirik dalam huruf Latin</string>
     <string name="lyre_lyrics_romanize_hint">Baris dalam tulisan lain, seperti Bangla atau Jepun, turut ditunjukkan dalam huruf Latin</string>
     <string name="lyre_profile">Profil</string>
+    <string name="lyre_help">Bantuan</string>
+    <string name="lyre_spotify_import">Import daripada Spotify</string>
+    <string name="lyre_spotify_intro">Tampal pautan ke senarai main atau album awam Spotify. Lyre mencari setiap lagu di YouTube Music dan menyimpannya sebagai senarai main peribadi dalam akaun anda.</string>
+    <string name="lyre_spotify_link">Pautan Spotify</string>
+    <string name="lyre_spotify_find">Cari lagu</string>
+    <string name="lyre_spotify_reading">Membaca daripada Spotify…</string>
+    <string name="lyre_spotify_matching">Mencari lagu di YouTube Music: %1$d daripada %2$d</string>
+    <string name="lyre_spotify_summary">Ditemui: %1$d · Semak: %2$d · Tidak ditemui: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify hanya berkongsi 100 lagu pertama dalam senarai main, jadi senarai yang lebih panjang berhenti di situ.</string>
+    <string name="lyre_spotify_name">Nama senarai main</string>
+    <string name="lyre_spotify_saving">Menyimpan ke YouTube Music…</string>
+    <string name="lyre_spotify_saved">Disimpan ke pustaka YouTube Music anda sebagai “%1$s”.</string>
+    <string name="lyre_spotify_open">Buka senarai main</string>
+    <string name="lyre_spotify_another">Import yang lain</string>
+    <string name="lyre_spotify_check">Semak yang ini</string>
+    <string name="lyre_spotify_missing">Tidak ditemui di YouTube Music</string>
+    <string name="lyre_spotify_pick">Pilih lagu yang betul</string>
+    <string name="lyre_spotify_leave_out">Kecualikan</string>
+    <string name="lyre_spotify_not_link">Itu bukan pautan ke senarai main atau album Spotify.</string>
+    <string name="lyre_spotify_nothing">Spotify tidak berkongsi sebarang lagu daripada senarai ini. Pastikan senarai main itu awam.</string>
+    <string name="lyre_spotify_help">Lyre membaca senarai daripada halaman awam Spotify, mencari setiap lagu di YouTube Music dan menyimpannya sebagai senarai main peribadi dalam akaun anda. Akaun Spotify tidak diperlukan.\n\n• Hanya 100 lagu pertama: halaman awam Spotify berhenti di situ.\n• Hanya senarai main dan album awam; bukan senarai main peribadi, Lagu Disukai atau podcast.\n• Lagu mungkin dipadankan dengan versi yang salah, seperti rakaman langsung atau lagu cover. Lihat yang bertanda “Semak yang ini”, dan ketik mana-mana lagu untuk memilih yang lain.\n• Lagu yang tiada di YouTube Music dikecualikan.\n\nPetua: untuk senarai main panjang atau seluruh pustaka, YouTube Music mempunyai pilihan import sendiri dalam tetapan aplikasinya.</string>
 </resources>

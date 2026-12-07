@@ -712,4 +712,25 @@
     <string name="lyre_lyrics_romanize">लॅटिन अक्षरांत बोल</string>
     <string name="lyre_lyrics_romanize_hint">बांग्ला किंवा जपानीसारख्या इतर लिपींतील ओळी लॅटिन अक्षरांतही दिसतात</string>
     <string name="lyre_profile">प्रोफाइल</string>
+    <string name="lyre_help">मदत</string>
+    <string name="lyre_spotify_import">Spotify वरून इंपोर्ट करा</string>
+    <string name="lyre_spotify_intro">Spotify वरील सार्वजनिक प्लेलिस्ट किंवा अल्बमची लिंक पेस्ट करा. Lyre प्रत्येक गाणे YouTube Music वर शोधते आणि तुमच्या खात्यात खाजगी प्लेलिस्ट म्हणून सेव्ह करते.</string>
+    <string name="lyre_spotify_link">Spotify लिंक</string>
+    <string name="lyre_spotify_find">गाणी शोधा</string>
+    <string name="lyre_spotify_reading">Spotify वरून वाचत आहे…</string>
+    <string name="lyre_spotify_matching">YouTube Music वर गाणी शोधत आहे: %2$d पैकी %1$d</string>
+    <string name="lyre_spotify_summary">सापडली: %1$d · तपासा: %2$d · सापडली नाहीत: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify प्लेलिस्टमधील फक्त पहिली 100 गाणी देते, त्यामुळे मोठी प्लेलिस्ट तिथेच थांबते.</string>
+    <string name="lyre_spotify_name">प्लेलिस्टचे नाव</string>
+    <string name="lyre_spotify_saving">YouTube Music मध्ये सेव्ह करत आहे…</string>
+    <string name="lyre_spotify_saved">तुमच्या YouTube Music लायब्ररीत “%1$s” नावाने सेव्ह केले.</string>
+    <string name="lyre_spotify_open">प्लेलिस्ट उघडा</string>
+    <string name="lyre_spotify_another">आणखी एक इंपोर्ट करा</string>
+    <string name="lyre_spotify_check">हे तपासा</string>
+    <string name="lyre_spotify_missing">YouTube Music वर सापडले नाही</string>
+    <string name="lyre_spotify_pick">योग्य गाणे निवडा</string>
+    <string name="lyre_spotify_leave_out">वगळा</string>
+    <string name="lyre_spotify_not_link">ही Spotify प्लेलिस्ट किंवा अल्बमची लिंक नाही.</string>
+    <string name="lyre_spotify_nothing">Spotify ने या यादीतील एकही गाणे दिले नाही. प्लेलिस्ट सार्वजनिक आहे का ते तपासा.</string>
+    <string name="lyre_spotify_help">Lyre यादी Spotify च्या सार्वजनिक पेजवरून वाचते, प्रत्येक गाणे YouTube Music वर शोधते आणि तुमच्या खात्यात खाजगी प्लेलिस्ट म्हणून सेव्ह करते. Spotify खात्याची गरज नाही.\n\n• फक्त पहिली 100 गाणी: Spotify चे सार्वजनिक पेज तिथेच थांबते.\n• फक्त सार्वजनिक प्लेलिस्ट आणि अल्बम; खाजगी प्लेलिस्ट, आवडलेली गाणी किंवा पॉडकास्ट नाहीत.\n• एखादे गाणे चुकीच्या आवृत्तीशी जुळू शकते, जसे की लाइव्ह रेकॉर्डिंग किंवा कव्हर. “हे तपासा” असे चिन्हांकित गाणी पाहा, आणि दुसरे निवडण्यासाठी कोणत्याही गाण्यावर टॅप करा.\n• YouTube Music वर नसलेली गाणी वगळली जातात.\n\nटीप: मोठ्या प्लेलिस्ट किंवा संपूर्ण लायब्ररीसाठी YouTube Music अ‍ॅपच्या सेटिंग्जमध्ये त्याचा स्वतःचा इंपोर्ट पर्याय आहे.</string>
 </resources>

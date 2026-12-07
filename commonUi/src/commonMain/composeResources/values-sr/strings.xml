@@ -725,4 +725,25 @@
     <string name="lyre_lyrics_romanize">Текст латиничним словима</string>
     <string name="lyre_lyrics_romanize_hint">Редови на другим писмима, као што су бенгалски или јапански, приказују се и латиничним словима</string>
     <string name="lyre_profile">Профил</string>
+    <string name="lyre_help">Помоћ</string>
+    <string name="lyre_spotify_import">Увези са Spotify-а</string>
+    <string name="lyre_spotify_intro">Налепите линк ка јавној плејлисти или албуму на Spotify-у. Lyre проналази сваку песму на YouTube Music-у и чува их као приватну плејлисту на вашем налогу.</string>
+    <string name="lyre_spotify_link">Spotify линк</string>
+    <string name="lyre_spotify_find">Пронађи песме</string>
+    <string name="lyre_spotify_reading">Читање са Spotify-а…</string>
+    <string name="lyre_spotify_matching">Тражење песама на YouTube Music-у: %1$d од %2$d</string>
+    <string name="lyre_spotify_summary">Пронађено: %1$d · Проверити: %2$d · Није пронађено: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify дели само првих 100 песама плејлисте, па се дужа ту завршава.</string>
+    <string name="lyre_spotify_name">Назив плејлисте</string>
+    <string name="lyre_spotify_saving">Чување на YouTube Music…</string>
+    <string name="lyre_spotify_saved">Сачувано у вашој YouTube Music библиотеци као „%1$s“.</string>
+    <string name="lyre_spotify_open">Отвори плејлисту</string>
+    <string name="lyre_spotify_another">Увези још једну</string>
+    <string name="lyre_spotify_check">Проверите ову</string>
+    <string name="lyre_spotify_missing">Није пронађено на YouTube Music-у</string>
+    <string name="lyre_spotify_pick">Изаберите праву песму</string>
+    <string name="lyre_spotify_leave_out">Изостави</string>
+    <string name="lyre_spotify_not_link">Ово није линк ка Spotify плејлисти или албуму.</string>
+    <string name="lyre_spotify_nothing">Spotify није поделио ниједну песму са ове листе. Проверите да ли је плејлиста јавна.</string>
+    <string name="lyre_spotify_help">Lyre чита листу са јавне странице Spotify-а, проналази сваку песму на YouTube Music-у и чува их као приватну плејлисту на вашем налогу. Spotify налог није потребан.\n\n• Само првих 100 песама: јавна страница Spotify-а се ту завршава.\n• Само јавне плејлисте и албуми, не приватне плејлисте, омиљене песме или подкасти.\n• Песма може да се упари са погрешном верзијом, као што је снимак уживо или обрада. Погледајте оне означене са „Проверите ову“ и додирните било коју песму да изаберете другу.\n• Песме којих нема на YouTube Music-у се изостављају.\n\nСавет: за дугачке плејлисте или целу библиотеку YouTube Music има сопствену опцију увоза у подешавањима своје апликације.</string>
 </resources>

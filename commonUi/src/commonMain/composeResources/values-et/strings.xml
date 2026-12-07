@@ -712,4 +712,25 @@
     <string name="lyre_lyrics_romanize">Laulusõnad ladina tähtedes</string>
     <string name="lyre_lyrics_romanize_hint">Muus kirjas read, näiteks bengali või jaapani keeles, näidatakse ka ladina tähtedes</string>
     <string name="lyre_profile">Profiil</string>
+    <string name="lyre_help">Abi</string>
+    <string name="lyre_spotify_import">Impordi Spotifyst</string>
+    <string name="lyre_spotify_intro">Kleebi avaliku Spotify esitusloendi või albumi link. Lyre otsib iga loo YouTube Musicust üles ja salvestab need sinu kontole privaatse esitusloendina.</string>
+    <string name="lyre_spotify_link">Spotify link</string>
+    <string name="lyre_spotify_find">Otsi lugusid</string>
+    <string name="lyre_spotify_reading">Loen Spotifyst…</string>
+    <string name="lyre_spotify_matching">Otsin lugusid YouTube Musicust: %1$d / %2$d</string>
+    <string name="lyre_spotify_summary">Leitud: %1$d · Kontrolli: %2$d · Ei leitud: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify jagab esitusloendist ainult esimesed 100 lugu, nii et pikem loend lõpeb seal.</string>
+    <string name="lyre_spotify_name">Esitusloendi nimi</string>
+    <string name="lyre_spotify_saving">Salvestan YouTube Musicusse…</string>
+    <string name="lyre_spotify_saved">Salvestatud sinu YouTube Musicu kogusse nimega „%1$s“.</string>
+    <string name="lyre_spotify_open">Ava esitusloend</string>
+    <string name="lyre_spotify_another">Impordi veel üks</string>
+    <string name="lyre_spotify_check">Kontrolli seda</string>
+    <string name="lyre_spotify_missing">YouTube Musicust ei leitud</string>
+    <string name="lyre_spotify_pick">Vali õige lugu</string>
+    <string name="lyre_spotify_leave_out">Jäta välja</string>
+    <string name="lyre_spotify_not_link">See pole Spotify esitusloendi ega albumi link.</string>
+    <string name="lyre_spotify_nothing">Spotify ei jaganud sellest loendist ühtegi lugu. Kontrolli, et esitusloend oleks avalik.</string>
+    <string name="lyre_spotify_help">Lyre loeb loendi Spotify avalikult lehelt, otsib iga loo YouTube Musicust üles ja salvestab need sinu kontole privaatse esitusloendina. Spotify kontot pole vaja.\n\n• Ainult esimesed 100 lugu: Spotify avalik leht lõpeb seal.\n• Ainult avalikud esitusloendid ja albumid, mitte privaatsed loendid, meeldinud lood ega taskuhäälingud.\n• Lugu võib sobituda vale versiooniga, näiteks kontsertsalvestise või kaverversiooniga. Vaata üle need, millel on märge „Kontrolli seda“, ja puuduta mis tahes lugu, et valida teine.\n• Lood, mida YouTube Musicus pole, jäetakse välja.\n\nNõuanne: pikkade loendite või terve kogu jaoks on YouTube Musicul oma rakenduse seadetes oma impordivalik.</string>
 </resources>

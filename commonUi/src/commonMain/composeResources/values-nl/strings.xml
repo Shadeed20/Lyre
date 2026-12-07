@@ -712,4 +712,25 @@
     <string name="lyre_lyrics_romanize">Songteksten in Latijnse letters</string>
     <string name="lyre_lyrics_romanize_hint">Regels in andere schriften, zoals Bengaals of Japans, worden ook in Latijnse letters getoond</string>
     <string name="lyre_profile">Profiel</string>
+    <string name="lyre_help">Help</string>
+    <string name="lyre_spotify_import">Importeren uit Spotify</string>
+    <string name="lyre_spotify_intro">Plak een link naar een openbare Spotify-playlist of -album. Lyre zoekt elk nummer op in YouTube Music en slaat ze op als privéplaylist in je account.</string>
+    <string name="lyre_spotify_link">Spotify-link</string>
+    <string name="lyre_spotify_find">Nummers zoeken</string>
+    <string name="lyre_spotify_reading">Lezen uit Spotify…</string>
+    <string name="lyre_spotify_matching">Nummers zoeken in YouTube Music: %1$d van %2$d</string>
+    <string name="lyre_spotify_summary">Gevonden: %1$d · Controleren: %2$d · Niet gevonden: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify deelt alleen de eerste 100 nummers van een playlist, dus een langere stopt daar.</string>
+    <string name="lyre_spotify_name">Naam van de playlist</string>
+    <string name="lyre_spotify_saving">Opslaan in YouTube Music…</string>
+    <string name="lyre_spotify_saved">Opgeslagen in je YouTube Music-bibliotheek als ‘%1$s’.</string>
+    <string name="lyre_spotify_open">Playlist openen</string>
+    <string name="lyre_spotify_another">Nog een importeren</string>
+    <string name="lyre_spotify_check">Controleer deze</string>
+    <string name="lyre_spotify_missing">Niet gevonden in YouTube Music</string>
+    <string name="lyre_spotify_pick">Kies het juiste nummer</string>
+    <string name="lyre_spotify_leave_out">Weglaten</string>
+    <string name="lyre_spotify_not_link">Dat is geen link naar een Spotify-playlist of -album.</string>
+    <string name="lyre_spotify_nothing">Spotify heeft geen nummers uit deze lijst gedeeld. Controleer of de playlist openbaar is.</string>
+    <string name="lyre_spotify_help">Lyre leest de lijst van de openbare Spotify-pagina, zoekt elk nummer op in YouTube Music en slaat ze op als privéplaylist in je account. Je hebt geen Spotify-account nodig.\n\n• Alleen de eerste 100 nummers: de openbare Spotify-pagina stopt daar.\n• Alleen openbare playlists en albums, geen privéplaylists, Gelikete nummers of podcasts.\n• Een nummer kan bij de verkeerde versie uitkomen, zoals een liveopname of een cover. Bekijk de nummers met ‘Controleer deze’ en tik op een nummer om een ander te kiezen.\n• Nummers die niet in YouTube Music staan, worden weggelaten.\n\nTip: voor lange playlists of een hele bibliotheek heeft YouTube Music een eigen importoptie in de instellingen van de app.</string>
 </resources>

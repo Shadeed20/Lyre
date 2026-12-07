@@ -725,4 +725,25 @@
     <string name="lyre_lyrics_romanize">מילים באותיות לטיניות</string>
     <string name="lyre_lyrics_romanize_hint">שורות בכתבים אחרים, כמו בנגלית או יפנית, מוצגות גם באותיות לטיניות</string>
     <string name="lyre_profile">פרופיל</string>
+    <string name="lyre_help">עזרה</string>
+    <string name="lyre_spotify_import">ייבוא מ-Spotify</string>
+    <string name="lyre_spotify_intro">הדביקו קישור לפלייליסט או לאלבום ציבורי ב-Spotify. Lyre מוצאת כל שיר ב-YouTube Music ושומרת אותם כפלייליסט פרטי בחשבון שלכם.</string>
+    <string name="lyre_spotify_link">קישור ל-Spotify</string>
+    <string name="lyre_spotify_find">חיפוש השירים</string>
+    <string name="lyre_spotify_reading">קורא מ-Spotify…</string>
+    <string name="lyre_spotify_matching">מחפש שירים ב-YouTube Music: %1$d מתוך %2$d</string>
+    <string name="lyre_spotify_summary">נמצאו: %1$d · לבדיקה: %2$d · לא נמצאו: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify משתף רק את 100 השירים הראשונים בפלייליסט, ולכן פלייליסט ארוך יותר נעצר שם.</string>
+    <string name="lyre_spotify_name">שם הפלייליסט</string>
+    <string name="lyre_spotify_saving">שומר ב-YouTube Music…</string>
+    <string name="lyre_spotify_saved">נשמר בספרייה שלכם ב-YouTube Music בשם ”%1$s“.</string>
+    <string name="lyre_spotify_open">פתיחת הפלייליסט</string>
+    <string name="lyre_spotify_another">ייבוא פלייליסט נוסף</string>
+    <string name="lyre_spotify_check">כדאי לבדוק</string>
+    <string name="lyre_spotify_missing">לא נמצא ב-YouTube Music</string>
+    <string name="lyre_spotify_pick">בחרו את השיר הנכון</string>
+    <string name="lyre_spotify_leave_out">להשמיט</string>
+    <string name="lyre_spotify_not_link">זה לא קישור לפלייליסט או לאלבום ב-Spotify.</string>
+    <string name="lyre_spotify_nothing">Spotify לא שיתף אף שיר מהרשימה הזו. בדקו שהפלייליסט ציבורי.</string>
+    <string name="lyre_spotify_help">Lyre קוראת את הרשימה מהדף הציבורי של Spotify, מוצאת כל שיר ב-YouTube Music ושומרת אותם כפלייליסט פרטי בחשבון שלכם. אין צורך בחשבון Spotify.\n\n• רק 100 השירים הראשונים: הדף הציבורי של Spotify נעצר שם.\n• רק פלייליסטים ואלבומים ציבוריים; לא פלייליסטים פרטיים, שירים שאהבתם או פודקאסטים.\n• שיר עלול להתאים לגרסה הלא נכונה, כמו הקלטה חיה או קאבר. עברו על השירים שמסומנים ב”כדאי לבדוק“, והקישו על כל שיר כדי לבחור אחר.\n• שירים שאינם ב-YouTube Music מושמטים.\n\nטיפ: לפלייליסטים ארוכים או לספרייה שלמה, ל-YouTube Music יש אפשרות ייבוא משלה בהגדרות האפליקציה.</string>
 </resources>

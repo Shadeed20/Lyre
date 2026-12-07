@@ -712,4 +712,25 @@
     <string name="lyre_lyrics_romanize">Latin harfleriyle sözler</string>
     <string name="lyre_lyrics_romanize_hint">Bengalce veya Japonca gibi başka yazılardaki satırlar Latin harfleriyle de gösterilir</string>
     <string name="lyre_profile">Profil</string>
+    <string name="lyre_help">Yardım</string>
+    <string name="lyre_spotify_import">Spotify'dan içe aktar</string>
+    <string name="lyre_spotify_intro">Herkese açık bir Spotify çalma listesinin veya albümünün bağlantısını yapıştırın. Lyre her şarkıyı YouTube Music'te bulur ve hesabınızda gizli bir çalma listesi olarak kaydeder.</string>
+    <string name="lyre_spotify_link">Spotify bağlantısı</string>
+    <string name="lyre_spotify_find">Şarkıları bul</string>
+    <string name="lyre_spotify_reading">Spotify'dan okunuyor…</string>
+    <string name="lyre_spotify_matching">Şarkılar YouTube Music'te aranıyor: %1$d / %2$d</string>
+    <string name="lyre_spotify_summary">Bulunan: %1$d · Kontrol edin: %2$d · Bulunamayan: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify bir çalma listesinin yalnızca ilk 100 şarkısını paylaşır, bu yüzden daha uzun listeler orada durur.</string>
+    <string name="lyre_spotify_name">Çalma listesi adı</string>
+    <string name="lyre_spotify_saving">YouTube Music'e kaydediliyor…</string>
+    <string name="lyre_spotify_saved">YouTube Music kitaplığınıza “%1$s” adıyla kaydedildi.</string>
+    <string name="lyre_spotify_open">Çalma listesini aç</string>
+    <string name="lyre_spotify_another">Başka birini içe aktar</string>
+    <string name="lyre_spotify_check">Bunu kontrol edin</string>
+    <string name="lyre_spotify_missing">YouTube Music'te bulunamadı</string>
+    <string name="lyre_spotify_pick">Doğru şarkıyı seçin</string>
+    <string name="lyre_spotify_leave_out">Dahil etme</string>
+    <string name="lyre_spotify_not_link">Bu bir Spotify çalma listesi veya albüm bağlantısı değil.</string>
+    <string name="lyre_spotify_nothing">Spotify bu listeden hiç şarkı paylaşmadı. Çalma listesinin herkese açık olduğundan emin olun.</string>
+    <string name="lyre_spotify_help">Lyre listeyi Spotify'ın herkese açık sayfasından okur, her şarkıyı YouTube Music'te bulur ve hesabınızda gizli bir çalma listesi olarak kaydeder. Spotify hesabı gerekmez.\n\n• Yalnızca ilk 100 şarkı: Spotify'ın herkese açık sayfası orada durur.\n• Yalnızca herkese açık çalma listeleri ve albümler; gizli listeler, Beğenilen Şarkılar veya podcast'ler değil.\n• Bir şarkı yanlış sürümle eşleşebilir, örneğin canlı kayıt veya cover. “Bunu kontrol edin” işaretli olanlara bakın ve başka birini seçmek için herhangi bir şarkıya dokunun.\n• YouTube Music'te olmayan şarkılar dahil edilmez.\n\nİpucu: uzun çalma listeleri veya tüm bir kitaplık için YouTube Music'in uygulama ayarlarında kendi içe aktarma seçeneği var.</string>
 </resources>

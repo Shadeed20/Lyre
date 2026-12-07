@@ -894,4 +894,25 @@
     <string name="lyre_lyrics_romanize">Текст латиницею</string>
     <string name="lyre_lyrics_romanize_hint">Рядки іншими письменами, як-от бенгальською чи японською, також показуються латиницею</string>
     <string name="lyre_profile">Профіль</string>
+    <string name="lyre_help">Довідка</string>
+    <string name="lyre_spotify_import">Імпорт зі Spotify</string>
+    <string name="lyre_spotify_intro">Вставте посилання на відкритий плейлист або альбом Spotify. Lyre знайде кожну пісню в YouTube Music і збереже їх як приватний плейлист у вашому акаунті.</string>
+    <string name="lyre_spotify_link">Посилання на Spotify</string>
+    <string name="lyre_spotify_find">Знайти пісні</string>
+    <string name="lyre_spotify_reading">Читання зі Spotify…</string>
+    <string name="lyre_spotify_matching">Пошук пісень у YouTube Music: %1$d з %2$d</string>
+    <string name="lyre_spotify_summary">Знайдено: %1$d · Перевірити: %2$d · Не знайдено: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify віддає лише перші 100 пісень плейлиста, тож довший обривається на них.</string>
+    <string name="lyre_spotify_name">Назва плейлиста</string>
+    <string name="lyre_spotify_saving">Збереження в YouTube Music…</string>
+    <string name="lyre_spotify_saved">Збережено у вашій бібліотеці YouTube Music під назвою «%1$s».</string>
+    <string name="lyre_spotify_open">Відкрити плейлист</string>
+    <string name="lyre_spotify_another">Імпортувати ще</string>
+    <string name="lyre_spotify_check">Перевірте цю</string>
+    <string name="lyre_spotify_missing">Не знайдено в YouTube Music</string>
+    <string name="lyre_spotify_pick">Виберіть потрібну пісню</string>
+    <string name="lyre_spotify_leave_out">Пропустити</string>
+    <string name="lyre_spotify_not_link">Це не посилання на плейлист чи альбом Spotify.</string>
+    <string name="lyre_spotify_nothing">Spotify не віддав жодної пісні з цього списку. Перевірте, що плейлист відкритий.</string>
+    <string name="lyre_spotify_help">Lyre читає список із відкритої сторінки Spotify, знаходить кожну пісню в YouTube Music і зберігає їх як приватний плейлист у вашому акаунті. Акаунт Spotify не потрібен.\n\n• Лише перші 100 пісень: відкрита сторінка Spotify закінчується на них.\n• Лише відкриті плейлисти й альбоми; не приватні плейлисти, вподобані треки чи подкасти.\n• Пісня може збігтися з іншою версією, наприклад концертним записом або кавером. Перегляньте позначені «Перевірте цю» і торкніться будь-якої пісні, щоб вибрати іншу.\n• Пісні, яких немає в YouTube Music, пропускаються.\n\nПорада: для довгих плейлистів або всієї бібліотеки YouTube Music має власний імпорт у налаштуваннях свого застосунку.</string>
 </resources>

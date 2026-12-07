@@ -712,4 +712,25 @@
     <string name="lyre_lyrics_romanize">லத்தீன் எழுத்துகளில் வரிகள்</string>
     <string name="lyre_lyrics_romanize_hint">வங்காளம் அல்லது ஜப்பானியம் போன்ற பிற எழுத்துமுறை வரிகளும் லத்தீன் எழுத்துகளில் காட்டப்படும்</string>
     <string name="lyre_profile">சுயவிவரம்</string>
+    <string name="lyre_help">உதவி</string>
+    <string name="lyre_spotify_import">Spotify-இலிருந்து இறக்கு</string>
+    <string name="lyre_spotify_intro">பொது Spotify பிளேலிஸ்ட் அல்லது ஆல்பத்தின் இணைப்பை ஒட்டவும். Lyre ஒவ்வொரு பாடலையும் YouTube Music-இல் கண்டுபிடித்து உங்கள் கணக்கில் தனிப்பட்ட பிளேலிஸ்டாகச் சேமிக்கும்.</string>
+    <string name="lyre_spotify_link">Spotify இணைப்பு</string>
+    <string name="lyre_spotify_find">பாடல்களைக் கண்டுபிடி</string>
+    <string name="lyre_spotify_reading">Spotify-இலிருந்து படிக்கிறது…</string>
+    <string name="lyre_spotify_matching">YouTube Music-இல் பாடல்களைத் தேடுகிறது: %2$d-இல் %1$d</string>
+    <string name="lyre_spotify_summary">கிடைத்தவை: %1$d · சரிபார்க்க: %2$d · கிடைக்காதவை: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify ஒரு பிளேலிஸ்டின் முதல் 100 பாடல்களை மட்டுமே தருகிறது, எனவே நீளமானவை அங்கேயே நின்றுவிடும்.</string>
+    <string name="lyre_spotify_name">பிளேலிஸ்ட் பெயர்</string>
+    <string name="lyre_spotify_saving">YouTube Music-இல் சேமிக்கிறது…</string>
+    <string name="lyre_spotify_saved">உங்கள் YouTube Music நூலகத்தில் “%1$s” என்று சேமிக்கப்பட்டது.</string>
+    <string name="lyre_spotify_open">பிளேலிஸ்டைத் திற</string>
+    <string name="lyre_spotify_another">இன்னொன்றை இறக்கு</string>
+    <string name="lyre_spotify_check">இதைச் சரிபார்க்கவும்</string>
+    <string name="lyre_spotify_missing">YouTube Music-இல் கிடைக்கவில்லை</string>
+    <string name="lyre_spotify_pick">சரியான பாடலைத் தேர்ந்தெடு</string>
+    <string name="lyre_spotify_leave_out">விலக்கு</string>
+    <string name="lyre_spotify_not_link">இது Spotify பிளேலிஸ்ட் அல்லது ஆல்பத்தின் இணைப்பு அல்ல.</string>
+    <string name="lyre_spotify_nothing">இந்தப் பட்டியலிலிருந்து Spotify எந்தப் பாடலையும் தரவில்லை. பிளேலிஸ்ட் பொதுவானதா என்று சரிபார்க்கவும்.</string>
+    <string name="lyre_spotify_help">Lyre பட்டியலை Spotify-இன் பொதுப் பக்கத்திலிருந்து படித்து, ஒவ்வொரு பாடலையும் YouTube Music-இல் கண்டுபிடித்து, உங்கள் கணக்கில் தனிப்பட்ட பிளேலிஸ்டாகச் சேமிக்கிறது. Spotify கணக்கு தேவையில்லை.\n\n• முதல் 100 பாடல்கள் மட்டுமே: Spotify-இன் பொதுப் பக்கம் அங்கேயே நின்றுவிடும்.\n• பொது பிளேலிஸ்ட்களும் ஆல்பங்களும் மட்டுமே; தனிப்பட்ட பிளேலிஸ்ட்கள், விரும்பிய பாடல்கள் அல்லது பாட்காஸ்ட்கள் அல்ல.\n• ஒரு பாடல் தவறான பதிப்புடன் பொருந்தலாம், உதாரணமாக நேரலைப் பதிவு அல்லது கவர். “இதைச் சரிபார்க்கவும்” எனக் குறிக்கப்பட்டவற்றைப் பாருங்கள், வேறொன்றைத் தேர்ந்தெடுக்க எந்தப் பாடலையும் தட்டுங்கள்.\n• YouTube Music-இல் இல்லாத பாடல்கள் விலக்கப்படும்.\n\nஉதவிக்குறிப்பு: நீளமான பிளேலிஸ்ட்களுக்கு அல்லது முழு நூலகத்துக்கு, YouTube Music ஆப்ஸின் அமைப்புகளில் அதற்கே உரிய இறக்குமதி விருப்பம் உள்ளது.</string>
 </resources>

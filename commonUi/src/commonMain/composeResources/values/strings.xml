@@ -869,4 +869,25 @@
     <string name="lyre_lyrics_romanize">Lyrics in Latin letters</string>
     <string name="lyre_lyrics_romanize_hint">Lines in other scripts, such as Bangla or Japanese, also show in Latin letters</string>
     <string name="lyre_profile">Profile</string>
+    <string name="lyre_help">Help</string>
+    <string name="lyre_spotify_import">Import from Spotify</string>
+    <string name="lyre_spotify_intro">Paste a link to a public Spotify playlist or album. Lyre finds each song on YouTube Music and saves them as a private playlist in your account.</string>
+    <string name="lyre_spotify_link">Spotify link</string>
+    <string name="lyre_spotify_find">Find songs</string>
+    <string name="lyre_spotify_reading">Reading from Spotify…</string>
+    <string name="lyre_spotify_matching">Finding songs on YouTube Music: %1$d of %2$d</string>
+    <string name="lyre_spotify_summary">Found: %1$d · Check: %2$d · Not found: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify shares only the first 100 songs of a playlist, so a longer one stops there.</string>
+    <string name="lyre_spotify_name">Playlist name</string>
+    <string name="lyre_spotify_saving">Saving to YouTube Music…</string>
+    <string name="lyre_spotify_saved">Saved to your YouTube Music library as “%1$s”.</string>
+    <string name="lyre_spotify_open">Open playlist</string>
+    <string name="lyre_spotify_another">Import another</string>
+    <string name="lyre_spotify_check">Check this one</string>
+    <string name="lyre_spotify_missing">Not found on YouTube Music</string>
+    <string name="lyre_spotify_pick">Pick the right song</string>
+    <string name="lyre_spotify_leave_out">Leave out</string>
+    <string name="lyre_spotify_not_link">That isn't a link to a Spotify playlist or album.</string>
+    <string name="lyre_spotify_nothing">Spotify didn't share any songs from this list. Check that the playlist is public.</string>
+    <string name="lyre_spotify_help">Lyre reads the list from Spotify's public page, finds each song on YouTube Music and saves them as a private playlist in your account. No Spotify account is needed.\n\n• Only the first 100 songs: Spotify's public page stops there.\n• Only public playlists and albums, not private playlists, Liked Songs or podcasts.\n• A song can match the wrong version, such as a live recording or a cover. Look at the ones marked “Check this one”, and tap any song to pick another.\n• Songs that aren't on YouTube Music are left out.\n\nTip: for long playlists or a whole library, YouTube Music has its own import option in its app's settings.</string>
 </resources>

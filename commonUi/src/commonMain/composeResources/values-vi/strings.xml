@@ -820,4 +820,25 @@
     <string name="lyre_lyrics_romanize">Lời bài hát bằng chữ Latinh</string>
     <string name="lyre_lyrics_romanize_hint">Các dòng viết bằng chữ khác, như tiếng Bangla hay tiếng Nhật, cũng hiển thị bằng chữ Latinh</string>
     <string name="lyre_profile">Hồ sơ</string>
+    <string name="lyre_help">Trợ giúp</string>
+    <string name="lyre_spotify_import">Nhập từ Spotify</string>
+    <string name="lyre_spotify_intro">Dán đường liên kết tới một danh sách phát hoặc album công khai trên Spotify. Lyre tìm từng bài trên YouTube Music và lưu chúng thành danh sách phát riêng tư trong tài khoản của bạn.</string>
+    <string name="lyre_spotify_link">Đường liên kết Spotify</string>
+    <string name="lyre_spotify_find">Tìm bài hát</string>
+    <string name="lyre_spotify_reading">Đang đọc từ Spotify…</string>
+    <string name="lyre_spotify_matching">Đang tìm bài hát trên YouTube Music: %1$d/%2$d</string>
+    <string name="lyre_spotify_summary">Đã tìm thấy: %1$d · Cần xem lại: %2$d · Không tìm thấy: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify chỉ chia sẻ 100 bài đầu tiên của danh sách phát, nên danh sách dài hơn sẽ dừng ở đó.</string>
+    <string name="lyre_spotify_name">Tên danh sách phát</string>
+    <string name="lyre_spotify_saving">Đang lưu vào YouTube Music…</string>
+    <string name="lyre_spotify_saved">Đã lưu vào thư viện YouTube Music của bạn với tên “%1$s”.</string>
+    <string name="lyre_spotify_open">Mở danh sách phát</string>
+    <string name="lyre_spotify_another">Nhập danh sách khác</string>
+    <string name="lyre_spotify_check">Xem lại bài này</string>
+    <string name="lyre_spotify_missing">Không có trên YouTube Music</string>
+    <string name="lyre_spotify_pick">Chọn đúng bài hát</string>
+    <string name="lyre_spotify_leave_out">Bỏ qua</string>
+    <string name="lyre_spotify_not_link">Đây không phải đường liên kết tới danh sách phát hoặc album Spotify.</string>
+    <string name="lyre_spotify_nothing">Spotify không chia sẻ bài nào trong danh sách này. Hãy kiểm tra danh sách phát có công khai không.</string>
+    <string name="lyre_spotify_help">Lyre đọc danh sách từ trang công khai của Spotify, tìm từng bài trên YouTube Music và lưu chúng thành danh sách phát riêng tư trong tài khoản của bạn. Không cần tài khoản Spotify.\n\n• Chỉ 100 bài đầu tiên: trang công khai của Spotify dừng ở đó.\n• Chỉ danh sách phát và album công khai; không gồm danh sách riêng tư, Bài hát đã thích hay podcast.\n• Một bài có thể khớp nhầm phiên bản, như bản thu trực tiếp hoặc bản cover. Hãy xem các bài có nhãn “Xem lại bài này”, và chạm vào bất kỳ bài nào để chọn bài khác.\n• Những bài không có trên YouTube Music sẽ bị bỏ qua.\n\nMẹo: với danh sách phát dài hoặc cả thư viện, YouTube Music có tùy chọn nhập riêng trong phần cài đặt của ứng dụng.</string>
 </resources>

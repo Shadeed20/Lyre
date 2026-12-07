@@ -712,4 +712,25 @@
     <string name="lyre_lyrics_romanize">Текст со латинични букви</string>
     <string name="lyre_lyrics_romanize_hint">Редовите на други писма, како бенгалски или јапонски, се прикажуваат и со латинични букви</string>
     <string name="lyre_profile">Профил</string>
+    <string name="lyre_help">Помош</string>
+    <string name="lyre_spotify_import">Увези од Spotify</string>
+    <string name="lyre_spotify_intro">Залепете врска до јавна листа за репродукција или албум на Spotify. Lyre ја наоѓа секоја песна на YouTube Music и ги зачувува како приватна листа во вашата сметка.</string>
+    <string name="lyre_spotify_link">Врска до Spotify</string>
+    <string name="lyre_spotify_find">Најди ги песните</string>
+    <string name="lyre_spotify_reading">Се чита од Spotify…</string>
+    <string name="lyre_spotify_matching">Се бараат песни на YouTube Music: %1$d од %2$d</string>
+    <string name="lyre_spotify_summary">Пронајдени: %1$d · За проверка: %2$d · Не се пронајдени: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify ги споделува само првите 100 песни од листата, па подолгите застануваат таму.</string>
+    <string name="lyre_spotify_name">Име на листата</string>
+    <string name="lyre_spotify_saving">Се зачувува во YouTube Music…</string>
+    <string name="lyre_spotify_saved">Зачувано во вашата библиотека на YouTube Music како „%1$s“.</string>
+    <string name="lyre_spotify_open">Отвори ја листата</string>
+    <string name="lyre_spotify_another">Увези друга</string>
+    <string name="lyre_spotify_check">Проверете ја оваа</string>
+    <string name="lyre_spotify_missing">Не е пронајдена на YouTube Music</string>
+    <string name="lyre_spotify_pick">Изберете ја вистинската песна</string>
+    <string name="lyre_spotify_leave_out">Изостави</string>
+    <string name="lyre_spotify_not_link">Ова не е врска до листа или албум на Spotify.</string>
+    <string name="lyre_spotify_nothing">Spotify не сподели ниедна песна од оваа листа. Проверете дали листата е јавна.</string>
+    <string name="lyre_spotify_help">Lyre ја чита листата од јавната страница на Spotify, ја наоѓа секоја песна на YouTube Music и ги зачувува како приватна листа во вашата сметка. Не ви треба сметка на Spotify.\n\n• Само првите 100 песни: јавната страница на Spotify застанува таму.\n• Само јавни листи и албуми, не приватни листи, омилени песни или подкасти.\n• Песната може да се совпадне со погрешна верзија, како снимка во живо или обработка. Погледнете ги означените со „Проверете ја оваа“ и допрете која било песна за да изберете друга.\n• Песните што ги нема на YouTube Music се изоставуваат.\n\nСовет: за долги листи или цела библиотека, YouTube Music има своја опција за увоз во поставките на својата апликација.</string>
 </resources>

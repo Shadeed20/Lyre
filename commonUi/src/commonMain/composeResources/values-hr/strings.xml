@@ -725,4 +725,25 @@
     <string name="lyre_lyrics_romanize">Tekst latiničnim slovima</string>
     <string name="lyre_lyrics_romanize_hint">Reci na drugim pismima, poput bengalskog ili japanskog, prikazuju se i latiničnim slovima</string>
     <string name="lyre_profile">Profil</string>
+    <string name="lyre_help">Pomoć</string>
+    <string name="lyre_spotify_import">Uvezi sa Spotifyja</string>
+    <string name="lyre_spotify_intro">Zalijepite poveznicu na javni popis za reprodukciju ili album na Spotifyju. Lyre pronalazi svaku pjesmu na YouTube Musicu i sprema ih kao privatni popis na vašem računu.</string>
+    <string name="lyre_spotify_link">Poveznica na Spotify</string>
+    <string name="lyre_spotify_find">Pronađi pjesme</string>
+    <string name="lyre_spotify_reading">Čitanje sa Spotifyja…</string>
+    <string name="lyre_spotify_matching">Traženje pjesama na YouTube Musicu: %1$d od %2$d</string>
+    <string name="lyre_spotify_summary">Pronađeno: %1$d · Provjeriti: %2$d · Nije pronađeno: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify dijeli samo prvih 100 pjesama popisa, pa duži popis staje ondje.</string>
+    <string name="lyre_spotify_name">Naziv popisa</string>
+    <string name="lyre_spotify_saving">Spremanje na YouTube Music…</string>
+    <string name="lyre_spotify_saved">Spremljeno u vašu YouTube Music zbirku kao „%1$s”.</string>
+    <string name="lyre_spotify_open">Otvori popis</string>
+    <string name="lyre_spotify_another">Uvezi još jedan</string>
+    <string name="lyre_spotify_check">Provjerite ovu</string>
+    <string name="lyre_spotify_missing">Nije pronađeno na YouTube Musicu</string>
+    <string name="lyre_spotify_pick">Odaberite pravu pjesmu</string>
+    <string name="lyre_spotify_leave_out">Izostavi</string>
+    <string name="lyre_spotify_not_link">To nije poveznica na Spotifyjev popis ili album.</string>
+    <string name="lyre_spotify_nothing">Spotify nije podijelio nijednu pjesmu s ovog popisa. Provjerite je li popis javan.</string>
+    <string name="lyre_spotify_help">Lyre čita popis s javne stranice Spotifyja, pronalazi svaku pjesmu na YouTube Musicu i sprema ih kao privatni popis na vašem računu. Račun na Spotifyju nije potreban.\n\n• Samo prvih 100 pjesama: javna stranica Spotifyja staje ondje.\n• Samo javni popisi i albumi, ne privatni popisi, omiljene pjesme ni podcasti.\n• Pjesma se može upariti s pogrešnom verzijom, primjerice snimkom uživo ili obradom. Pogledajte one označene s „Provjerite ovu” i dodirnite bilo koju pjesmu da odaberete drugu.\n• Pjesme kojih nema na YouTube Musicu izostavljaju se.\n\nSavjet: za duge popise ili cijelu zbirku YouTube Music ima vlastitu mogućnost uvoza u postavkama svoje aplikacije.</string>
 </resources>

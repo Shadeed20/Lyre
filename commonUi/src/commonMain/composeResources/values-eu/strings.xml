@@ -712,4 +712,25 @@
     <string name="lyre_lyrics_romanize">Letrak latindar alfabetoan</string>
     <string name="lyre_lyrics_romanize_hint">Beste idazkera batzuetako lerroak, bengalera edo japoniera kasu, latindar alfabetoan ere erakusten dira</string>
     <string name="lyre_profile">Profila</string>
+    <string name="lyre_help">Laguntza</string>
+    <string name="lyre_spotify_import">Inportatu Spotify-tik</string>
+    <string name="lyre_spotify_intro">Itsatsi Spotify-ko erreprodukzio-zerrenda edo album publiko baten esteka. Lyre-k abesti bakoitza YouTube Music-en bilatzen du eta zure kontuan zerrenda pribatu gisa gordetzen ditu.</string>
+    <string name="lyre_spotify_link">Spotify esteka</string>
+    <string name="lyre_spotify_find">Bilatu abestiak</string>
+    <string name="lyre_spotify_reading">Spotify-tik irakurtzen…</string>
+    <string name="lyre_spotify_matching">Abestiak YouTube Music-en bilatzen: %1$d / %2$d</string>
+    <string name="lyre_spotify_summary">Aurkituak: %1$d · Begiratzeko: %2$d · Aurkitu gabeak: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify-k zerrenda baten lehen 100 abestiak soilik partekatzen ditu; luzeagoak hor gelditzen dira.</string>
+    <string name="lyre_spotify_name">Zerrendaren izena</string>
+    <string name="lyre_spotify_saving">YouTube Music-en gordetzen…</string>
+    <string name="lyre_spotify_saved">Zure YouTube Music liburutegian gorde da “%1$s” izenarekin.</string>
+    <string name="lyre_spotify_open">Ireki zerrenda</string>
+    <string name="lyre_spotify_another">Inportatu beste bat</string>
+    <string name="lyre_spotify_check">Begiratu hau</string>
+    <string name="lyre_spotify_missing">Ez dago YouTube Music-en</string>
+    <string name="lyre_spotify_pick">Aukeratu abesti zuzena</string>
+    <string name="lyre_spotify_leave_out">Kanpoan utzi</string>
+    <string name="lyre_spotify_not_link">Hori ez da Spotify-ko zerrenda edo album baten esteka.</string>
+    <string name="lyre_spotify_nothing">Spotify-k ez du zerrenda honetako abestirik partekatu. Egiaztatu zerrenda publikoa dela.</string>
+    <string name="lyre_spotify_help">Lyre-k zerrenda Spotify-ren orri publikotik irakurtzen du, abesti bakoitza YouTube Music-en bilatzen du eta zure kontuan zerrenda pribatu gisa gordetzen ditu. Ez da Spotify konturik behar.\n\n• Lehen 100 abestiak soilik: Spotify-ren orri publikoa hor gelditzen da.\n• Zerrenda eta album publikoak soilik; ez zerrenda pribatuak, gustuko abestiak edo podcastak.\n• Abesti bat bertsio okerrarekin bat etor daiteke, adibidez zuzeneko grabazio batekin edo bertsio batekin. Begiratu “Begiratu hau” markatuak, eta sakatu edozein abesti beste bat aukeratzeko.\n• YouTube Music-en ez dauden abestiak kanpoan geratzen dira.\n\nAholkua: zerrenda luzeetarako edo liburutegi osorako, YouTube Music-ek bere inportazio-aukera du bere aplikazioaren ezarpenetan.</string>
 </resources>

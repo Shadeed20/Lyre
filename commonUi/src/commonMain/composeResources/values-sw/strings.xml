@@ -712,4 +712,25 @@
     <string name="lyre_lyrics_romanize">Mashairi kwa herufi za Kilatini</string>
     <string name="lyre_lyrics_romanize_hint">Mistari katika maandishi mengine, kama Kibangla au Kijapani, huonyeshwa pia kwa herufi za Kilatini</string>
     <string name="lyre_profile">Wasifu</string>
+    <string name="lyre_help">Usaidizi</string>
+    <string name="lyre_spotify_import">Leta kutoka Spotify</string>
+    <string name="lyre_spotify_intro">Bandika kiungo cha orodha ya kucheza au albamu ya umma ya Spotify. Lyre hutafuta kila wimbo kwenye YouTube Music na kuzihifadhi kama orodha ya kucheza ya faragha kwenye akaunti yako.</string>
+    <string name="lyre_spotify_link">Kiungo cha Spotify</string>
+    <string name="lyre_spotify_find">Tafuta nyimbo</string>
+    <string name="lyre_spotify_reading">Inasoma kutoka Spotify…</string>
+    <string name="lyre_spotify_matching">Inatafuta nyimbo kwenye YouTube Music: %1$d kati ya %2$d</string>
+    <string name="lyre_spotify_summary">Zimepatikana: %1$d · Kagua: %2$d · Hazikupatikana: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify hutoa nyimbo 100 za kwanza tu za orodha ya kucheza, kwa hivyo orodha ndefu zaidi husimama hapo.</string>
+    <string name="lyre_spotify_name">Jina la orodha ya kucheza</string>
+    <string name="lyre_spotify_saving">Inahifadhi kwenye YouTube Music…</string>
+    <string name="lyre_spotify_saved">Imehifadhiwa kwenye maktaba yako ya YouTube Music kama “%1$s”.</string>
+    <string name="lyre_spotify_open">Fungua orodha ya kucheza</string>
+    <string name="lyre_spotify_another">Leta nyingine</string>
+    <string name="lyre_spotify_check">Kagua huu</string>
+    <string name="lyre_spotify_missing">Haukupatikana kwenye YouTube Music</string>
+    <string name="lyre_spotify_pick">Chagua wimbo sahihi</string>
+    <string name="lyre_spotify_leave_out">Acha nje</string>
+    <string name="lyre_spotify_not_link">Hicho si kiungo cha orodha ya kucheza au albamu ya Spotify.</string>
+    <string name="lyre_spotify_nothing">Spotify haikutoa wimbo wowote kutoka orodha hii. Hakikisha orodha ya kucheza ni ya umma.</string>
+    <string name="lyre_spotify_help">Lyre husoma orodha kutoka ukurasa wa umma wa Spotify, hutafuta kila wimbo kwenye YouTube Music na kuzihifadhi kama orodha ya kucheza ya faragha kwenye akaunti yako. Huhitaji akaunti ya Spotify.\n\n• Nyimbo 100 za kwanza tu: ukurasa wa umma wa Spotify husimama hapo.\n• Orodha za kucheza na albamu za umma tu; si orodha za faragha, Nyimbo Ulizopenda au podikasti.\n• Wimbo unaweza kulingana na toleo lisilo sahihi, kama rekodi ya moja kwa moja au cover. Angalia zilizowekwa alama “Kagua huu”, na ugonge wimbo wowote ili kuchagua mwingine.\n• Nyimbo ambazo hazipo kwenye YouTube Music huachwa nje.\n\nKidokezo: kwa orodha ndefu au maktaba nzima, YouTube Music ina chaguo lake la kuleta kwenye mipangilio ya programu yake.</string>
 </resources>

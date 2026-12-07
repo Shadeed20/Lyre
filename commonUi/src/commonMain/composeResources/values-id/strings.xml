@@ -699,4 +699,25 @@
     <string name="lyre_lyrics_romanize">Lirik dalam huruf Latin</string>
     <string name="lyre_lyrics_romanize_hint">Baris dalam aksara lain, seperti Bangla atau Jepang, juga ditampilkan dalam huruf Latin</string>
     <string name="lyre_profile">Profil</string>
+    <string name="lyre_help">Bantuan</string>
+    <string name="lyre_spotify_import">Impor dari Spotify</string>
+    <string name="lyre_spotify_intro">Tempel link ke playlist atau album publik Spotify. Lyre mencari setiap lagu di YouTube Music dan menyimpannya sebagai playlist pribadi di akun Anda.</string>
+    <string name="lyre_spotify_link">Link Spotify</string>
+    <string name="lyre_spotify_find">Cari lagu</string>
+    <string name="lyre_spotify_reading">Membaca dari Spotify…</string>
+    <string name="lyre_spotify_matching">Mencari lagu di YouTube Music: %1$d dari %2$d</string>
+    <string name="lyre_spotify_summary">Ditemukan: %1$d · Periksa: %2$d · Tidak ditemukan: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify hanya membagikan 100 lagu pertama dari sebuah playlist, jadi playlist yang lebih panjang berhenti di situ.</string>
+    <string name="lyre_spotify_name">Nama playlist</string>
+    <string name="lyre_spotify_saving">Menyimpan ke YouTube Music…</string>
+    <string name="lyre_spotify_saved">Disimpan ke koleksi YouTube Music Anda sebagai “%1$s”.</string>
+    <string name="lyre_spotify_open">Buka playlist</string>
+    <string name="lyre_spotify_another">Impor yang lain</string>
+    <string name="lyre_spotify_check">Periksa yang ini</string>
+    <string name="lyre_spotify_missing">Tidak ditemukan di YouTube Music</string>
+    <string name="lyre_spotify_pick">Pilih lagu yang benar</string>
+    <string name="lyre_spotify_leave_out">Jangan sertakan</string>
+    <string name="lyre_spotify_not_link">Itu bukan link ke playlist atau album Spotify.</string>
+    <string name="lyre_spotify_nothing">Spotify tidak membagikan satu lagu pun dari daftar ini. Pastikan playlist-nya publik.</string>
+    <string name="lyre_spotify_help">Lyre membaca daftar dari halaman publik Spotify, mencari setiap lagu di YouTube Music, dan menyimpannya sebagai playlist pribadi di akun Anda. Tidak perlu akun Spotify.\n\n• Hanya 100 lagu pertama: halaman publik Spotify berhenti di situ.\n• Hanya playlist dan album publik; bukan playlist pribadi, Lagu yang Disukai, atau podcast.\n• Sebuah lagu bisa cocok dengan versi yang salah, misalnya rekaman live atau cover. Lihat lagu yang bertanda “Periksa yang ini”, dan ketuk lagu mana pun untuk memilih yang lain.\n• Lagu yang tidak ada di YouTube Music tidak disertakan.\n\nTips: untuk playlist panjang atau seluruh koleksi, YouTube Music punya opsi impor sendiri di setelan aplikasinya.</string>
 </resources>

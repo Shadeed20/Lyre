@@ -712,4 +712,25 @@
     <string name="lyre_lyrics_romanize">Sözlər latın hərfləri ilə</string>
     <string name="lyre_lyrics_romanize_hint">Benqal və ya yapon kimi başqa yazılardakı sətirlər latın hərfləri ilə də göstərilir</string>
     <string name="lyre_profile">Profil</string>
+    <string name="lyre_help">Kömək</string>
+    <string name="lyre_spotify_import">Spotify-dan idxal et</string>
+    <string name="lyre_spotify_intro">İctimai Spotify pleylistinə və ya albomuna keçid yapışdırın. Lyre hər mahnını YouTube Music-də tapır və onları hesabınızda şəxsi pleylist kimi saxlayır.</string>
+    <string name="lyre_spotify_link">Spotify keçidi</string>
+    <string name="lyre_spotify_find">Mahnıları tap</string>
+    <string name="lyre_spotify_reading">Spotify-dan oxunur…</string>
+    <string name="lyre_spotify_matching">Mahnılar YouTube Music-də axtarılır: %1$d / %2$d</string>
+    <string name="lyre_spotify_summary">Tapıldı: %1$d · Yoxlayın: %2$d · Tapılmadı: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify pleylistin yalnız ilk 100 mahnısını paylaşır, ona görə daha uzun pleylist orada dayanır.</string>
+    <string name="lyre_spotify_name">Pleylistin adı</string>
+    <string name="lyre_spotify_saving">YouTube Music-də saxlanılır…</string>
+    <string name="lyre_spotify_saved">YouTube Music kitabxananızda “%1$s” adı ilə saxlanıldı.</string>
+    <string name="lyre_spotify_open">Pleylisti aç</string>
+    <string name="lyre_spotify_another">Başqasını idxal et</string>
+    <string name="lyre_spotify_check">Bunu yoxlayın</string>
+    <string name="lyre_spotify_missing">YouTube Music-də tapılmadı</string>
+    <string name="lyre_spotify_pick">Düzgün mahnını seçin</string>
+    <string name="lyre_spotify_leave_out">Çıxar</string>
+    <string name="lyre_spotify_not_link">Bu, Spotify pleylistinə və ya albomuna keçid deyil.</string>
+    <string name="lyre_spotify_nothing">Spotify bu siyahıdan heç bir mahnı paylaşmadı. Pleylistin ictimai olduğunu yoxlayın.</string>
+    <string name="lyre_spotify_help">Lyre siyahını Spotify-ın ictimai səhifəsindən oxuyur, hər mahnını YouTube Music-də tapır və onları hesabınızda şəxsi pleylist kimi saxlayır. Spotify hesabı lazım deyil.\n\n• Yalnız ilk 100 mahnı: Spotify-ın ictimai səhifəsi orada dayanır.\n• Yalnız ictimai pleylistlər və albomlar; şəxsi pleylistlər, bəyənilən mahnılar və podkastlar yox.\n• Mahnı səhv versiyaya, məsələn canlı ifaya və ya koverə uyğun gələ bilər. “Bunu yoxlayın” ilə işarələnənlərə baxın və başqasını seçmək üçün istənilən mahnıya toxunun.\n• YouTube Music-də olmayan mahnılar çıxarılır.\n\nMəsləhət: uzun pleylistlər və ya bütöv kitabxana üçün YouTube Music-in tətbiq ayarlarında öz idxal seçimi var.</string>
 </resources>

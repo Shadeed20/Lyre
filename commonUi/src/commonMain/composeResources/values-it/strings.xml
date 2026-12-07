@@ -725,4 +725,25 @@
     <string name="lyre_lyrics_romanize">Testo in caratteri latini</string>
     <string name="lyre_lyrics_romanize_hint">Le righe in altre scritture, come bengalese o giapponese, appaiono anche in caratteri latini</string>
     <string name="lyre_profile">Profilo</string>
+    <string name="lyre_help">Guida</string>
+    <string name="lyre_spotify_import">Importa da Spotify</string>
+    <string name="lyre_spotify_intro">Incolla il link di una playlist o di un album pubblico di Spotify. Lyre trova ogni brano su YouTube Music e li salva come playlist privata nel tuo account.</string>
+    <string name="lyre_spotify_link">Link di Spotify</string>
+    <string name="lyre_spotify_find">Trova i brani</string>
+    <string name="lyre_spotify_reading">Lettura da Spotify…</string>
+    <string name="lyre_spotify_matching">Ricerca dei brani su YouTube Music: %1$d di %2$d</string>
+    <string name="lyre_spotify_summary">Trovati: %1$d · Da controllare: %2$d · Non trovati: %3$d</string>
+    <string name="lyre_spotify_first_100">Spotify condivide solo i primi 100 brani di una playlist, quindi quelle più lunghe si fermano lì.</string>
+    <string name="lyre_spotify_name">Nome della playlist</string>
+    <string name="lyre_spotify_saving">Salvataggio su YouTube Music…</string>
+    <string name="lyre_spotify_saved">Salvata nella tua raccolta di YouTube Music come “%1$s”.</string>
+    <string name="lyre_spotify_open">Apri la playlist</string>
+    <string name="lyre_spotify_another">Importane un'altra</string>
+    <string name="lyre_spotify_check">Controlla questo</string>
+    <string name="lyre_spotify_missing">Non trovato su YouTube Music</string>
+    <string name="lyre_spotify_pick">Scegli il brano giusto</string>
+    <string name="lyre_spotify_leave_out">Escludi</string>
+    <string name="lyre_spotify_not_link">Questo non è un link a una playlist o a un album di Spotify.</string>
+    <string name="lyre_spotify_nothing">Spotify non ha condiviso nessun brano di questo elenco. Controlla che la playlist sia pubblica.</string>
+    <string name="lyre_spotify_help">Lyre legge l'elenco dalla pagina pubblica di Spotify, trova ogni brano su YouTube Music e li salva come playlist privata nel tuo account. Non serve un account Spotify.\n\n• Solo i primi 100 brani: la pagina pubblica di Spotify si ferma lì.\n• Solo playlist e album pubblici; non playlist private, brani che ti piacciono o podcast.\n• Un brano può corrispondere alla versione sbagliata, come un live o una cover. Guarda quelli segnati con “Controlla questo” e tocca un brano qualsiasi per sceglierne un altro.\n• I brani che non sono su YouTube Music vengono esclusi.\n\nSuggerimento: per playlist lunghe o un'intera raccolta, YouTube Music ha una sua opzione di importazione nelle impostazioni della sua app.</string>
 </resources>
