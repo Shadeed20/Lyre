@@ -716,4 +716,12 @@
     <string name="downloads_cancel_selected_keep">Задржи</string>
     <string name="data_dir_unusable">YMusic не може да отвори своју фасциклу са подацима, %1$s. Проверите да ли је то фасцикла у коју можете да уписујете, па поново отворите YMusic. (%2$s)</string>
     <string name="settings_fork_credit">Форк апликације %1$s, ажурира %2$s</string>
+    <string name="lyre_liked_music">Музика која вам се свиђа</string>
+    <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">Преведи текст песме</string>
+    <string name="lyre_lyrics_translate_hint">Приказује превод испод сваког реда, из Google преводиоца</string>
+    <string name="lyre_lyrics_translate_to">Преведи на</string>
+    <string name="lyre_lyrics_app_language">Језик апликације</string>
+    <string name="lyre_lyrics_romanize">Текст латиничним словима</string>
+    <string name="lyre_lyrics_romanize_hint">Редови на другим писмима, као што су бенгалски или јапански, приказују се и латиничним словима</string>
 </resources>

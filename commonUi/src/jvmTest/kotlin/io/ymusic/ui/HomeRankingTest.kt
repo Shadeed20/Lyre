@@ -41,8 +41,8 @@ class HomeRankingTest {
         try {
             runComposeUiTest {
                 val graph = AppGraph(settings = InMemorySettingsStore(), engines = engines, player = StubPlayer(), playerSurface = {})
-                setContent { App(graph) }
-                onNodeWithActionLabel("Home").performClick()
+                setContent { App(graph, androidx.compose.runtime.remember { androidx.compose.runtime.mutableStateOf(AppSection.Discover) }) }
+                onDiscoverTab("Home").performClick()
 
                 waitUntilAtLeastOneExists(hasText("Mock Text 010", substring = true), 20_000)
                 val mix = onNodeWithText("Mock Text 036", substring = true).fetchSemanticsNode()

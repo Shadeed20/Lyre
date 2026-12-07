@@ -703,4 +703,12 @@
     <string name="downloads_cancel_selected_keep">Saxla</string>
     <string name="data_dir_unusable">YMusic məlumat qovluğunu (%1$s) aça bilmir. Bunun yaza biləcəyiniz qovluq olduğuna əmin olun, sonra YMusic-i yenidən açın. (%2$s)</string>
     <string name="settings_fork_credit">%1$s tətbiqinin forku, yeniləyən: %2$s</string>
+    <string name="lyre_liked_music">Bəyənilən musiqi</string>
+    <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">Mahnı sözlərini tərcümə et</string>
+    <string name="lyre_lyrics_translate_hint">Hər sətrin altında Google Translate-dən tərcümə göstərir</string>
+    <string name="lyre_lyrics_translate_to">Bu dilə tərcümə et</string>
+    <string name="lyre_lyrics_app_language">Tətbiq dili</string>
+    <string name="lyre_lyrics_romanize">Sözlər latın hərfləri ilə</string>
+    <string name="lyre_lyrics_romanize_hint">Benqal və ya yapon kimi başqa yazılardakı sətirlər latın hərfləri ilə də göstərilir</string>
 </resources>

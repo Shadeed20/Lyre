@@ -110,6 +110,7 @@ import io.ymusic.ui.loaderYoutubeArt
 import io.ymusic.ui.lyrics.LrcLibProvider
 import io.ymusic.ui.lyrics.LyricsService
 import io.ymusic.ui.lyrics.LyricsStore
+import io.ymusic.ui.lyrics.LyricsTranslator
 import io.ymusic.ui.lyrics.YtMusicLyricsProvider
 import io.ymusic.ui.mediaStoreArtFetcher
 import io.ymusic.ui.playhistory.PlayHistoryStore
@@ -1080,6 +1081,7 @@ class YMusicApplication : Application() {
             embedded = tags?.let { getter ->
                 { uri -> getter.getMetadata(Uri.parse(uri)).container.metadataMap.lyrics.values.firstOrNull { !it.isNullOrBlank() } }
             },
+            translator = LyricsTranslator(client, FileSystem.SYSTEM, File(filesDir, "lyrics/extras").toOkioPath(), rootLogger),
             logger = rootLogger,
         )
     }

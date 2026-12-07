@@ -729,4 +729,12 @@
     <string name="downloads_cancel_selected_keep">Оставить</string>
     <string name="data_dir_unusable">YMusic не удаётся открыть папку с данными %1$s. Убедитесь, что это папка, в которую можно записывать, и снова откройте YMusic. (%2$s)</string>
     <string name="settings_fork_credit">Форк %1$s, обновляет %2$s</string>
+    <string name="lyre_liked_music">Понравившаяся музыка</string>
+    <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">Переводить текст песен</string>
+    <string name="lyre_lyrics_translate_hint">Показывает перевод под каждой строкой из Google Переводчика</string>
+    <string name="lyre_lyrics_translate_to">Язык перевода</string>
+    <string name="lyre_lyrics_app_language">Язык приложения</string>
+    <string name="lyre_lyrics_romanize">Текст латиницей</string>
+    <string name="lyre_lyrics_romanize_hint">Строки на других письменностях, например на бенгальском или японском, также показываются латиницей</string>
 </resources>

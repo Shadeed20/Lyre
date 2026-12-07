@@ -703,4 +703,12 @@
     <string name="downloads_cancel_selected_keep">Պահել</string>
     <string name="data_dir_unusable">YMusic-ը չի կարող բացել իր տվյալների պանակը՝ %1$s։ Համոզվեք, որ այն պանակ է, որտեղ կարող եք գրել, ապա նորից բացեք YMusic-ը։ (%2$s)</string>
     <string name="settings_fork_credit">%1$s-ի ճյուղավորում, թարմացնում է %2$s</string>
+    <string name="lyre_liked_music">Հավանած երաժշտություն</string>
+    <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">Թարգմանել երգի բառերը</string>
+    <string name="lyre_lyrics_translate_hint">Յուրաքանչյուր տողի տակ ցույց է տալիս թարգմանություն Google Translate-ից</string>
+    <string name="lyre_lyrics_translate_to">Թարգմանել</string>
+    <string name="lyre_lyrics_app_language">Հավելվածի լեզուն</string>
+    <string name="lyre_lyrics_romanize">Բառերը լատինատառ</string>
+    <string name="lyre_lyrics_romanize_hint">Այլ գրերով տողերը, օրինակ՝ բենգալերեն կամ ճապոներեն, ցույց են տրվում նաև լատինատառ</string>
 </resources>

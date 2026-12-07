@@ -703,4 +703,12 @@
     <string name="downloads_cancel_selected_keep">Jäta alles</string>
     <string name="data_dir_unusable">YMusic ei saa avada oma andmekausta %1$s. Veendu, et see on kaust, kuhu saad kirjutada, ja ava YMusic uuesti. (%2$s)</string>
     <string name="settings_fork_credit">Rakenduse %1$s haru, uuendab %2$s</string>
+    <string name="lyre_liked_music">Meeldinud muusika</string>
+    <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">Tõlgi laulusõnad</string>
+    <string name="lyre_lyrics_translate_hint">Näitab iga rea all tõlget Google'i tõlkest</string>
+    <string name="lyre_lyrics_translate_to">Tõlgi keelde</string>
+    <string name="lyre_lyrics_app_language">Rakenduse keel</string>
+    <string name="lyre_lyrics_romanize">Laulusõnad ladina tähtedes</string>
+    <string name="lyre_lyrics_romanize_hint">Muus kirjas read, näiteks bengali või jaapani keeles, näidatakse ka ladina tähtedes</string>
 </resources>

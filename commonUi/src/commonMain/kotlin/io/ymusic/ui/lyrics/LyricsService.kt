@@ -22,6 +22,8 @@ class LyricsService(
     private val store: LyricsStore,
     /** The lyrics text embedded in a local file, or null. */
     private val embedded: (suspend (uri: String) -> String?)? = null,
+    /** Translations and readings under the lines; null where the shell offers none. */
+    val translator: LyricsTranslator? = null,
     logger: Logger? = null,
 ) {
     private val log = logger?.fork("lyrics")

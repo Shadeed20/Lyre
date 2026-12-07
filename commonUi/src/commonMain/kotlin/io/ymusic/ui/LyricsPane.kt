@@ -41,6 +41,7 @@ import androidx.compose.material.icons.filled.Remove
 import androidx.compose.material.icons.outlined.Lyrics
 import androidx.compose.material.icons.outlined.Search
 import androidx.compose.material.icons.outlined.Timer
+import androidx.compose.material.icons.outlined.Translate
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.FilledTonalIconButton
@@ -72,6 +73,7 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.style.TextAlign
@@ -84,15 +86,22 @@ import io.ymusic.player.PlayableItem
 import io.ymusic.player.Player
 import io.ymusic.player.isEnded
 import io.ymusic.player.isPlaying
+import io.ymusic.settings.AppSettings
+import io.ymusic.settings.SettingsStore
+import io.ymusic.settings.flow
+import io.ymusic.settings.put
 import io.ymusic.ui.lyrics.Lyrics
 import io.ymusic.ui.lyrics.LyricsCandidate
+import io.ymusic.ui.lyrics.LyricsExtras
 import io.ymusic.ui.lyrics.LyricsQuery
 import io.ymusic.ui.lyrics.LyricsService
 import io.ymusic.ui.lyrics.SongTitle
+import io.ymusic.ui.lyrics.hasNonLatinLetters
 import io.ymusic.ui.lyrics.lyricsQuery
 import io.ymusic.ui.resources.Res
 import io.ymusic.ui.resources.cd_scroll_to_now_playing
 import io.ymusic.ui.resources.dialog_cancel
+import io.ymusic.ui.resources.lyre_lyrics_translate
 import io.ymusic.ui.resources.lyrics_not_found
 import io.ymusic.ui.resources.lyrics_not_synced
 import io.ymusic.ui.resources.lyrics_source
@@ -163,7 +172,13 @@ private const val DURATION_WAIT_MS = 3_000L
 
 /** The lyrics of what is playing, filling [modifier]. */
 @Composable
-internal fun LyricsPane(service: LyricsService, player: Player, modifier: Modifier = Modifier, textSize: LyricsTextSize = LyricsTextSize.Large) {
+internal fun LyricsPane(
+    service: LyricsService,
+    player: Player,
+    settings: SettingsStore,
+    modifier: Modifier = Modifier,
+    textSize: LyricsTextSize = LyricsTextSize.Large,
+) {
     val state by rememberLyrics(service, player)
     var searching by remember { mutableStateOf<LyricsQuery?>(null) }
     val status by player.status.collectAsStateWithLifecycle()
@@ -177,7 +192,7 @@ internal fun LyricsPane(service: LyricsService, player: Player, modifier: Modifi
                 stringResource(Res.string.menu_search_lyrics),
             ) { searching = ui.query }
             is LyricsUi.Failed -> LyricsMessage(errorText(ui.code).resolve(), stringResource(Res.string.retry), onAction = ui.retry)
-            is LyricsUi.Found -> FoundLyrics(service, player, ui, textSize, onSearch = { searching = ui.query })
+            is LyricsUi.Found -> FoundLyrics(service, player, settings, ui, textSize, onSearch = { searching = ui.query })
         }
     }
     searching?.let { query -> LyricsSearchDialog(service, query) { searching = null } }
@@ -211,8 +226,17 @@ private fun LyricsMessage(text: String, action: String? = null, onAction: () -> 
 }
 
 @Composable
-private fun FoundLyrics(service: LyricsService, player: Player, ui: LyricsUi.Found, textSize: LyricsTextSize, onSearch: () -> Unit) {
+private fun FoundLyrics(
+    service: LyricsService,
+    player: Player,
+    settings: SettingsStore,
+    ui: LyricsUi.Found,
+    textSize: LyricsTextSize,
+    onSearch: () -> Unit,
+) {
     val scope = rememberCoroutineScope()
+    val extras by rememberLyricsExtras(service, settings, ui)
+    val translating by remember(settings) { settings.flow(AppSettings.lyricsTranslate) }.collectAsStateWithLifecycle()
     var offsetMs by remember(ui) { mutableStateOf(ui.lyrics.offsetMs) }
     var timing by remember(ui) { mutableStateOf(false) }
     val lyrics = remember(ui, offsetMs) { ui.lyrics.copy(offsetMs = offsetMs) }
@@ -220,9 +244,9 @@ private fun FoundLyrics(service: LyricsService, player: Player, ui: LyricsUi.Fou
         BoxWithConstraints(Modifier.weight(1f).fillMaxWidth()) {
             // Blank ends let the first and the last line reach the reading position.
             if (lyrics.synced) {
-                SyncedLyrics(player, lyrics, textSize, maxHeight)
+                SyncedLyrics(player, lyrics, extras, textSize, maxHeight)
             } else {
-                PlainLyrics(lyrics, textSize)
+                PlainLyrics(lyrics, extras, textSize)
             }
         }
         if (timing) {
@@ -235,13 +259,20 @@ private fun FoundLyrics(service: LyricsService, player: Player, ui: LyricsUi.Fou
                 },
             )
         } else {
-            LyricsFooter(lyrics, onTiming = { timing = true }, onSearch = onSearch)
+            LyricsFooter(
+                lyrics,
+                translating = translating.takeIf { service.translator != null },
+                onTranslate = { scope.launch { settings.put(AppSettings.lyricsTranslate, !translating) } },
+                onTiming = { timing = true },
+                onSearch = onSearch,
+            )
         }
     }
 }
 
+/** [translating]: null where lyrics can't be translated (no translator). */
 @Composable
-private fun LyricsFooter(lyrics: Lyrics, onTiming: () -> Unit, onSearch: () -> Unit) {
+private fun LyricsFooter(lyrics: Lyrics, translating: Boolean?, onTranslate: () -> Unit, onTiming: () -> Unit, onSearch: () -> Unit) {
     Row(
         Modifier.fillMaxWidth().padding(start = DesignSpacing.Space24, end = DesignSpacing.Space16),
         verticalAlignment = Alignment.CenterVertically,
@@ -256,6 +287,16 @@ private fun LyricsFooter(lyrics: Lyrics, onTiming: () -> Unit, onSearch: () -> U
             overflow = TextOverflow.Ellipsis,
             modifier = Modifier.weight(1f),
         )
+        if (translating != null) {
+            ActionIcon(
+                Icons.Outlined.Translate,
+                stringResource(Res.string.lyre_lyrics_translate),
+                modifier = Modifier.semantics { selected = translating },
+                iconSize = 20.dp,
+                tint = if (translating) DesignColors.Accent else DesignColors.InkMuted,
+                onClick = onTranslate,
+            )
+        }
         if (lyrics.synced) {
             ActionIcon(Icons.Outlined.Timer, stringResource(Res.string.lyrics_timing), iconSize = 20.dp, onClick = onTiming)
         }
@@ -326,7 +367,7 @@ private fun rememberCurrentLine(player: Player, lyrics: Lyrics): State<Int> {
 private const val TICK_MS = 250L
 
 @Composable
-private fun SyncedLyrics(player: Player, lyrics: Lyrics, textSize: LyricsTextSize, height: Dp) {
+private fun SyncedLyrics(player: Player, lyrics: Lyrics, extras: LyricsExtras?, textSize: LyricsTextSize, height: Dp) {
     val listState = rememberLazyListState(initialFirstVisibleItemIndex = 0)
     val current by rememberCurrentLine(player, lyrics)
     var following by remember(lyrics.lines) { mutableStateOf(true) }
@@ -355,7 +396,14 @@ private fun SyncedLyrics(player: Player, lyrics: Lyrics, textSize: LyricsTextSiz
                 if (line.text.isBlank()) {
                     BreakLine(active = index == current)
                 } else {
-                    SyncedLine(line.text, textSize, position = index.compareTo(current), onClick = seek)
+                    SyncedLine(
+                        line.text,
+                        extras?.romanized?.getOrNull(index),
+                        extras?.translations?.getOrNull(index),
+                        textSize,
+                        position = index.compareTo(current),
+                        onClick = seek,
+                    )
                 }
             }
         }
@@ -395,21 +443,13 @@ private const val FAR_LINES = 12
 
 /** [position]: negative once sung, 0 while sung, positive to come. */
 @Composable
-private fun SyncedLine(text: String, size: LyricsTextSize, position: Int, onClick: () -> Unit) {
+private fun SyncedLine(text: String, romanized: String?, translation: String?, size: LyricsTextSize, position: Int, onClick: () -> Unit) {
     val active = position == 0
     val motion = MaterialTheme.motionScheme
     val scale by animateFloatAsState(if (active) 1f else 0.92f, motion.defaultSpatialSpec())
     val alpha by animateFloatAsState(if (active) 1f else if (position > 0) 0.42f else 0.28f, motion.defaultEffectsSpec())
-    Text(
-        text,
-        style = TextStyle(
-            fontSize = size.synced.sp,
-            lineHeight = (size.synced * 1.28f).sp,
-            fontWeight = FontWeight.ExtraBold,
-            letterSpacing = (-0.3).sp,
-            color = DesignColors.InkStrong,
-        ),
-        modifier = Modifier
+    Column(
+        Modifier
             .fillMaxWidth()
             .padding(horizontal = DesignSpacing.Space8)
             .clip(LyricLineShape)
@@ -422,7 +462,76 @@ private fun SyncedLine(text: String, size: LyricsTextSize, position: Int, onClic
                 this.alpha = alpha
                 transformOrigin = TransformOrigin(0f, 0.5f)
             },
-    )
+    ) {
+        Text(
+            text,
+            style = TextStyle(
+                fontSize = size.synced.sp,
+                lineHeight = (size.synced * 1.28f).sp,
+                fontWeight = FontWeight.ExtraBold,
+                letterSpacing = (-0.3).sp,
+                color = DesignColors.InkStrong,
+            ),
+        )
+        LineExtras(romanized, translation, size.synced * ExtrasScale)
+    }
+}
+
+/** A line's reading and translation, smaller and dimmer under it. */
+@Composable
+private fun LineExtras(romanized: String?, translation: String?, fontSize: Float) {
+    romanized?.let {
+        Text(
+            it,
+            style = TextStyle(fontSize = fontSize.sp, lineHeight = (fontSize * 1.3f).sp, fontWeight = FontWeight.SemiBold, color = DesignColors.InkSecondary),
+            modifier = Modifier.padding(top = DesignSpacing.Space4),
+        )
+    }
+    translation?.let {
+        Text(
+            it,
+            style = TextStyle(
+                fontSize = fontSize.sp,
+                lineHeight = (fontSize * 1.3f).sp,
+                fontWeight = FontWeight.Medium,
+                fontStyle = FontStyle.Italic,
+                color = DesignColors.InkSecondary,
+            ),
+            modifier = Modifier.padding(top = DesignSpacing.Space4),
+        )
+    }
+}
+
+/** Reading and translation size, against the line's own. */
+private const val ExtrasScale = 0.6f
+private const val PlainExtrasScale = 0.8f
+
+/**
+ * The current lyrics' translation and reading, as the settings ask. Null while loading, when both are off, when
+ * Google can't be reached, or for a song in Latin letters with translation off (nothing to ask then).
+ */
+@Composable
+private fun rememberLyricsExtras(service: LyricsService, settings: SettingsStore, ui: LyricsUi.Found): State<LyricsExtras?> {
+    val translate by remember(settings) { settings.flow(AppSettings.lyricsTranslate) }.collectAsStateWithLifecycle()
+    val romanize by remember(settings) { settings.flow(AppSettings.lyricsRomanize) }.collectAsStateWithLifecycle()
+    val chosen by remember(settings) { settings.flow(AppSettings.lyricsTranslateTo) }.collectAsStateWithLifecycle()
+    val appLanguage by remember(settings) { settings.flow(AppSettings.uiLanguage) }.collectAsStateWithLifecycle()
+    val target = translationTarget(chosen.ifBlank { appLanguage.ifBlank { defaultUiLanguageTag() } })
+    return produceState<LyricsExtras?>(null, service, ui, translate, romanize, target) {
+        value = null
+        val translator = service.translator ?: return@produceState
+        val foreign = ui.lyrics.lines.any { hasNonLatinLetters(it.text) }
+        if (!translate && !(romanize && foreign)) return@produceState
+        value = runSuspendCatching { translator.extras(ui.query.key, ui.lyrics, target, romanize) }
+            .getOrNull()
+            ?.let { found -> if (translate) found else found.copy(translations = List(found.translations.size) { null }) }
+    }
+}
+
+/** Google Translate's name for an app language, where the two differ. */
+private fun translationTarget(tag: String): String = when (tag) {
+    "fil" -> "tl"
+    else -> tag
 }
 
 private val LyricLineShape = RoundedCornerShape(16.dp)
@@ -453,22 +562,24 @@ private fun BreakLine(active: Boolean) {
 }
 
 @Composable
-private fun PlainLyrics(lyrics: Lyrics, textSize: LyricsTextSize) {
+private fun PlainLyrics(lyrics: Lyrics, extras: LyricsExtras?, textSize: LyricsTextSize) {
     LazyColumn(
         contentPadding = PaddingValues(horizontal = DesignSpacing.Space24, vertical = DesignSpacing.Space24),
         modifier = Modifier.fillMaxSize().fadingEdges(),
     ) {
-        itemsIndexed(lyrics.lines) { _, line ->
-            Text(
-                line.text,
-                style = TextStyle(
-                    fontSize = textSize.plain.sp,
-                    lineHeight = (textSize.plain * 1.5f).sp,
-                    fontWeight = FontWeight.SemiBold,
-                    color = DesignColors.Ink,
-                ),
-                modifier = Modifier.fillMaxWidth().padding(vertical = DesignSpacing.Space4),
-            )
+        itemsIndexed(lyrics.lines) { index, line ->
+            Column(Modifier.fillMaxWidth().padding(vertical = DesignSpacing.Space4)) {
+                Text(
+                    line.text,
+                    style = TextStyle(
+                        fontSize = textSize.plain.sp,
+                        lineHeight = (textSize.plain * 1.5f).sp,
+                        fontWeight = FontWeight.SemiBold,
+                        color = DesignColors.Ink,
+                    ),
+                )
+                LineExtras(extras?.romanized?.getOrNull(index), extras?.translations?.getOrNull(index), textSize.plain * PlainExtrasScale)
+            }
         }
     }
 }

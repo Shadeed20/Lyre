@@ -716,4 +716,12 @@
     <string name="downloads_cancel_selected_keep">להשאיר</string>
     <string name="data_dir_unusable">YMusic לא יכולה לפתוח את תיקיית הנתונים שלה, %1$s. ודא שזו תיקייה שאפשר לכתוב בה, ואז פתח שוב את YMusic. (%2$s)</string>
     <string name="settings_fork_credit">פיצול של %1$s, מתעדכן על ידי %2$s</string>
+    <string name="lyre_liked_music">מוזיקה שאהבתי</string>
+    <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">תרגום מילות השיר</string>
+    <string name="lyre_lyrics_translate_hint">מציג תרגום מתחת לכל שורה, מ-Google Translate</string>
+    <string name="lyre_lyrics_translate_to">תרגום ל</string>
+    <string name="lyre_lyrics_app_language">שפת האפליקציה</string>
+    <string name="lyre_lyrics_romanize">מילים באותיות לטיניות</string>
+    <string name="lyre_lyrics_romanize_hint">שורות בכתבים אחרים, כמו בנגלית או יפנית, מוצגות גם באותיות לטיניות</string>
 </resources>

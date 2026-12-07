@@ -703,4 +703,12 @@
     <string name="downloads_cancel_selected_keep">राख्नुहोस्</string>
     <string name="data_dir_unusable">YMusic ले आफ्नो डेटा फोल्डर, %1$s, खोल्न सक्दैन। यो तपाईंले लेख्न सक्ने फोल्डर हो भनी सुनिश्चित गर्नुहोस्, त्यसपछि YMusic फेरि खोल्नुहोस्। (%2$s)</string>
     <string name="settings_fork_credit">%1$s को फोर्क, %2$s द्वारा अपडेट गरिएको</string>
+    <string name="lyre_liked_music">मन परेको सङ्गीत</string>
+    <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">गीतका शब्द अनुवाद गर्नुहोस्</string>
+    <string name="lyre_lyrics_translate_hint">हरेक पङ्क्तिमुनि Google Translate बाट अनुवाद देखाउँछ</string>
+    <string name="lyre_lyrics_translate_to">यो भाषामा अनुवाद गर्नुहोस्</string>
+    <string name="lyre_lyrics_app_language">एपको भाषा</string>
+    <string name="lyre_lyrics_romanize">ल्याटिन अक्षरमा शब्द</string>
+    <string name="lyre_lyrics_romanize_hint">बङ्गाली वा जापानीजस्ता अरू लिपिका पङ्क्तिहरू ल्याटिन अक्षरमा पनि देखिन्छन्</string>
 </resources>

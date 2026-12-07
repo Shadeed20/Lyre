@@ -54,9 +54,9 @@ class AppNavigationTest {
         try {
             runComposeUiTest {
                 val graph = AppGraph(settings = InMemorySettingsStore(), engines = engines, player = StubPlayer(), playerSurface = {})
-                setContent { App(graph) }
+                setContent { App(graph, androidx.compose.runtime.remember { androidx.compose.runtime.mutableStateOf(AppSection.Discover) }) }
 
-                onNodeWithActionLabel("Search").performClick()
+                onButtonWithActionLabel("Search").performClick()
                 onNode(hasSetTextAction()).performTextInput("son tung")
                 waitUntilAtLeastOneExists(hasText("son tung mtp"), 20_000)
                 onNodeWithText("son tung mtp").performClick()
@@ -105,10 +105,10 @@ class AppNavigationTest {
         try {
             runComposeUiTest {
                 val graph = AppGraph(settings = InMemorySettingsStore(), engines = engines, player = StubPlayer(), playerSurface = {})
-                setContent { App(graph) }
+                setContent { App(graph, androidx.compose.runtime.remember { androidx.compose.runtime.mutableStateOf(AppSection.Discover) }) }
 
                 // Search → results → a result's detail page.
-                onNodeWithActionLabel("Search").performClick()
+                onButtonWithActionLabel("Search").performClick()
                 onNode(hasSetTextAction()).performTextInput("son tung")
                 waitUntilAtLeastOneExists(hasText("son tung mtp"), 20_000)
                 onNodeWithText("son tung mtp").performClick()
@@ -118,7 +118,7 @@ class AppNavigationTest {
 
                 // The detail bar's search icon raises the EXISTING results layer (SINGLE_TOP):
                 // the submitted query and its loaded results are right there — no blank input.
-                onNodeWithActionLabel("Search").performClick()
+                onButtonWithActionLabel("Search").performClick()
                 waitUntilAtLeastOneExists(hasText("son tung mtp"), 10_000)
                 waitUntilAtLeastOneExists(hasText("Mix - Sơn Tùng M-TP", substring = true), 10_000)
 
@@ -159,7 +159,7 @@ class AppNavigationTest {
                 setContent { App(graph, section) }
 
                 // Discover: search → submitted results.
-                onNodeWithActionLabel("Search").performClick()
+                onButtonWithActionLabel("Search").performClick()
                 onNode(hasSetTextAction()).performTextInput("son tung")
                 waitUntilAtLeastOneExists(hasText("son tung mtp"), 20_000)
                 onNodeWithText("son tung mtp").performClick()
@@ -171,7 +171,7 @@ class AppNavigationTest {
                 section.value = AppSection.Library
                 waitUntilAtLeastOneExists(hasText("Library"), 10_000)
                 onNodeWithText("Mix - Sơn Tùng M-TP", substring = true).assertDoesNotExist()
-                onNodeWithActionLabel("Search").assertDoesNotExist()
+                onButtonWithActionLabel("Search").assertDoesNotExist()
 
                 // → Discover: the section restores its RETAINED stack — the search results are
                 // right there, query and all, not a bare Discover feed.
@@ -205,7 +205,7 @@ class AppNavigationTest {
         try {
             runComposeUiTest {
                 val graph = AppGraph(settings = InMemorySettingsStore(), engines = engines, player = StubPlayer(), playerSurface = {})
-                setContent { App(graph) }
+                setContent { App(graph, androidx.compose.runtime.remember { androidx.compose.runtime.mutableStateOf(AppSection.Discover) }) }
 
                 // Home loads once, then the desktop F5 path (AppGraph.requestRefresh) refetches it.
                 waitUntil(timeoutMillis = 20_000) { browseCalls.get() == 1 }
@@ -266,7 +266,7 @@ class AppNavigationTest {
 
                 // Library's bar has its OWN search (local files, not YouTube).
                 waitUntilAtLeastOneExists(hasText("Folders"), 20_000)
-                onNodeWithActionLabel("Search").performClick()
+                onButtonWithActionLabel("Search").performClick()
                 onNode(hasSetTextAction()).performTextInput("anh")
 
                 // Filter-as-you-type: the matching song, its artist section, and the online CTA.

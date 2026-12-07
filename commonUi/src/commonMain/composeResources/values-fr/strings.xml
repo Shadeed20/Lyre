@@ -716,4 +716,12 @@
     <string name="downloads_cancel_selected_keep">Conserver</string>
     <string name="data_dir_unusable">YMusic ne peut pas ouvrir son dossier de données, %1$s. Vérifiez qu'il s'agit d'un dossier dans lequel vous pouvez écrire, puis rouvrez YMusic. (%2$s)</string>
     <string name="settings_fork_credit">Un fork de %1$s, mis à jour par %2$s</string>
+    <string name="lyre_liked_music">Musique aimée</string>
+    <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">Traduire les paroles</string>
+    <string name="lyre_lyrics_translate_hint">Affiche une traduction sous chaque ligne, avec Google Traduction</string>
+    <string name="lyre_lyrics_translate_to">Traduire en</string>
+    <string name="lyre_lyrics_app_language">Langue de l'application</string>
+    <string name="lyre_lyrics_romanize">Paroles en alphabet latin</string>
+    <string name="lyre_lyrics_romanize_hint">Les lignes dans d'autres écritures, comme le bengali ou le japonais, s'affichent aussi en alphabet latin</string>
 </resources>

@@ -70,8 +70,8 @@ class DeeplinkTest {
         try {
             runComposeUiTest {
                 val graph = AppGraph(settings = InMemorySettingsStore(), engines = engines, player = StubPlayer(), playerSurface = {})
-                setContent { App(graph) }
-                onNodeWithActionLabel("Home").performClick()
+                setContent { App(graph, androidx.compose.runtime.remember { androidx.compose.runtime.mutableStateOf(AppSection.Discover) }) }
+                onDiscoverTab("Home").performClick()
 
                 waitUntilAtLeastOneExists(hasText("Sky Decade"), 20_000)
                 onNodeWithActionLabel("View all").performClick()

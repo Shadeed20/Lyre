@@ -690,4 +690,12 @@
     <string name="downloads_cancel_selected_keep">เก็บไว้</string>
     <string name="data_dir_unusable">YMusic เปิดโฟลเดอร์ข้อมูลของแอป %1$s ไม่ได้ ตรวจสอบว่าเป็นโฟลเดอร์ที่คุณเขียนได้ แล้วเปิด YMusic อีกครั้ง (%2$s)</string>
     <string name="settings_fork_credit">ฟอร์กจาก %1$s อัปเดตโดย %2$s</string>
+    <string name="lyre_liked_music">เพลงที่ชอบ</string>
+    <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">แปลเนื้อเพลง</string>
+    <string name="lyre_lyrics_translate_hint">แสดงคำแปลใต้แต่ละบรรทัดจาก Google แปลภาษา</string>
+    <string name="lyre_lyrics_translate_to">แปลเป็น</string>
+    <string name="lyre_lyrics_app_language">ภาษาของแอป</string>
+    <string name="lyre_lyrics_romanize">เนื้อเพลงเป็นอักษรละติน</string>
+    <string name="lyre_lyrics_romanize_hint">บรรทัดที่เป็นอักษรอื่น เช่น บังกลาหรือญี่ปุ่น จะแสดงเป็นอักษรละตินด้วย</string>
 </resources>

@@ -28,7 +28,6 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.outlined.Chat
 import androidx.compose.material.icons.automirrored.outlined.TrendingUp
-import androidx.compose.material.icons.filled.PlayCircleOutline
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.StarBorder
 import androidx.compose.material.icons.outlined.FavoriteBorder
@@ -123,6 +122,7 @@ import io.ymusic.settings.flow
 import io.ymusic.settings.put
 import io.ymusic.ui.resources.Res
 import io.ymusic.ui.resources.captcha_verify
+import io.ymusic.ui.resources.cd_search
 import io.ymusic.ui.resources.coming_soon
 import io.ymusic.ui.resources.discover_needs_account
 import io.ymusic.ui.resources.discover_no_anonymous_home
@@ -143,7 +143,6 @@ import io.ymusic.ui.resources.section_library
 import io.ymusic.ui.resources.section_play_again
 import io.ymusic.ui.resources.section_settings
 import io.ymusic.ui.resources.section_telegram
-import io.ymusic.ui.resources.section_yt_music
 import io.ymusic.ui.resources.signin_button
 import io.ymusic.ui.resources.tab_account_library
 import io.ymusic.ui.resources.tab_home
@@ -151,6 +150,7 @@ import io.ymusic.ui.resources.tab_music
 import io.ymusic.ui.resources.tab_recommended
 import io.ymusic.ui.resources.tab_top_tracks
 import io.ymusic.ui.resources.yt_playlist_sign_in
+import io.ymusic.ui.resources.ytmusic_tab_home
 import kmpcommon.log.Logger
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.emptyFlow
@@ -168,7 +168,9 @@ import kotlin.math.roundToInt
 /** [key] is what a restart resumes by: fixed, shared with the Rust app, never renamed. */
 enum class AppSection(val key: String, val label: StringResource, val icon: ImageVector, val group: Int) {
     Discover("discover", Res.string.section_discover, Icons.Outlined.OndemandVideo, 0),
-    YtMusic("ytmusic", Res.string.section_yt_music, Icons.Default.PlayCircleOutline, 0),
+    // Lyre: YT Music is the Home tab, and Search is a tab of its own.
+    YtMusic("ytmusic", Res.string.ytmusic_tab_home, Icons.Outlined.Home, 0),
+    Search("search", Res.string.cd_search, Icons.Default.Search, 0),
     Library("library", Res.string.section_library, Icons.Outlined.LibraryMusic, 0),
     PlayAgain("play_again", Res.string.section_play_again, Icons.Outlined.History, 1),
     Downloads("downloads", Res.string.section_downloads, Icons.Outlined.FileDownload, 1),
@@ -208,7 +210,7 @@ private val QueueActions = setOf(LinkAction.QUEUE_NEXT, LinkAction.QUEUE_LAST)
 private val DownloadActions = setOf(LinkAction.DOWNLOAD, LinkAction.DOWNLOAD_M4A, LinkAction.DOWNLOAD_MP3)
 
 /** The sections a restart resumes; anything else (Settings, Downloads, …) resumes the last of these. */
-private val ResumableSections = setOf(AppSection.Discover, AppSection.Library, AppSection.YtMusic)
+private val ResumableSections = setOf(AppSection.YtMusic, AppSection.Library)
 
 /** The sections whose app bar leads to Play again on a phone. */
 private val HistorySections = setOf(AppSection.Discover, AppSection.YtMusic, AppSection.Library)
@@ -217,7 +219,7 @@ private val HistorySections = setOf(AppSection.Discover, AppSection.YtMusic, App
 @Composable
 fun rememberStartSection(graph: AppGraph): androidx.compose.runtime.MutableState<AppSection> = rememberSaveable {
     val saved = graph.settings.flow(AppSettings.lastSection).value
-    mutableStateOf(ResumableSections.firstOrNull { it.key == saved } ?: AppSection.Discover)
+    mutableStateOf(ResumableSections.firstOrNull { it.key == saved } ?: HomeSection)
 }
 
 /** [sectionState] hoisted for tests and for shells that deep-link from platform surfaces (a
@@ -303,6 +305,9 @@ private sealed interface AppLayer {
 
     class MusicBrowse(val session: MusicBrowseSession) : AppLayer
 
+    // Lyre: a YouTube Music feed on its own page (Explore, New releases, Charts, the account library).
+    class MusicFeed(val kind: MusicFeedKind, val session: FeedSession) : AppLayer
+
     /** Download a playlist's videos — shares the playlist page's pager, so it owns nothing to close. */
     class PlaylistDownload(val session: PlaylistDownloadSession) : AppLayer
 
@@ -325,6 +330,7 @@ private val AppLayer.log: kmpcommon.log.Logger?
         is AppLayer.Channel -> session.log
         is AppLayer.Feed -> session.log
         is AppLayer.MusicBrowse -> session.log
+        is AppLayer.MusicFeed -> null
         is AppLayer.LibrarySearch, is AppLayer.Login, is AppLayer.Verify, is AppLayer.PlaylistDownload -> null
     }
 
@@ -594,6 +600,15 @@ private fun AppRoot(
                 else -> layers.add(AppLayer.Search(SearchSession.music(graph, scope)))
             }
         }
+        // Lyre: the Search tab keeps its searches for the app's life; Home's search icon goes there.
+        val searchTab = remember { SearchTabState(graph, scope) }
+        val openSearchTab: () -> Unit = {
+            onSection(AppSection.Search)
+            searchTab.focus()
+        }
+        val openMusicFeed: (MusicFeedKind) -> Unit = { kind ->
+            layers.add(AppLayer.MusicFeed(kind, musicFeedSession(graph, scope, kind, parentLog())))
+        }
         // A playlist's download page, over its pager; null where there is no download service.
         val openPlaylistDownload: ((title: String, pager: Pager) -> Unit)? = graph.downloads?.let {
             { title, pager -> layers.add(AppLayer.PlaylistDownload(PlaylistDownloadSession(title, pager, graph.quickDownload.value))) }
@@ -608,6 +623,7 @@ private fun AppRoot(
                 is AppLayer.Channel -> top.session.close()
                 is AppLayer.Feed -> top.session.close()
                 is AppLayer.MusicBrowse -> top.session.close()
+                is AppLayer.MusicFeed -> top.session.close()
                 is AppLayer.LibrarySearch, is AppLayer.Login, is AppLayer.Verify, is AppLayer.PlaylistDownload -> Unit
             }
             if (top is AppLayer.Login) afterSignIn = null
@@ -683,7 +699,8 @@ private fun AppRoot(
         // alike: YouTube on Discover, music on YT Music, local files on Library, none elsewhere.
         val sectionSearch: (() -> Unit)? = when {
             section == AppSection.Discover -> openSearch
-            section == AppSection.YtMusic -> openMusicSearch
+            section == AppSection.YtMusic -> openSearchTab
+            section == AppSection.Search -> openSearchTab
             section == AppSection.Library && graph.mediaStore != null -> openLibrarySearch
             else -> null
         }
@@ -697,9 +714,15 @@ private fun AppRoot(
             }
         }
         // YT Music keeps its own search; every other section hands voice to Discover's YouTube search.
-        val voiceSearch: () -> Unit = {
+        val voiceSearch: () -> Unit = voiceSearch@{
             graph.pip.nowPlayingOpen.value = false
             nowPlayingPeeking = false
+            // Lyre: voice goes to the Search tab, except from YMusic's YouTube feeds.
+            if (section != AppSection.Discover) {
+                openSearchTab()
+                searchTab.session.voicePending = true
+                return@voiceSearch
+            }
             val target = if (section == AppSection.YtMusic) AppSection.YtMusic else AppSection.Discover
             onSection(target)
             val stack = sectionLayers.getOrPut(target) { mutableStateListOf() }
@@ -875,7 +898,7 @@ private fun AppRoot(
         // root is back left to the OS to exit the app.
         val nestedBack = remember { NestedBackStack() }
         val backEnabled = nowPlayingOpen || layers.isNotEmpty() || nestedBack.active ||
-            section != AppSection.Discover
+            section != HomeSection
         val onBack: () -> Unit = {
             val top = layers.lastOrNull()
             when {
@@ -888,7 +911,8 @@ private fun AppRoot(
                 top is AppLayer.Verify && top.state.canGoBack -> top.state.goBack()
                 layers.isNotEmpty() -> popLayer()
                 nestedBack.active -> nestedBack.back()
-                else -> onSection(AppSection.Discover)
+                section == AppSection.Search && searchTab.back() -> Unit
+                else -> onSection(HomeSection)
             }
         }
         PlatformBackHandler(enabled = backEnabled, onBack = onBack)
@@ -1097,11 +1121,12 @@ private fun AppRoot(
                                     val replacementBar = appBarSlot.replacement
                                     if (layers.isEmpty() && replacementBar != null) {
                                         ElevatedBarColumn { replacementBar() }
-                                    } else if (layers.isEmpty()) {
+                                    } else if (layers.isEmpty() && section != AppSection.Search) {
+                                        // Lyre: the Search tab carries its own search box.
                                         // Library's tab row lives in its own body (it needs the loaded state),
                                         // so the shell bar drops its shadow there and lets that row cast it —
                                         // keeping bar + tabs one continuous elevated surface.
-                                        ElevatedBarColumn(bottomShadow = section != AppSection.Library && section != AppSection.YtMusic) {
+                                        ElevatedBarColumn(bottomShadow = section != AppSection.Library) {
                                             Box(
                                                 Modifier.clipToBounds().layout { measurable, constraints ->
                                                     val placeable = measurable.measure(constraints)
@@ -1123,6 +1148,12 @@ private fun AppRoot(
                                                         null
                                                     },
                                                     onSearch = sectionSearch,
+                                                    // Lyre: Settings has no tab; the gear on Home and Library opens it.
+                                                    onSettings = if (!railWindow && (section == HomeSection || section == AppSection.Library)) {
+                                                        { openSection(AppSection.Settings) }
+                                                    } else {
+                                                        null
+                                                    },
                                                     // Inline tabs sit right after the title, so the slot
                                                     // reserves the widest tab label — the tabs must not
                                                     // shift when switching tabs re-titles the bar.
@@ -1210,6 +1241,19 @@ private fun AppRoot(
                                                 onDownload = openPlaylistDownload,
                                             )
                                         }
+                                        is AppLayer.MusicFeed -> key(top) {
+                                            MusicFeedScreen(
+                                                coordinator,
+                                                top.kind,
+                                                top.session,
+                                                signedIn = signedIn,
+                                                onLogin = openLogin,
+                                                onBack = popLayer,
+                                                onSearch = openSearchTab,
+                                                onOpen = openItem,
+                                                onDeeplink = openDeeplink,
+                                            )
+                                        }
                                         is AppLayer.Login -> key(top) {
                                             YtLoginScreen(
                                                 graph,
@@ -1259,18 +1303,34 @@ private fun AppRoot(
                                                         onSearch = openSearch,
                                                     )
                                                 }
-                                                AppSection.YtMusic -> YtMusicScreen(
+                                                // Lyre: Home, Search and Library are the three tabs; YtMusicScreen stays for merges.
+                                                AppSection.YtMusic -> HomeScreen(
                                                     graph,
                                                     coordinator,
                                                     ytMusicSessions,
                                                     localeEpoch + loginEpoch,
                                                     scope,
-                                                    signedIn = signedIn,
-                                                    onLogin = openLogin,
+                                                    onOpen = openItem,
+                                                    onDeeplink = openDeeplink,
+                                                    onOpenFeed = openMusicFeed,
+                                                )
+                                                AppSection.Search -> SearchTab(
+                                                    graph,
+                                                    coordinator,
+                                                    searchTab,
+                                                    onLeave = { onSection(HomeSection) },
                                                     onOpen = openItem,
                                                     onDeeplink = openDeeplink,
                                                 )
-                                                AppSection.Library -> LibraryScreen(graph, coordinator)
+                                                AppSection.Library -> Column(Modifier.fillMaxSize()) {
+                                                    LibraryShortcuts(
+                                                        graph.guest,
+                                                        onLikedMusic = { title -> if (signedIn) openDeeplink(LikedMusicLink, title) else openLogin() },
+                                                        onOpenFeed = openMusicFeed,
+                                                        onSection = { openSection(it) },
+                                                    )
+                                                    Box(Modifier.weight(1f).fillMaxWidth()) { LibraryScreen(graph, coordinator) }
+                                                }
                                                 AppSection.PlayAgain -> PlayAgainScreen(graph, coordinator)
                                                 AppSection.Downloads -> DownloadsScreen(graph, coordinator)
                                                 AppSection.Settings -> SettingsScreen(

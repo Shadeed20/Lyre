@@ -716,4 +716,12 @@
     <string name="downloads_cancel_selected_keep">Zadrži</string>
     <string name="data_dir_unusable">YMusic ne može otvoriti svoju mapu s podacima, %1$s. Provjerite je li to mapa u koju možete pisati, a zatim ponovno otvorite YMusic. (%2$s)</string>
     <string name="settings_fork_credit">Fork aplikacije %1$s, ažurira %2$s</string>
+    <string name="lyre_liked_music">Glazba koja mi se sviđa</string>
+    <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">Prevedi tekst pjesme</string>
+    <string name="lyre_lyrics_translate_hint">Prikazuje prijevod ispod svakog retka, s Google prevoditelja</string>
+    <string name="lyre_lyrics_translate_to">Prevedi na</string>
+    <string name="lyre_lyrics_app_language">Jezik aplikacije</string>
+    <string name="lyre_lyrics_romanize">Tekst latiničnim slovima</string>
+    <string name="lyre_lyrics_romanize_hint">Reci na drugim pismima, poput bengalskog ili japanskog, prikazuju se i latiničnim slovima</string>
 </resources>

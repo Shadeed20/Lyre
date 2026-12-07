@@ -860,4 +860,12 @@
     <string name="downloads_cancel_selected_message">What was downloaded so far is deleted.</string>
     <string name="downloads_cancel_selected_keep">Keep</string>
     <string name="data_dir_unusable">YMusic can't open its data folder, %1$s. Make sure it's a folder you can write to, then open YMusic again. (%2$s)</string>
+    <string name="lyre_liked_music">Liked music</string>
+    <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">Translate lyrics</string>
+    <string name="lyre_lyrics_translate_hint">Shows a translation under each line, from Google Translate</string>
+    <string name="lyre_lyrics_translate_to">Translate to</string>
+    <string name="lyre_lyrics_app_language">App language</string>
+    <string name="lyre_lyrics_romanize">Lyrics in Latin letters</string>
+    <string name="lyre_lyrics_romanize_hint">Lines in other scripts, such as Bangla or Japanese, also show in Latin letters</string>
 </resources>

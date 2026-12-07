@@ -729,4 +729,12 @@
     <string name="downloads_cancel_selected_keep">Ponechať</string>
     <string name="data_dir_unusable">YMusic nemôže otvoriť svoj priečinok s údajmi, %1$s. Uistite sa, že je to priečinok, do ktorého môžete zapisovať, a potom YMusic otvorte znova. (%2$s)</string>
     <string name="settings_fork_credit">Fork aplikácie %1$s, aktualizuje %2$s</string>
+    <string name="lyre_liked_music">Obľúbená hudba</string>
+    <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">Prekladať texty</string>
+    <string name="lyre_lyrics_translate_hint">Pod každým riadkom zobrazí preklad z Prekladača Google</string>
+    <string name="lyre_lyrics_translate_to">Preložiť do</string>
+    <string name="lyre_lyrics_app_language">Jazyk aplikácie</string>
+    <string name="lyre_lyrics_romanize">Texty latinkou</string>
+    <string name="lyre_lyrics_romanize_hint">Riadky v iných písmach, napríklad v bengálčine alebo japončine, sa zobrazia aj latinkou</string>
 </resources>

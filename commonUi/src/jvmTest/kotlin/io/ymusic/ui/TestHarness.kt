@@ -1,10 +1,13 @@
 package io.ymusic.ui
 
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.SemanticsNodeInteractionsProvider
 import androidx.compose.ui.test.hasClickAction
 import androidx.compose.ui.test.hasContentDescription
 import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.onFirst
 import io.ymusic.player.AudioTrackState
 import io.ymusic.player.CaptionState
 import io.ymusic.player.LoopMode
@@ -43,6 +46,13 @@ internal fun hasActionLabel(label: String): SemanticsMatcher =
     (hasContentDescription(label) or hasText(label)) and hasClickAction()
 
 internal fun SemanticsNodeInteractionsProvider.onNodeWithActionLabel(label: String) = onNode(hasActionLabel(label))
+
+/** Lyre: an app-bar button, not the bottom bar's tab of the same name (Search is both). */
+internal fun SemanticsNodeInteractionsProvider.onButtonWithActionLabel(label: String) =
+    onNode(hasActionLabel(label) and SemanticsMatcher.expectValue(SemanticsProperties.Role, Role.Button))
+
+/** Lyre: Discover's own tab, not the bottom bar's tab of the same name (Home is both); the bar comes last. */
+internal fun SemanticsNodeInteractionsProvider.onDiscoverTab(label: String) = onAllNodes(hasActionLabel(label)).onFirst()
 
 internal fun SemanticsNodeInteractionsProvider.onAllNodesWithActionLabel(label: String) = onAllNodes(hasActionLabel(label))
 

@@ -43,15 +43,15 @@ class FeedCachingTest {
         try {
             runComposeUiTest {
                 val graph = AppGraph(settings = InMemorySettingsStore(), engines = engines, player = StubPlayer(), playerSurface = {})
-                setContent { App(graph) }
-                onNodeWithActionLabel("Home").performClick()
+                setContent { App(graph, androidx.compose.runtime.remember { androidx.compose.runtime.mutableStateOf(AppSection.Discover) }) }
+                onDiscoverTab("Home").performClick()
 
                 waitUntilAtLeastOneExists(hasText("Mock Text 010", substring = true), 20_000)
                 // The startup Trending tab is a /browse too.
                 val loadedCalls = browseCalls.get()
 
                 // Into the search layer and straight back out.
-                onNodeWithActionLabel("Search").performClick()
+                onButtonWithActionLabel("Search").performClick()
                 waitUntilAtLeastOneExists(hasText("Search YouTube", substring = true), 10_000)
                 onNodeWithActionLabel("Back").performClick()
 

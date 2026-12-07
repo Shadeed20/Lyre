@@ -703,4 +703,12 @@
     <string name="downloads_cancel_selected_keep">Hou</string>
     <string name="data_dir_unusable">YMusic kan nie sy datavouer, %1$s, oopmaak nie. Maak seker dit is 'n vouer waarin jy kan skryf, en maak YMusic dan weer oop. (%2$s)</string>
     <string name="settings_fork_credit">’n Afsplitsing van %1$s, bygewerk deur %2$s</string>
+    <string name="lyre_liked_music">Musiek waarvan jy hou</string>
+    <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">Vertaal lirieke</string>
+    <string name="lyre_lyrics_translate_hint">Wys ’n vertaling onder elke reël, van Google Translate</string>
+    <string name="lyre_lyrics_translate_to">Vertaal na</string>
+    <string name="lyre_lyrics_app_language">Programtaal</string>
+    <string name="lyre_lyrics_romanize">Lirieke in Latynse letters</string>
+    <string name="lyre_lyrics_romanize_hint">Reëls in ander skrifte, soos Bangla of Japannees, word ook in Latynse letters gewys</string>
 </resources>

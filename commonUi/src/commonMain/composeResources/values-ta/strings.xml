@@ -703,4 +703,12 @@
     <string name="downloads_cancel_selected_keep">வைத்திரு</string>
     <string name="data_dir_unusable">YMusic அதன் தரவுக் கோப்புறையான %1$s ஐத் திறக்க முடியவில்லை. அது நீங்கள் எழுதக்கூடிய கோப்புறை என்பதை உறுதிசெய்து, பிறகு YMusic ஐ மீண்டும் திறக்கவும். (%2$s)</string>
     <string name="settings_fork_credit">%1$s இன் ஃபோர்க், புதுப்பிப்பவர் %2$s</string>
+    <string name="lyre_liked_music">விரும்பிய இசை</string>
+    <string name="lyre_youtube">YouTube</string>
+    <string name="lyre_lyrics_translate">பாடல் வரிகளை மொழிபெயர்</string>
+    <string name="lyre_lyrics_translate_hint">ஒவ்வொரு வரியின் கீழும் Google Translate மொழிபெயர்ப்பைக் காட்டும்</string>
+    <string name="lyre_lyrics_translate_to">இந்த மொழிக்கு மொழிபெயர்</string>
+    <string name="lyre_lyrics_app_language">ஆப்ஸ் மொழி</string>
+    <string name="lyre_lyrics_romanize">லத்தீன் எழுத்துகளில் வரிகள்</string>
+    <string name="lyre_lyrics_romanize_hint">வங்காளம் அல்லது ஜப்பானியம் போன்ற பிற எழுத்துமுறை வரிகளும் லத்தீன் எழுத்துகளில் காட்டப்படும்</string>
 </resources>

@@ -72,7 +72,7 @@ class ContentLocaleTest {
             runComposeUiTest {
                 val settings = InMemorySettingsStore()
                 val graph = AppGraph(engines = engines, player = StubPlayer(), settings = settings, playerSurface = {})
-                setContent { App(graph) }
+                setContent { App(graph, androidx.compose.runtime.remember { androidx.compose.runtime.mutableStateOf(AppSection.Discover) }) }
 
                 onNodeWithActionLabel("Trending music").performClick()
                 waitUntilAtLeastOneExists(hasText("New This Week"), 20_000)
@@ -100,7 +100,7 @@ class ContentLocaleTest {
             runComposeUiTest {
                 val settings = InMemorySettingsStore()
                 val graph = AppGraph(engines = engines, player = StubPlayer(), settings = settings, playerSurface = {})
-                setContent { App(graph) }
+                setContent { App(graph, androidx.compose.runtime.remember { androidx.compose.runtime.mutableStateOf(AppSection.Discover) }) }
 
                 onNodeWithActionLabel("Trending music").performClick()
                 waitUntilAtLeastOneExists(hasText("New This Week"), 20_000)
